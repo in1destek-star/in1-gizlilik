@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="In1: Workout &amp; Nutrition — workout and nutrition in one app. On iPhone and Android.">
+<title>In1: Workout &amp; Nutrition</title>
+<!--
+  İNDİRME SAYFASI (13 Aralık 2026, Ali Emre: sosyal medya profillerine tek bağlantı — Hevy'nin hevy.go.link/download'ı gibi).
+  NE YAPAR: basan kişinin telefonuna bakar; iPhone/iPad ise App Store'a, Android ise Play'e yönlendirir. Bilgisayarda
+  (ya da yönlendirme çalışmazsa) iki mağaza düğmesini gösterir. Çerez yok, dış kaynak yok, hiçbir şey kaydedilmez.
+  KAYNAK: projectc/gizlilik/download.html — yayındaki kopya buradan yüklenir (in1-gizlilik deposu, in1destek hesabı).
+  ADRES: https://in1destek-star.github.io/in1-gizlilik/download — beş sosyal hesabın profilinde yazar; ad değişirse
+  profiller de değişir. Hukuki metin DEĞİL: sürüm, PDF ve rıza işi yoktur.
+  DİL: İngilizce; tarayıcı Türkçeyse Türkçe.
+-->
+<style>
+  :root { color-scheme: light; }
+  body { max-width: 420px; margin: 0 auto; padding: 56px 24px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.5; color: #1f2328; background: #fff; text-align: center; }
+  svg { width: 112px; height: 112px; border-radius: 26px; border: 1px solid #e3e6ea; }
+  h1 { font-size: 1.5rem; line-height: 1.25; margin: 22px 0 6px; }
+  p { font-size: 1.05rem; color: #57606a; margin: 0 0 30px; }
+  a.dugme { display: block; margin: 12px 0; padding: 15px 16px; border-radius: 14px; font-size: 1.05rem; font-weight: 600; text-decoration: none; color: #fff; background: #FF6B35; }
+  a.dugme.ikinci { background: #004E89; }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="In1">
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+  <g transform="translate(512 512) scale(1.3) translate(-512 -512)" stroke-width="18" stroke-linejoin="round">
+    <polygon points="280,250 430,250 550,450 550,490 430,490 430,774 280,774" fill="#FF6B35" stroke="#FF6B35"/>
+    <polygon points="280,250 430,250 550,450 550,490 430,490 430,774 280,774" fill="#004E89" stroke="#004E89" transform="rotate(180 512 512)"/>
+  </g>
+</svg>
+<h1>In1: Workout &amp; Nutrition</h1>
+<p id="soz">Workout and nutrition in one app.</p>
+<a class="dugme" id="iphone" href="https://apps.apple.com/app/id6824886810">Download on the App Store</a>
+<a class="dugme ikinci" id="android" href="https://play.google.com/store/apps/details?id=com.cctogether.in1">Get it on Google Play</a>
+<script>
+  // Hangi mağaza: iPhone · iPad (iPad kendini Mac diye tanıtır; dokunmatik Mac yok, dokunma noktasından ayrılır) → App Store,
+  // Android → Play. Tanınmayan cihazda yönlendirme YOK, iki düğme kalır. replace: geri tuşu bu sayfaya dönüp döngüye girmesin.
+  (function () {
+    var t = navigator.userAgent || '';
+    var iphone = /iPhone|iPad|iPod/.test(t) || (/Macintosh/.test(t) && navigator.maxTouchPoints > 1);
+    var android = /Android/.test(t);
+    if ((navigator.language || '').toLowerCase().indexOf('tr') === 0) {
+      document.documentElement.lang = 'tr';
+      document.getElementById('soz').textContent = 'Antrenman ve beslenme tek uygulamada.';
+      document.getElementById('iphone').textContent = "App Store'dan indir";
+      document.getElementById('android').textContent = "Google Play'den indir";
+    }
+    if (iphone) location.replace(document.getElementById('iphone').href);
+    else if (android) location.replace(document.getElementById('android').href);
+  })();
+</script>
+</body>
+</html>
