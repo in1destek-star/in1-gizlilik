@@ -4,13 +4,19 @@ Bu klasör, **In1** Android uygulamasının (`com.cctogether.in1`) gizlilik
 politikası ve KVKK aydınlatma metnidir. Play mağaza kaydının istediği
 gizlilik politikası adresi buraya bakar.
 
+**Adres: https://legal.in1app.net/** (14 Aralık 2026'dan beri; Ali Emre: "alan adı in1app.net'e dayansa"). Aynı depo
+(`in1destek-star/in1-gizlilik`), GitHub Pages'te özel alan adıyla — depo kökündeki `CNAME` dosyası bunu söyler,
+SİLİNMEZ. Eski adres `in1destek-star.github.io/in1-gizlilik/…` GitHub'ın kendi yönlendirmesiyle aynı yola gider
+(yayındaki eski sürümler ve mağaza kayıtları kırılmaz). DNS: Cloudflare › in1app.net › `legal` CNAME →
+`in1destek-star.github.io`, "DNS only". Alan adı GitHub hesabında doğrulanmış (Settings › Pages › Verified domains).
+
 | Dil | Dosya | Yayındaki adres |
 |---|---|---|
-| Türkçe (asıl) | `index.html` | https://in1destek-star.github.io/in1-gizlilik/ |
-| İngilizce (çeviri) | `en/index.html` | https://in1destek-star.github.io/in1-gizlilik/en/ |
-| Kullanım Koşulları (asıl) | `kosullar.html` | https://in1destek-star.github.io/in1-gizlilik/kosullar.html |
-| Terms of Use (çeviri) | `en/terms.html` | https://in1destek-star.github.io/in1-gizlilik/en/terms.html |
-| Öbür 23 dil (çeviri) | `<dil>/index.html` · `<dil>/terms.html` | https://in1destek-star.github.io/in1-gizlilik/<dil>/ |
+| Türkçe (asıl) | `index.html` | https://legal.in1app.net/ |
+| İngilizce (çeviri) | `en/index.html` | https://legal.in1app.net/en/ |
+| Kullanım Koşulları (asıl) | `kosullar.html` | https://legal.in1app.net/kosullar.html |
+| Terms of Use (çeviri) | `en/terms.html` | https://legal.in1app.net/en/terms.html |
+| Öbür 23 dil (çeviri) | `<dil>/index.html` · `<dil>/terms.html` | https://legal.in1app.net/<dil>/ |
 
 `<dil>` uygulamanın yerel etiketi, küçük harf: de · fr · es · pt-pt · pt-br · it · ar · ru · uk · ro · pl · bg ·
 cs · hr · sr · sr-latn · el · sq · hu · ja · ko · zh-tw · id (14 Aralık 2026'dan beri; uygulama `gizlilikAdresi`
