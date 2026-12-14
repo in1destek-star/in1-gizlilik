@@ -31,7 +31,7 @@
 <body>
 
 <h1>In1 - Gizlilik Politikası ve Aydınlatma Metni</h1>
-<p class="meta">Son güncelleme: 4 Aralık 2026 · Sürüm 16 · <a href="en/">English</a></p>
+<p class="meta">Son güncelleme: 14 Aralık 2026 · Sürüm 17 · <a href="en/">English</a></p>
 <p class="en">An <a href="en/">English translation</a> of this page is available. If the two texts differ, this Turkish text prevails.</p>
 
 
@@ -61,7 +61,7 @@
 <h2 id="ozet">Kısa özet</h2>
 <ul>
   <li><strong>Hesap açmadan kullanabilirsiniz.</strong> O zaman bütün verileriniz yalnızca telefonunuzda kalır; bize hiçbir veri gelmez.</li>
-  <li><strong>Sağlık niteliğindeki verileriniz</strong> (kilo, vücut ölçüleri, doğum tarihi, cinsiyet, antrenman ve beslenme kayıtları) sunucumuza yalnızca siz açıkça onay verirseniz ve yalnızca <em>"Buluta yedekle"</em> dediğinizde gider.</li>
+  <li><strong>Sağlık niteliğindeki verileriniz</strong> (kilo, vücut ölçüleri, doğum tarihi, cinsiyet, antrenman ve beslenme kayıtları) sunucumuza yalnızca siz açıkça onay verirseniz gider: <em>"Buluta yedekle"</em> dediğinizde ve - yalnızca izin verdiğiniz özetler için - kendi yapay zekâ asistanınızı bağlarsanız (<a href="#yz">3.8</a>).</li>
   <li><strong>Reklam yok, takip yok, veri satışı yok.</strong> Uygulamada analitik, çökme raporu veya reklam kütüphanesi bulunmaz.</li>
   <li><strong>Sunucumuz Almanya'da</strong> (Frankfurt) çalışır. Bildirimler ve "Google ile giriş" için Google'ın, iPhone'da "Apple ile giriş", bildirim iletimi ve App Store ödemeleri için ayrıca Apple'ın altyapısı kullanılır.</li>
   <li><strong>Hesabınızı ve bütün sunucu verilerinizi</strong> istediğiniz zaman sildirebilirsiniz (<a href="#hesap-silme">bölüm 11</a>).</li>
@@ -116,9 +116,18 @@
 <h3 id="testci">3.7 Kapalı test dönemi</h3>
 <p>Uygulama yayına çıkmadan önceki kapalı test süresince, test dönemi sona erene kadar hesap açan herkes Premium'u ücretsiz kullanır. Mağaza inceleme hesapları ve Apple ile giriş yapılarak açılan hesaplar (iPhone sürümü bu dönemde yayında değildir) bunun dışındadır. Bunun için yeni bir veri işlenmez: yalnızca hesabınızın açılış tarihine (3.2) bakılır. Test dönemi bitince ücretsiz kullanım kendiliğinden sona erer.</p>
 
+<h3 id="yz">3.8 Kendi yapay zekâ asistanınızı bağlamak (yalnızca bağlarsanız)</h3>
+<p>Premium'unuz varsa, zaten kullandığınız bir yapay zekâ asistanını (örneğin Claude ya da ChatGPT) In1 hesabınıza bağlayabilirsiniz. Siz kurmadıkça hiçbir bağlantı yoktur ve her bağlantıyı kendiniz onaylarsınız: giriş yaptıktan sonra in1app.net/connect sayfamızda ya da Uygulama'nın içindeki bir kodla.</p>
+<p><strong>Asistan neyi okuyabilir:</strong> yalnızca izin verdiğiniz özetleri. Sekiz özet vardır; her biri kapalı gelir ve her bağlantı için ayrı seçilir: beslenme bilgileri, besinleriniz, antrenman özeti, hareket geçmişi, kas dağılımı, vücut ölçüleri (kilo ve çevre ölçülerinin özeti), makro takibi ve tarifleriniz. İzin verdiğiniz her özet için telefonunuz kayıtlarınızdan kısa bir özet hazırlar ve bir kopyasını sunucumuzda tutar; asistan, siz ondan istediğinizde bu özeti okur. Asistan kayıtlarınızın tamamını, bulut yedeğinizi, e-posta adresinizi, gelişim fotoğraflarınızı ve yemediğiniz olarak işaretlediğiniz besinleri okuyamaz. Ayrıca In1'in kişisel veri içermeyen genel hareket ve besin listelerine bakabilir.</p>
+<p><strong>Asistan neyi yazabilir:</strong> kayıtlarınıza hiçbir şey. Yalnızca öneri bırakabilir (program, tarif, öğün planı ya da makro hedefi). Öneri Uygulama'da bekler ve ancak düğmeye kendiniz basarsanız kayıtlarınıza girer.</p>
+<p><strong>Veri kime gider:</strong> asistanın okuduğu, siz istediğiniz için o asistanı sunan şirkete gider (örneğin Claude için Anthropic, ChatGPT için OpenAI). Bu şirket ülkeniz dışında olabilir; o andan sonra kendi koşulları ve gizlilik politikası geçerlidir, veriyi nasıl işlediği bizim denetimimizde değildir. Verinizi hiçbir yapay zekâ sağlayıcısına kendiliğimizden göndermeyiz ve asistanla konuşmanızı görmeyiz: bize yalnızca asistanın In1'e yaptığı istekler ulaşır. Bu istekler sunucumuza Cloudflare'in ağı üzerinden gelir (<a href="#paylasim">bölüm 6</a>).</p>
+<p><strong>Sunucuda ne tutulur:</strong> bağlantı kaydı (asistanın kendine verdiği ad, tarihler, verdiğiniz izinler ve erişim anahtarlarının tek yönlü özeti - anahtarların kendisi asla); izin verdiğiniz özetler; sizi bekleyen öneriler; hangi özetin ne zaman okunduğunun kaydı; ve bağlantı kurulurken, kötüye kullanımı sınırlamak için, isteğin kendisi ile IP adresinin tek yönlü özeti.</p>
+<p><strong>Denetiminiz ve süre:</strong> bir izni Uygulama'dan kapatabilir, bir bağlantıyı Uygulama'dan kesebilir, In1'i asistanınızın kendi ayarlarından ayırabilir ya da bize yazabilirsiniz. Bir özet, iznini kapattığınızda ya da Premium'unuz bittiğinde en geç ertesi gün silinir; kesilen ya da süresi dolan bağlantı, okuma kaydıyla birlikte en geç ertesi gün; kurulum istekleri en geç ertesi gün; bekleyen öneri 6 gün sonra, kabul ettiğiniz ya da sildiğiniz öneri en geç ertesi gün silinir. Hesabınızı sildiğinizde hepsi silinir.</p>
+<p>Bu özetler sağlıkla ilgili veri içerebildiği için, bir özete izin vermeniz o özet için açık rızanız sayılır (<a href="#saglik">bölüm 4</a>).</p>
+
 <h2 id="saglik">4. Sağlık verileri ve açık rıza</h2>
-<p>Kilo, vücut ölçüleri, doğum tarihi, cinsiyet ile antrenman ve beslenme kayıtlarınız KVKK'ya göre <strong>özel nitelikli (sağlık) kişisel veri</strong> sayılabilir. Bu veriler telefonunuzdan yalnızca tek kapıdan çıkar ve önce açık rızanız istenir: <strong>bulut yedek</strong> - "Buluta yedekle" düğmesine ilk bastığınızda.</p>
-<p>Rızanızı vermezseniz yalnızca o özellik çalışmaz; Uygulama'nın geri kalanı etkilenmez. Rızanızı geri almak için Menü › Bulut yedeği sayfasındaki "Bulut yedeğini sil" düğmesiyle bulut yedeğinizi silebilirsiniz (<a href="#hesap-silme">bölüm 11</a>). Geri alma, o ana kadar yapılan işlemenin hukuka uygunluğunu etkilemez.</p>
+<p>Kilo, vücut ölçüleri, doğum tarihi, cinsiyet ile antrenman ve beslenme kayıtlarınız KVKK'ya göre <strong>özel nitelikli (sağlık) kişisel veri</strong> sayılabilir. Bu veriler telefonunuzdan yalnızca iki kapıdan çıkar ve ikisinde de önce açık rızanız istenir: <strong>bulut yedek</strong> - "Buluta yedekle" düğmesine ilk bastığınızda; ve <strong>kendi yapay zekâ asistanınız</strong> - onu bağlarken izin verdiğiniz her özet için ayrı ayrı (<a href="#yz">3.8</a>).</p>
+<p>Rızanızı vermezseniz yalnızca o özellik çalışmaz; Uygulama'nın geri kalanı etkilenmez. Rızanızı geri almak için Menü › Bulut yedeği sayfasındaki "Bulut yedeğini sil" düğmesiyle bulut yedeğinizi silebilir (<a href="#hesap-silme">bölüm 11</a>), yapay zekâ asistanınızın bir özetini kapatabilir ya da bağlantısını kesebilirsiniz (3.8). Geri alma, o ana kadar yapılan işlemenin hukuka uygunluğunu etkilemez.</p>
 <p>Uygulama bir tıbbi cihaz değildir ve tıbbi tavsiye vermez.</p>
 
 <h2 id="amaclar">5. Amaçlar ve hukuki dayanaklar</h2>
@@ -145,6 +154,8 @@
       <li><strong>GitHub, Inc.</strong> (ABD) - yalnızca felaket kurtarma kopyası: sunucunun ayda bir alınan, <strong>bizim anahtarımızla şifrelenmiş</strong> tam kopyası 90 gün saklanır. Anahtar yalnızca veri sorumlusundadır; GitHub içeriği okuyamaz (bölüm 8). <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub gizlilik bildirimi</a></li>
     </ul>
   </li>
+  <li><strong>Kendi bağladığınız yapay zekâ asistanı</strong> (3.8): onu sunan şirket, yalnızca izin verdiğiniz özetleri, siz asistandan okumasını istediğinizde alır. Bizim adımıza değil, kendi koşullarıyla hareket eder.</li>
+  <li><strong>Cloudflare, Inc.</strong> (ABD) - yalnızca yapay zekâ asistanı bağlantısı için: asistanın istekleri sunucumuza Cloudflare'in ağı üzerinden gelir; orada kayıt tutmuyoruz. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">cloudflare.com/privacypolicy</a></li>
   <li><strong>Yetkili kamu kurumları:</strong> yalnızca yasal zorunluluk hâlinde ve talebin kapsamıyla sınırlı.</li>
 </ul>
 <p>Bunların dışında verilerinizi kimseyle paylaşmıyor, satmıyoruz.</p>
@@ -191,6 +202,10 @@
   <tr><td>Rıza ve geri çekme kaydı (bulut yedek)</td><td>Hesap silinene kadar (yedeği silseniz de; yalnızca rızanın türü ve tarihleri)</td></tr>
   <tr><td>Bildirim jetonu</td><td>Oturum kapanınca</td></tr>
   <tr><td>Bildirim gönderim kayıtları</td><td>En geç 30 gün</td></tr>
+  <tr><td>Yapay zekâ asistanı bağlantısı: izin verdiğiniz özetler</td><td>İzni kapattığınız ya da Premium'un bittiği günün ertesi gününe kadar</td></tr>
+  <tr><td>Yapay zekâ asistanı bağlantısı: bağlantı kaydı ve okuma kaydı</td><td>Bağlantının kesildiği ya da süresinin dolduğu günün ertesi gününe kadar</td></tr>
+  <tr><td>Yapay zekâ asistanı bağlantısı: öneriler</td><td>Bekleyen: 6 gün; kabul edilen ya da silinen: en geç ertesi gün</td></tr>
+  <tr><td>Yapay zekâ asistanı bağlantısı: kurulum istekleri</td><td>En geç ertesi gün</td></tr>
   <tr><td>Erişim ve güvenlik kayıtları</td><td>Altyapı sağlayıcının standart, kısa süresi</td></tr>
   <tr><td>Felaket kurtarma kopyası (sunucunun şifreli tam kopyası)</td><td>Ayda bir alınır, her kopya 90 gün sonra kendiliğinden silinir</td></tr>
 </table>
@@ -240,13 +255,14 @@
 <h2 id="iletisim">14. İletişim</h2>
 <p>Her türlü soru ve talep için: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></p>
 
+<!-- Sürüm 17 (14 Aralık 2026): 3.8 "Kendi yapay zekâ asistanınızı bağlamak" eklendi (Claude ve ChatGPT dizin başvurusu gizlilik metninin bağlantıyı anlatmasını ister); süreler sunucudaki dis_yz_temizlik ile ELLE eşlenir. Uygulama içi kısa metin DEĞİŞMEDİ: özellik uygulamada bayrak arkasında, bayrak açılırken AydinlatmaMetni.kt de güncellenir. -->
 <!-- Uygulama içi kısa sürüm: paylasilan/src/commonMain/kotlin/com/cctogether/in1/ortak/AydinlatmaMetni.kt — ikisi birlikte değişir (4 Eylül 2026). Sürüm 6 (30 Ekim 2026: rıza ve geri çekme kaydı, şifreleme, menü yolları, felaket kurtarma kopyası, şikâyet kaydının 30 günü) = AYDINLATMA_SURUMU 2026-10-30. Sürüm 7 (31 Ekim 2026: 3.1 listesinde kendi besinleri — bulut yedeğine de giriyor; yeni veri türü değil, beslenme kaydı) uygulama içi metne dokunmadı, damga 2026-10-30 kaldı. Sürüm 8 (6 Kasım 2026: antrenör mesajlaşması — 3.4.2, 3.7, 3.8, 3.9, saklama, 12) = AYDINLATMA_SURUMU 2026-11-06. Sürüm 9 (7 Kasım 2026: kendi hareketi ve antrenörün gönderdiği hareket/video — 3.1, 3.4.3, üç türlü engel 3.8, video şikâyeti 3.9, saklama) = AYDINLATMA_SURUMU 2026-11-07. Sürüm 13 (26 Kasım 2026: 3.3 — yedek ilk elle yedekten sonra kayıtlar değiştikçe kendiliğinden alınır ve aynı hesapla açılan başka cihaza iner; "haftada bir" cümlesi çıktı) = AYDINLATMA_SURUMU 2026-11-26. Sürüm 14 (29 Kasım 2026: ilk yayın yalnız kullanıcı tarafı — antrenör bağı, rapor fotoğrafı, mesajlaşma, hareket köprüsü, antrenör profili, puan-yorum, engelleme, şikâyet bölümleri ÇIKTI; tam hâl gizlilik/tam/ altında, bayrak açılınca geri konur) = AYDINLATMA_SURUMU 2026-11-29. Sürüm 15 (29 Kasım 2026: hesap silmenin uygulama içi yolu Menü › Profil › Hesabımı sil oldu — düğme Uygulama ayarları'ndan Profil'e taşındı, sayfanın adı Tercihler) — damga aynı. Sürüm 16 (4 Aralık 2026: bulut yedeği düğmelerinin uygulama içi yolu Menü › Bulut yedeği oldu — sayfa Premium'dan ayrıldı, Premium sayfasının adı yalnız "Premium"; işleme değişmedi, yalnız yol tarifi) = AYDINLATMA_SURUMU 2026-12-04. -->
 <h2 id="aydinlatma">Aydınlatma Metni (KVKK m.10)</h2>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 10. maddesi uyarınca sizi bilgilendiriyoruz.</p>
 <ul>
   <li><strong>Veri sorumlusu:</strong> Ali Emre CİNEMRE, <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> (bölüm 1).</li>
   <li><strong>İşlenen kişisel veriler ve işleme amaçları:</strong> bölüm 3 ve 5'te ayrıntılı olarak açıklanmıştır. Hesap açmadan kullanımda tarafımızca hiçbir kişisel veri işlenmez.</li>
-  <li><strong>Kimlere ve hangi amaçla aktarılabileceği:</strong> altyapı sağlayıcılarımız Supabase, Google, (iPhone'da) Apple ve (yalnızca şifreli felaket kurtarma kopyası) GitHub'a, bölüm 6 ve 7'de açıklanan amaçlarla. Almanya ve ABD'ye aktarım açık rızanıza dayanır.</li>
+  <li><strong>Kimlere ve hangi amaçla aktarılabileceği:</strong> altyapı sağlayıcılarımız Supabase, Google, (iPhone'da) Apple ve (yalnızca şifreli felaket kurtarma kopyası) GitHub'a, bölüm 6 ve 7'de açıklanan amaçlarla; kendi yapay zekâ asistanınızı bağlarsanız, onu sunan şirkete ve Cloudflare üzerinden (3.8). Almanya ve ABD'ye aktarım açık rızanıza dayanır.</li>
   <li><strong>Toplama yöntemi ve hukuki sebebi:</strong> verileriniz, Uygulama'yı kullanırken sizin girdiğiniz bilgilerden ve Uygulama'nın çalışması sırasında oluşan teknik kayıtlardan, elektronik ortamda, otomatik yollarla toplanır. Hukuki sebepler bölüm 5'teki tabloda amaç başına yazılıdır: sözleşmenin kurulması ve ifası, meşru menfaat, hukuki yükümlülük ve - sağlık verisi ile yurt dışına aktarım için - açık rızanız.</li>
   <li><strong>Haklarınız:</strong> KVKK m.11'deki haklarınız ve başvuru yolu bölüm 10'da yazılıdır.</li>
 </ul>
