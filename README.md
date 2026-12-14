@@ -10,8 +10,14 @@ gizlilik politikası adresi buraya bakar.
 | İngilizce (çeviri) | `en/index.html` | https://in1destek-star.github.io/in1-gizlilik/en/ |
 | Kullanım Koşulları (asıl) | `kosullar.html` | https://in1destek-star.github.io/in1-gizlilik/kosullar.html |
 | Terms of Use (çeviri) | `en/terms.html` | https://in1destek-star.github.io/in1-gizlilik/en/terms.html |
+| Öbür 23 dil (çeviri) | `<dil>/index.html` · `<dil>/terms.html` | https://in1destek-star.github.io/in1-gizlilik/<dil>/ |
 
-Uyuşmazlıkta **Türkçe metin geçerlidir**; İngilizcesi kolaylık için çeviridir
+`<dil>` uygulamanın yerel etiketi, küçük harf: de · fr · es · pt-pt · pt-br · it · ar · ru · uk · ro · pl · bg ·
+cs · hr · sr · sr-latn · el · sq · hu · ja · ko · zh-tw · id (14 Aralık 2026'dan beri; uygulama `gizlilikAdresi`
+ile her dilde kendi sayfasını açar). Hitap uygulamanın o dildeki hitabı (Ali Emre kararı, 14 Aralık 2026);
+Türkçe sayfa "siz" der, uygulama içi metin "sen".
+
+Uyuşmazlıkta **Türkçe metin geçerlidir**; öbür diller kolaylık için çeviridir
 (antrenör sözleşmesindeki kalıbın aynısı).
 
 Veri sorumlusu: **Ali Emre CİNEMRE** · in1destek@gmail.com
@@ -41,12 +47,21 @@ Metin değiştiğinde birlikte güncellenecek üç yer:
 - `paylasilan/.../ortak/AydinlatmaMetni.kt` — uygulama içi kısa sürüm, `AYDINLATMA_SURUMU`
 - Bu depo (yayındaki kopya)
 
+**Çeviriler (14 Aralık 2026).** Türkçe metin değişince 24 dilin sayfası ve uygulama içi kısa metnin 22 çevirisi
+(`AydinlatmaCevirileri.kt`; Sırpça Kiril `AydinlatmaMetniSR.kt`, Latin eşini `SirpcaLatinicaTesti` yazar) AYNI dilimde değişir. Araçlar vault'ta: `hukuk_ceviri_denetle.py <dil>` (iskelet, sayı,
+çevrilmemiş blok — İngilizce sayfayla karşılaştırır), `hukuk_dil_cubugu.py` (her sayfanın dil çubuğu ve hreflang
+satırları; `sr-latn/` Kiril `sr/`'den ÜRETİLİR, elle yazılmaz; Arapçaya sağdan sola). Çeviri sayfası İngilizce
+sayfanın etiket iskeletini birebir taşır — İngilizcede yapı değişirse bütün diller birlikte değişir.
+
 Kullanım Koşulları (28 Ekim 2026'dan beri) ayrı bir metin: `kosullar.html` + `en/terms.html`
 birlikte değişir, adresleri `AydinlatmaMetni.kt`'deki `kullanimKosullariAdresi`. Antrenör
 Sözleşmesi ve gizlilik politikasıyla çelişmemeli — biri değişince öbürleri okunur.
 
 Hukuki metinlerden biri değişince Arşiv'deki PDF'ler de yenilenir (vault `hukuki_pdf.py`;
 yenisi `Arşiv/In1 uygulaması/Sözleşmeler/In1 metinleri/`e, eskisi Çöp Sepeti'ne).
+
+Kendi YZ'ni bağla onay sayfası 13 Aralık 2026'da kendi alan adımıza taşındı: `projectc/site/connect.html` →
+https://in1app.net/connect. Buradaki eski kopya (yayında `yz-bagla.html`) artık kullanılmıyor.
 
 Verilerin kullanımını etkileyen bir değişiklikte rıza yeniden istenir
 (politika bölüm 13) — **gerekiyorsa**. 28 Ekim 2026 (Sürüm 4, `AYDINLATMA_SURUMU`
