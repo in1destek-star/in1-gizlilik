@@ -31,7 +31,7 @@
 <body>
 
 <h1>In1 - Privacy Policy and Privacy Notice</h1>
-<p class="meta">Last updated: 4 December 2026 · Version 16 · <a href="../">Türkçe</a></p>
+<p class="meta">Last updated: 14 December 2026 · Version 17 · <a href="../">Türkçe</a></p>
 <p class="en">This is a translation of the Turkish original, provided for convenience. If the two texts differ, the <a href="../">Turkish text</a> prevails.</p>
 
 <nav>
@@ -60,7 +60,7 @@
 <h2 id="ozet">Summary</h2>
 <ul>
   <li><strong>You can use the app without an account.</strong> In that case all your data stays on your phone alone; nothing reaches us.</li>
-  <li><strong>Your health-related data</strong> (weight, body measurements, date of birth, sex, training and nutrition records) reaches our server only if you explicitly consent, and only when you press <em>"Back up to cloud"</em>.</li>
+  <li><strong>Your health-related data</strong> (weight, body measurements, date of birth, sex, training and nutrition records) reaches our server only if you explicitly consent: when you press <em>"Back up to cloud"</em>, and - only for the summaries you allow - if you connect your own AI assistant (<a href="#yz">3.8</a>).</li>
   <li><strong>No ads, no tracking, no data sales.</strong> The app contains no analytics, crash-reporting or advertising library.</li>
   <li><strong>Our server runs in Germany</strong> (Frankfurt). Google's infrastructure is used for notifications and "Sign in with Google"; on iPhone, Apple's infrastructure is also used for "Sign in with Apple", notification delivery and App Store payments.</li>
   <li><strong>You can have your account and all of your server-side data deleted</strong> at any time (<a href="#hesap-silme">section 11</a>).</li>
@@ -115,9 +115,18 @@
 <h3 id="testci">3.7 Closed test period</h3>
 <p>During the closed test before the App's public release, everyone with an account can use Premium free of charge until the test period ends. Store review accounts and accounts opened with Sign in with Apple (the iPhone version is not released during this period) are excluded. No new data is processed for this: only your account's creation date (3.2) is checked. When the test period ends, free use ends automatically.</p>
 
+<h3 id="yz">3.8 Connecting your own AI assistant (only if you connect one)</h3>
+<p>If you have Premium you can connect an AI assistant you already use (for example Claude or ChatGPT) to your In1 account. Nothing is connected unless you set it up, and you approve every connection yourself: on our page in1app.net/connect after signing in, or with a code inside the App.</p>
+<p><strong>What the assistant can read:</strong> only the summaries you allow. There are eight, each of them off by default and chosen separately for every connection: nutrition info, your foods, workout summary, exercise history, muscle distribution, body measurements (a summary of weight and circumferences), macro tracking and your recipes. For each summary you allow, your phone prepares a short summary of your records and keeps a copy on our server, so that the assistant can read it when you ask it to. The assistant cannot read your full records, your cloud backup, your e-mail address, your progress photos or the foods you marked as ones you do not eat. It can also look up In1's general exercise and food lists, which contain no personal data.</p>
+<p><strong>What the assistant can write:</strong> nothing in your records. It can only leave suggestions (a program, a recipe, a meal plan or a macro target). A suggestion waits in the App and becomes part of your records only if you press the button yourself.</p>
+<p><strong>Who receives the data:</strong> what the assistant reads goes to the company that provides that assistant (for example Anthropic for Claude, OpenAI for ChatGPT), because you asked it to. That company may be located outside your country; from that point its own terms and privacy policy apply and we do not control how it handles the data. We never send your data to an AI provider on our own initiative, and we do not see your conversation with the assistant: we receive only the requests it makes to In1. These requests reach our server through Cloudflare's network (<a href="#paylasim">section 6</a>).</p>
+<p><strong>What is kept on the server:</strong> the connection record (the name the assistant gives for itself, the dates, the permissions you gave and a one-way digest of its access keys, never the keys themselves); the summaries you allowed; the suggestions waiting for you; a record of which summary was read and when; and, while a connection is being set up, the request together with a one-way digest of the IP address, to limit abuse.</p>
+<p><strong>Your control and duration:</strong> you can turn a permission off or close a connection in the App, disconnect In1 in your assistant's own settings, or write to us. A summary is deleted by the following day once you turn its permission off or your Premium ends; a closed or expired connection, together with its read record, by the following day; set-up requests by the following day; a waiting suggestion after 6 days and a suggestion you accepted or deleted by the following day. All of it is deleted when you delete your account.</p>
+<p>Because these summaries may contain health-related data, allowing a summary counts as your explicit consent for that summary (<a href="#saglik">section 4</a>).</p>
+
 <h2 id="saglik">4. Health data and explicit consent</h2>
-<p>Your weight, body measurements, date of birth, sex, and your training and nutrition records may count as <strong>special categories of personal data (health data)</strong> under KVKK. This data leaves your phone through one gate only, and your explicit consent is requested first: <strong>cloud backup</strong> - the first time you press "Back up to cloud".</p>
-<p>If you do not consent, only that feature stops working; the rest of the App is unaffected. To withdraw your consent you can delete your cloud backup with the "Delete cloud backup" button on the Menu › Cloud backup page (<a href="#hesap-silme">section 11</a>). Withdrawal does not affect the lawfulness of processing carried out until then.</p>
+<p>Your weight, body measurements, date of birth, sex, and your training and nutrition records may count as <strong>special categories of personal data (health data)</strong> under KVKK. This data leaves your phone through two gates only, and at both your explicit consent is requested first: <strong>cloud backup</strong> - the first time you press "Back up to cloud"; and <strong>your own AI assistant</strong> - separately for each summary you allow while connecting it (<a href="#yz">3.8</a>).</p>
+<p>If you do not consent, only that feature stops working; the rest of the App is unaffected. To withdraw your consent you can delete your cloud backup with the "Delete cloud backup" button on the Menu › Cloud backup page (<a href="#hesap-silme">section 11</a>), and turn off a summary or close the connection of your AI assistant (3.8). Withdrawal does not affect the lawfulness of processing carried out until then.</p>
 <p>The App is not a medical device and does not give medical advice.</p>
 
 <h2 id="amaclar">5. Purposes and legal bases</h2>
@@ -144,6 +153,8 @@
       <li><strong>GitHub, Inc.</strong> (USA) - disaster-recovery copy only: a full copy of the server, taken once a month and <strong>encrypted with our own key</strong>, is kept for 90 days. Only the data controller holds the key; GitHub cannot read the contents (section 8). <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a></li>
     </ul>
   </li>
+  <li><strong>The AI assistant you connect yourself</strong> (3.8): the company that provides it receives only the summaries you allowed, when you ask the assistant to read them. It acts under its own terms, not on our behalf.</li>
+  <li><strong>Cloudflare, Inc.</strong> (USA) - only for the AI assistant connection: the assistant's requests pass through Cloudflare's network on their way to our server; we keep no logs there. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">cloudflare.com/privacypolicy</a></li>
   <li><strong>Competent public authorities:</strong> only where legally required and limited to the scope of the request.</li>
 </ul>
 <p>Beyond these we share your data with no one, and we do not sell it.</p>
@@ -188,6 +199,10 @@
   <tr><td>Record of consent and withdrawal (cloud backup)</td><td>Until the account is deleted (even if you delete the backup; only the type of consent and its dates)</td></tr>
   <tr><td>Notification token</td><td>When the session ends</td></tr>
   <tr><td>Notification delivery records</td><td>30 days at the latest</td></tr>
+  <tr><td>AI assistant connection: summaries you allowed</td><td>By the day after you turn the permission off or Premium ends</td></tr>
+  <tr><td>AI assistant connection: connection record and read record</td><td>By the day after the connection is closed or expires</td></tr>
+  <tr><td>AI assistant connection: suggestions</td><td>Waiting: 6 days; accepted or deleted: by the following day</td></tr>
+  <tr><td>AI assistant connection: set-up requests</td><td>By the following day</td></tr>
   <tr><td>Access and security records</td><td>The infrastructure provider's standard, short period</td></tr>
   <tr><td>Disaster-recovery copy (encrypted full copy of the server)</td><td>Taken once a month; each copy is deleted automatically after 90 days</td></tr>
 </table>
@@ -237,13 +252,14 @@
 <h2 id="iletisim">14. Contact</h2>
 <p>For any question or request: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></p>
 
+<!-- Version 17 (14 December 2026): 3.8 "Connecting your own AI assistant" added; periods mirror dis_yz_temizlik on the server by hand. -->
 <!-- Short in-app version: paylasilan/src/commonMain/kotlin/com/cctogether/in1/ortak/AydinlatmaMetni.kt — the two change together (4 September 2026). Version 6 (30 October 2026: record of consent and withdrawal, encryption, menu paths, disaster-recovery copy, 30 days for report records) = AYDINLATMA_SURUMU 2026-10-30. Version 8 (6 November 2026: trainer messaging — 3.4.2, 3.7, 3.8, 3.9, retention, 12) = AYDINLATMA_SURUMU 2026-11-06. Version 9 (7 November 2026: own exercises and exercises/videos sent by trainers — 3.1, 3.4.3, three kinds of block 3.8, video reports 3.9, retention) = AYDINLATMA_SURUMU 2026-11-07. Version 13 (26 November 2026: 3.3 — after the first manual backup, records are backed up automatically as they change and download to another device signed in to the same account; the "once a week" sentence is gone) = AYDINLATMA_SURUMU 2026-11-26. Version 16 (4 December 2026: the in-app path of the cloud backup buttons became Menu › Cloud backup — the page was split from Premium, whose page is now called just "Premium"; processing unchanged, path only) = AYDINLATMA_SURUMU 2026-12-04. -->
 <h2 id="aydinlatma">Privacy Notice (KVKK art. 10)</h2>
 <p>We inform you as required by article 10 of Turkish Personal Data Protection Law no. 6698.</p>
 <ul>
   <li><strong>Data controller:</strong> Ali Emre CİNEMRE, <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> (section 1).</li>
   <li><strong>Personal data processed and the purposes of processing:</strong> explained in detail in sections 3 and 5. If you use the App without an account, we process no personal data at all.</li>
-  <li><strong>To whom and for what purpose it may be transferred:</strong> to our infrastructure providers Supabase, Google, (on iPhone) Apple and (encrypted disaster-recovery copy only) GitHub, for the purposes explained in sections 6 and 7. Transfers to Germany and the USA rest on your explicit consent.</li>
+  <li><strong>To whom and for what purpose it may be transferred:</strong> to our infrastructure providers Supabase, Google, (on iPhone) Apple and (encrypted disaster-recovery copy only) GitHub, for the purposes explained in sections 6 and 7; and, if you connect your own AI assistant, to the company providing it and through Cloudflare (3.8). Transfers to Germany and the USA rest on your explicit consent.</li>
   <li><strong>Method and legal grounds of collection:</strong> your data is collected electronically and by automated means, from the information you enter while using the App and from the technical records created while it runs. The legal grounds are listed per purpose in the table in section 5: formation and performance of the contract, legitimate interest, legal obligation, and - for health data and transfers abroad - your explicit consent.</li>
   <li><strong>Your rights:</strong> your rights under KVKK art. 11 and how to apply are set out in section 10.</li>
 </ul>
