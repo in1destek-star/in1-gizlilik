@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,140 +57,167 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları'nın İngilizcesi (28 Ekim 2026). Türkçe asıl ../kosullar.html; ikisi
-     birlikte değişir, madde numaraları aynı kalır. În aceeași zi (14 decembrie 2026, înainte de publicare): secțiunile 12.1-12.7 și 12.9 (prevederile minime ale Apple) au fost corectate în urma verificării traducerii. În aceeași zi (înainte de publicare; Ali Emre: „să adăugăm și adresa mea poștală”): 4.3 a fost aliniat cu regula dispozitivelor din cod (un telefon plus un dispozitiv cu ecran mare, CihazSinifi.kt), 6.7 a trecut la timpul trecut, ca 3.7 din politica de confidențialitate, iar în secțiunea 15 s-a adăugat o adresă poștală (fraza din secțiunea 15 spune acum „aceste adrese”; promisiunea de examinare în 24 de ore din 7.3 rămâne legată, ca înainte, numai de adresa de e-mail). -->
 <h1>In1 - Termeni de utilizare</h1>
-<p class="meta">Ultima actualizare: 14 decembrie 2026 · Versiunea 10 · <a href="../kosullar.html">Türkçe</a></p>
-<p class="en">Aceasta este o traducere a originalului în limba turcă, oferită pentru comoditate. Dacă cele două texte diferă, prevalează <a href="../kosullar.html">textul în limba turcă</a>.</p>
+<p class="meta">În vigoare din 24 decembrie 2026 · Versiunea 11</p>
 <p class="diller"><a href="../kosullar.html" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/terms.html" lang="en" hreflang="en">English</a> · <a href="../de/terms.html" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="../es/terms.html" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/terms.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="../ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <strong lang="ro">Română</strong> · <a href="../pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/terms.html" lang="bg" hreflang="bg">Български</a> · <a href="../cs/terms.html" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/terms.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/terms.html" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/terms.html" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/terms.html" lang="id" hreflang="id">Bahasa Indonesia</a></p>
+<p class="en">Această pagină este scrisă pentru cei care locuiesc în România sau în Republica Moldova. Dacă locuiți în altă țară, puteți alege mai sus altă pagină; angajamentele de bază din această pagină sunt valabile pentru toată lumea.</p>
 
 <nav>
 <strong>Cuprins</strong>
 <ul>
-  <li><a href="#summary">Rezumat</a></li>
-  <li><a href="#parties">1. Părțile și acceptarea</a></li>
-  <li><a href="#nature">2. Ce este și ce nu este Aplicația</a></li>
-  <li><a href="#licence">3. Dreptul de utilizare</a></li>
-  <li><a href="#account">4. Contul și vârsta</a></li>
-  <li><a href="#free">5. Funcțiile gratuite și Premium</a></li>
-  <li><a href="#subscriptions">6. Abonamente și achiziții</a></li>
-  <li><a href="#content">7. Conținutul utilizatorului și comportamentul</a></li>
-  <li><a href="#ip">8. Proprietatea intelectuală</a></li>
-  <li><a href="#availability">9. Continuitatea serviciului</a></li>
-  <li><a href="#liability">10. Limitarea răspunderii</a></li>
-  <li><a href="#termination">11. Încetarea</a></li>
-  <li><a href="#apple">12. Prevederi Apple pentru utilizatorii de iPhone</a></li>
-  <li><a href="#changes">13. Modificări</a></li>
-  <li><a href="#law">14. Legea aplicabilă</a></li>
-  <li><a href="#contact">15. Contact</a></li>
+  <li><a href="#ozet">Pe scurt</a></li>
+  <li><a href="#taraflar">1. Cine suntem și când se aplică acești termeni</a></li>
+  <li><a href="#saglik">2. In1 nu este un dispozitiv medical</a></li>
+  <li><a href="#kullanim">3. Folosirea aplicației</a></li>
+  <li><a href="#hesap">4. Contul dvs.</a></li>
+  <li><a href="#premium">5. Ce este gratuit și ce adaugă Premium</a></li>
+  <li><a href="#abonelik">6. Cumpărarea, reînnoirea și anularea Premium</a></li>
+  <li><a href="#cayma">7. Dreptul de retragere și rambursările</a></li>
+  <li><a href="#fiyat">8. Modificarea prețului</a></li>
+  <li><a href="#icerik">9. Conținutul dvs. și folosirea corectă</a></li>
+  <li><a href="#fikri">10. Drepturile noastre și sursele de date</a></li>
+  <li><a href="#hizmet">11. Disponibilitatea și modificarea aplicației</a></li>
+  <li><a href="#sorumluluk">12. Dacă ceva nu merge bine: drepturile dvs. și răspunderea noastră</a></li>
+  <li><a href="#sona-erme">13. Încetarea contractului</a></li>
+  <li><a href="#apple">14. Termeni suplimentari pentru utilizatorii de iPhone</a></li>
+  <li><a href="#degisiklik">15. Modificarea acestor termeni</a></li>
+  <li><a href="#hukuk">16. Legea aplicabilă, instanțele și litigiile</a></li>
+  <li><a href="#ulkeler">17. Dacă locuiți în Republica Moldova</a></li>
+  <li><a href="#iletisim">18. Contact</a></li>
 </ul>
 </nav>
 
-<h2 id="summary">Rezumat</h2>
+<h2 id="ozet">Pe scurt</h2>
 <ul>
-  <li><strong>Tot ce funcționează pe telefonul dvs. este gratuit și nelimitat.</strong> Sunt plătite numai funcțiile care folosesc serverul nostru: copia în cloud și trecerea pe alt telefon.</li>
-  <li><strong>In1 nu este un dispozitiv medical</strong> și nu oferă sfaturi medicale.</li>
-  <li><strong>Abonamentele se cumpără prin Google Play sau App Store</strong>, se reînnoiesc automat și se anulează tot din acel magazin. Ștergerea contului nu vă anulează abonamentul.</li>
-  <li>Pentru datele dvs. cu caracter personal se aplică <a href="./">Politica de confidențialitate</a>.</li>
+  <li>Tot ce funcționează pe telefonul dvs. este gratuit. Este cu plată numai copia în cloud, care folosește serverul nostru (Premium).</li>
+  <li>In1 nu este un dispozitiv medical și nu oferă sfaturi medicale.</li>
+  <li>Premium se cumpără și se anulează în Google Play sau în App Store. Se reînnoiește automat până când îl anulați. Ștergerea aplicației sau a contului nu îl anulează.</li>
+  <li>Cum folosim datele dvs. scrie în <a href="./">Politica de confidențialitate</a>.</li>
 </ul>
 
-<h2 id="parties">1. Părțile și acceptarea</h2>
-<p>1.1. Prezenții termeni reglementează relația dintre dvs. („Utilizatorul”), care folosiți aplicația In1 („Aplicația”), și Ali Emre CİNEMRE, care dezvoltă și administrează Aplicația („Platforma”, „noi”). Datele de contact ale Platformei se află în <a href="#contact">secțiunea 15</a>.</p>
-<p>1.2. Prin descărcarea sau folosirea Aplicației acceptați prezenții termeni. Dacă nu îi acceptați, nu folosiți Aplicația.</p>
-<p>1.3. Modul în care sunt prelucrate datele dvs. cu caracter personal este descris într-un document separat, <a href="./">Politica de confidențialitate și nota de informare</a>.</p>
+<h2 id="taraflar">1. Cine suntem și când se aplică acești termeni</h2>
+<p>In1 („aplicația”) este dezvoltată și administrată de Ali Emre CİNEMRE, persoană fizică din Turcia („noi”). Adresa și e-mailul sunt în <a href="#iletisim">secțiunea 18</a>.</p>
+<p>Acești termeni se aplică atunci când creați un cont sau cumpărați Premium. Linkul către textul complet se află pe pagina de conectare, pe pagina Premium și în Meniu › Confidențialitate și informații legale › Termeni de utilizare. Dacă folosiți aplicația fără cont, se aplică numai avertismentele privind sănătatea (<a href="#saglik">secțiunea 2</a>), dreptul de folosire (<a href="#kullanim">secțiunea 3</a>), regulile de folosire corectă (<a href="#icerik">secțiunea 9</a>) și, pentru versiunea din App Store, termenii suplimentari pentru utilizatorii de iPhone (<a href="#apple">secțiunea 14</a>).</p>
+<p>Limba contractului este limba română. Puteți salva sau tipări acest text.</p>
 
-<h2 id="nature">2. Ce este și ce nu este Aplicația</h2>
-<p>2.1. In1 este un instrument cu care vă puteți planifica și urmări antrenamentele, mesele și măsurătorile corporale. Vă puteți crea propriile programe, rețete și planuri sau, dacă doriți, puteți folosi programele pregătite de Aplicație.</p>
-<p>2.2. <strong>Aplicația nu este un dispozitiv medical și nu oferă diagnostic, tratament sau sfaturi medicale.</strong> Țintele de calorii și de macronutrienți calculate de Aplicație se bazează pe formule generale și nu înlocuiesc o evaluare individuală a stării de sănătate.</p>
-<p>2.3. Dacă așteptați un copil sau alăptați, dacă aveți o boală cronică, antecedente de tulburări de alimentație sau luați medicamente în mod regulat ori dacă aveți sub 18 ani, consultați medicul dvs. sau un dietetician înainte de a începe un plan de antrenament sau de alimentație. Dacă în timpul exercițiilor simțiți durere, amețeală sau dificultăți de respirație, opriți-vă și, dacă este necesar, adresați-vă unui medic.</p>
-<p>2.4. Executarea exercițiilor cu o tehnică corectă și cu greutăți potrivite capacității dvs. este responsabilitatea dvs.</p>
-<p>2.5. Dacă vă conectați la cont propriul asistent de inteligență artificială (de exemplu Claude sau ChatGPT), acel asistent este un serviciu terț ales de dvs.; nu noi îl administrăm. Ceea ce vă spune și sugestiile pe care le lasă în Aplicație nu sunt examinate de noi și nu constituie sfaturi medicale; o sugestie intră în înregistrările dvs. numai dacă o acceptați dvs., iar răspunderea pentru sugestiile pe care le acceptați vă aparține. Folosirea asistentului de către dvs. este supusă condițiilor proprii ale companiei care îl oferă. Ce poate citi asistentul este explicat în Politica de confidențialitate (secțiunea 3.8).</p>
+<h2 id="saglik">2. In1 nu este un dispozitiv medical</h2>
+<p>In1 vă ajută să planificați și să notați antrenamente, mese și măsurători. Nu este un dispozitiv medical și nu diagnostichează, nu tratează, nu vindecă și nu previne nicio afecțiune medicală. Țintele de calorii și de macronutrienți vin din formule generale și nu înlocuiesc sfatul personalizat al unui specialist din domeniul sănătății.</p>
+<p>Întrebați un medic sau un dietetician înainte de a începe un plan de antrenament sau de alimentație dacă sunteți însărcinată sau alăptați, dacă aveți o boală cronică ori ați avut o tulburare de alimentație, dacă luați regulat medicamente sau dacă aveți sub 18 ani. Opriți antrenamentul și cereți ajutor medical dacă simțiți durere, amețeală sau dificultăți de respirație. Alegeți greutăți și exerciții care vi se potrivesc și învățați tehnica corectă.</p>
+<p>Nu promitem o anumită greutate, o anumită formă fizică sau un anumit rezultat pentru sănătate.</p>
 
-<h2 id="licence">3. Dreptul de utilizare</h2>
-<p>3.1. Vă acordăm un drept de utilizare netransferabil, neexclusiv și revocabil, pentru a folosi Aplicația pe dispozitivele Android și iPhone pe care le dețineți sau le folosiți, în scopuri personale și necomerciale. Se aplică și regulile de utilizare ale magazinului din care ați descărcat Aplicația (Google Play sau App Store).</p>
-<p>3.2. Nu aveți voie:</p>
+<h2 id="kullanim">3. Folosirea aplicației</h2>
+<p>Puteți folosi aplicația gratuit, pe dispozitivele Android și iPhone pe care le dețineți sau le folosiți, în scopuri personale, necomerciale. Acest drept este personal și nu poate fi transmis altcuiva. Se aplică și regulile magazinului din care ați descărcat aplicația.</p>
+<p>Vă rugăm:</p>
 <ul>
-  <li>să copiați Aplicația, să o modificați, să încercați să obțineți codul ei sursă (inginerie inversă), să o închiriați, să o vindeți sau să o distribuiți altora (cu excepția cazurilor în care legea permite acest lucru în mod imperativ);</li>
-  <li>să încercați să accesați serverul nostru din afara Aplicației, cu instrumente automate sau în scopul de a ajunge la date care nu v-au fost puse la dispoziție, ori să încercați să ocoliți măsurile de securitate;</li>
-  <li>să supraîncărcați serverul sau să perturbați funcționarea Aplicației;</li>
-  <li>să folosiți contul altei persoane sau să deschideți un cont în numele altcuiva;</li>
-  <li>să folosiți Aplicația într-un scop contrar legii.</li>
+  <li>să nu copiați, să nu modificați, să nu închiriați și să nu vindeți aplicația și să nu încercați să obțineți codul ei sursă, în afara cazurilor în care legea o permite;</li>
+  <li>să nu ajungeți la serverul nostru altfel decât prin aplicație, să nu încercați să obțineți datele altor persoane, să nu ocoliți măsurile de securitate și să nu supraîncărcați serverul;</li>
+  <li>să nu folosiți contul altcuiva și să nu folosiți aplicația pentru ceva ilegal.</li>
 </ul>
 
-<h2 id="account">4. Contul și vârsta</h2>
-<p>4.1. Puteți folosi Aplicația fără să deschideți un cont. Contul este necesar pentru copia în cloud și pentru trecerea pe alt telefon și se poate deschide numai cu contul dvs. Google sau (pe iPhone) cu contul dvs. Apple. Deschiderea unui cont este gratuită.</p>
-<p>4.2. Securitatea contului dvs. depinde de securitatea contului Google sau Apple cu care vă conectați. În Aplicație nu există o parolă separată.</p>
-<p>4.3. Un cont rămâne deschis în același timp pe cel mult un telefon și un dispozitiv cu ecran mare (tabletă sau computer): când vă conectați cu același cont pe alt dispozitiv de același tip, sesiunea de conectare de pe dispozitivul anterior de acel tip se închide. Înregistrările de pe telefonul dvs. nu sunt afectate de acest lucru.</p>
-<p>4.4. Aplicația nu se adresează copiilor sub 13 ani.</p>
+<h2 id="hesap">4. Contul dvs.</h2>
+<p>Nu aveți nevoie de cont pentru a folosi aplicația. Aveți nevoie de unul pentru a cumpăra Premium și pentru copia în cloud. Îl creați cu contul dvs. Google sau, pe iPhone, cu contul dvs. Apple; este gratuit. Nu există o parolă In1, așa că aveți grijă de contul Google sau Apple cu care vă conectați.</p>
+<p>Un cont poate fi conectat în același timp pe cel mult un telefon și un dispozitiv cu ecran mare (de exemplu, o tabletă Android). Un iPad folosește versiunea pentru iPhone și contează ca telefon. Dacă vă conectați pe alt dispozitiv de același tip, dispozitivul anterior este deconectat la următoarea deschidere a aplicației pe el. Înregistrările de pe el rămân, dar copierea automată se oprește acolo până când vă conectați din nou.</p>
+<p>Dacă nu aveți încă 18 ani, vă rugăm să cumpărați Premium numai cu acordul unui părinte sau al altui reprezentant legal.</p>
 
-<h2 id="free">5. Funcțiile gratuite și Premium</h2>
-<p>5.1. Toate funcțiile care rulează pe telefonul dvs. (înregistrările de antrenament și de alimentație, șabloanele, rețetele, planurile, ciclurile, măsurătorile, istoricul și programele pregătite de Aplicație) sunt gratuite și nu au limite de număr.</p>
-<p>5.2. Funcțiile plătite ale Aplicației („Premium”) sunt cele care folosesc serverul nostru: copia în cloud, restabilirea din cloud și trecerea pe alt telefon.</p>
+<h2 id="premium">5. Ce este gratuit și ce adaugă Premium</h2>
+<p><strong>Gratuit:</strong> tot ce funcționează pe telefonul dvs., inclusiv jurnalele de antrenament și de alimentație, șabloanele, rețetele, planurile, ciclurile, măsurătorile, istoricul și programele pe care le pregătește aplicația. Nu limităm numărul celor pe care le păstrați; există doar câteva limite tehnice (de exemplu, un ciclu poate avea cel mult 52 de săptămâni).</p>
+<p><strong>Premium:</strong> copia în cloud, restabilirea din cloud, mutarea înregistrărilor pe alt telefon și sincronizarea a două dispozitive cu același cont. Copia poate cuprinde până la 15.000 de înregistrări sau 20 MB pentru fiecare cont, mult peste ce cere folosirea obișnuită; dacă ajungeți vreodată la această limită, aplicația vă anunță.</p>
+<p>Există două planuri, lunar și anual. Amândouă oferă aceleași funcții. Premium este legat de contul In1 cu care l-ați cumpărat: cu acel cont funcționează pe Android și pe iPhone, indiferent de magazin, dar nu funcționează cu alt cont In1.</p>
+<p><strong>Ce nu cuprinde copia:</strong> fotografiile de progres și exercițiile create de dvs., cu fotografiile și videoclipurile lor. Dacă pierdeți telefonul sau aplicația este ștearsă, vă puteți restabili celelalte înregistrări numai dacă ați făcut înainte o copie în cloud, vă conectați cu același cont și aveți Premium în acel moment. Păstrați separat copii ale fotografiilor la care țineți.</p>
 
-<h2 id="subscriptions">6. Abonamente și achiziții</h2>
-<p>6.1. <strong>Achiziția.</strong> Abonamentul Premium se cumpără prin Google Play pe Android și prin App Store pe iPhone. Prețul, durata și condițiile de reînnoire sunt afișate în ecranul de plată al magazinului înainte de cumpărare. Plata este încasată de magazin; datele cardului și celelalte date de plată nu ajung la noi.</p>
-<p>6.2. <strong>Reînnoirea automată.</strong> Dacă nu le anulați, abonamentele se reînnoiesc automat pentru aceeași perioadă la sfârșitul fiecărei perioade, iar contravaloarea lor este percepută din contul dvs. din magazin. În App Store, pentru a opri reînnoirea, trebuie să anulați cu cel puțin 24 de ore înainte de sfârșitul perioadei curente.</p>
-<p>6.3. <strong>Anularea.</strong> Vă anulați abonamentul din magazinul din care l-ați cumpărat: pe Android, Google Play › Plăți și abonamente › Abonamente; pe iPhone, Configurări › numele dvs. › Abonamente. După anulare puteți folosi în continuare Premium până la sfârșitul perioadei pentru care ați plătit. <strong>Ștergerea Aplicației sau ștergerea contului dvs. nu anulează abonamentul.</strong></p>
-<p>6.4. <strong>Când se încheie Premium.</strong> Înregistrările de pe telefonul dvs. rămân la locul lor, iar funcțiile gratuite continuă să funcționeze; numai funcțiile care depind de server nu mai pot fi folosite.</p>
-<p>6.5. <strong>Rambursări.</strong> Deoarece plata este încasată de magazin, cererile de rambursare se soluționează tot prin magazinul din care ați cumpărat, conform politicii de rambursare a acelui magazin: Google Play pe Android, Apple pe iPhone. Drepturile dvs. legale de consumator (inclusiv dreptul legal de retragere pentru utilizatorii din Uniunea Europeană) rămân neafectate.</p>
-<p>6.6. <strong>Modificarea prețurilor.</strong> Putem modifica prețurile abonamentelor. Noul preț vă este comunicat în prealabil, conform regulilor magazinului, și se aplică de la următoarea reînnoire; dacă magazinul vă cere acordul și nu vi-l dați, abonamentul nu se reînnoiește.</p>
-<p>6.7. <strong>Perioada de test închis.</strong> Pe durata testului închis care precedă lansarea publică a Aplicației, Premium a fost oferit gratuit. Perioada de test s-a încheiat odată cu lansarea publică a Aplicației, iar această utilizare gratuită s-a încheiat automat odată cu ea; nu a început nicio plată fără știrea dvs.</p>
-
-<h2 id="content">7. Conținutul utilizatorului și comportamentul</h2>
-<p>7.1. Conținutul pe care îl introduceți în Aplicație (înregistrările, rețetele, fotografiile de progres, exercițiile dvs. proprii, împreună cu fotografiile și videoclipurile acestora) vă aparține. Ne acordați numai permisiunea de a păstra, de a prelucra și de a afișa în Aplicație acest conținut, în măsura necesară funcționării Aplicației.</p>
-<p>7.2. Răspunderea pentru conținutul pe care îl scrieți vă aparține. Nu tolerăm conținutul nepotrivit și abuzurile. Nu aveți voie să scrieți sau să partajați conținut care include:</p>
+<h2 id="abonelik">6. Cumpărarea, reînnoirea și anularea Premium</h2>
+<p><strong>Vânzătorul și plata.</strong> Serviciul îl furnizăm întotdeauna noi. De la cine cumpărați abonamentul depinde de magazin și de țară:</p>
 <ul>
-  <li>insulte, hărțuire, amenințări, discurs instigator la ură sau discriminare;</li>
-  <li>conținut obscen sau violent;</li>
-  <li>afirmații înșelătoare despre sănătate, promisiuni de vindecare a bolilor, recomandări de medicamente sau de produse medicale;</li>
-  <li>datele cu caracter personal ale altor persoane sau proprietatea intelectuală a altora;</li>
-  <li>publicitate, mesaje nesolicitate sau orice conținut contrar legii.</li>
+  <li>App Store: cumpărați de la Apple Distribution International Ltd., Irlanda.</li>
+  <li>Google Play, în România: până la 28 februarie 2027 cumpărați de la Google Commerce Limited, Irlanda. Pentru achizițiile făcute începând cu 1 martie 2027, vânzătorul suntem noi.</li>
+  <li>Google Play, în Republica Moldova: vânzătorul suntem noi, iar Google încasează plata.</li>
 </ul>
-<p>7.3. Putem elimina fără notificare prealabilă conținutul care încalcă aceste reguli și putem restricționa sau închide contul care le-a încălcat. Sesizările le puteți trimite la adresa de e-mail din <a href="#contact">secțiunea 15</a>; le examinăm în cel mult 24 de ore.</p>
+<p>Magazinul vă arată prețul, perioada și reînnoirea înainte să confirmați, încasează plata și vă trimite confirmarea. Datele cardului dvs. nu ajung niciodată la noi.</p>
+<p><strong>Reînnoirea.</strong> Premium se reînnoiește automat pentru încă o lună sau încă un an, iar magazinul încasează de fiecare dată prețul planului ales, până când anulați. Noi nu vă cerem niciun preaviz pentru anulare.</p>
+<p><strong>Anularea.</strong> Puteți anula oricând, în magazinul din care ați cumpărat Premium:</p>
+<ul>
+  <li>Android: Google Play › Plăți și abonamente › Abonamente (<a href="https://support.google.com/googleplay/answer/7018481">ajutor</a>)</li>
+  <li>iPhone: Configurări › numele dvs. › Abonamente (<a href="https://support.apple.com/118428">ajutor</a>)</li>
+</ul>
+<p>Pentru a evita următoarea plată, anulați cu cel puțin două zile înainte de data reînnoirii: Apple poate încasa plata cu până la 24 de ore înainte de începerea noii perioade, iar Google Play, în funcție de țară, cu până la 48 de ore înainte. După anulare păstrați Premium până la sfârșitul perioadei plătite. <strong>Ștergerea aplicației sau a contului dvs. In1 nu anulează abonamentul.</strong></p>
+<p><strong>Schimbarea planului.</strong> Puteți trece de la planul lunar la cel anual și invers din aplicație, pe un telefon care folosește magazinul din care ați cumpărat. Magazinul stabilește de când se aplică schimbarea.</p>
+<p><strong>Când Premium se încheie</strong> sau când plata pentru reînnoire nu reușește și s-a încheiat și perioada de grație acordată de magazin, înregistrările de pe telefon rămân și tot ce este gratuit funcționează mai departe. Copierea automată se oprește și copia nu mai poate fi descărcată în aplicație. Ea nu se șterge: o puteți șterge oricând, vă puteți abona din nou sau ne puteți cere gratuit datele din ea.</p>
 
-<h2 id="ip">8. Proprietatea intelectuală</h2>
-<p>8.1. Aplicația, inclusiv software-ul, designul, numele și sigla In1, imaginile și videoclipurile exercițiilor, textele și compilarea bibliotecii de alimente, aparține Platformei sau licențiatorilor acesteia. Prezenții termeni nu vă acordă niciun alt drept în afară de dreptul de utilizare de la 3.1.</p>
-<p>8.2. Valorile nutriționale sunt compilate din surse oficiale de date accesibile publicului; sursele și licențele acestora sunt enumerate pe pagina „Surse de date” din Aplicație.</p>
+<h2 id="cayma">7. Dreptul de retragere și rambursările</h2>
+<p>Dacă locuiți în România, vă puteți retrage din contract în 14 zile de la cumpărarea abonamentului Premium, fără să dați vreun motiv (art. 9 din Ordonanța de urgență a Guvernului (OUG) nr. 34/2014). Cele 14 zile se numără de la prima cumpărare, nu de la fiecare reînnoire. Dacă locuiți în Republica Moldova, citiți <a href="#ulkeler">secțiunea 17</a>.</p>
+<p>Anunțați vânzătorul că vă retrageți. Este suficientă o declarație clară, cu cuvintele dvs., trimisă înainte să treacă cele 14 zile:</p>
+<ul>
+  <li><strong>App Store:</strong> în contul dvs. Apple, deschideți „Istoric achiziții”, alegeți comanda și apăsați „Retragere tranzacție” sau scrieți la rightofwithdrawal@apple.com. Pașii și formularul Apple sunt în <a href="https://www.apple.com/legal/internet-services/itunes/ro/terms.html">Termenii și condițiile pentru Servicii multimedia Apple</a>.</li>
+  <li><strong>Google Play, achiziții până la 28 februarie 2027:</strong> folosiți <a href="https://support.google.com/googleplay/contact/withdrawal_form">formularul de retragere al Google</a> sau scrieți la Google Commerce Limited, c/o Customer Support, 70 Sir John Rogerson's Quay, Dublin 2, D02R296, Irlanda.</li>
+  <li><strong>Google Play, achiziții începând cu 1 martie 2027:</strong> scrieți-ne la <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> sau la adresa poștală din <a href="#iletisim">secțiunea 18</a>. Puteți folosi formularul de mai jos, dar nu este obligatoriu.</li>
+</ul>
+<div class="kutu"><strong>Model de formular de retragere</strong><br>(se completează și se trimite numai dacă doriți să vă retrageți din contract)<br>Către: Ali Emre CİNEMRE, Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye, in1destek@gmail.com<br>Vă informez prin prezenta cu privire la retragerea mea din contractul referitor la prestarea următorului serviciu: In1 Premium<br>Comandat la data:<br>Numele consumatorului:<br>Adresa consumatorului:<br>E-mailul contului In1:<br>Data:<br>Semnătura (numai dacă formularul este trimis pe hârtie):</div>
+<p>Vânzătorul vă rambursează banii în cel mult 14 zile de la data la care află că v-ați retras, prin aceeași metodă de plată și fără costuri pentru dvs. Dacă ați cerut expres ca Premium să înceapă în cursul celor 14 zile și ați primit informațiile cerute de lege, vânzătorul poate păstra o sumă proporțională cu serviciul furnizat până atunci.</p>
+<p>Și în alte situații puteți cere magazinului o rambursare: pentru Google Play, din <a href="https://support.google.com/googleplay/answer/15575720">pagina de ajutor Google</a>; pentru App Store, la <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Scrieți-ne și nouă dacă ceva nu merge.</p>
+<p>Dacă magazinul rambursează o plată și pune capăt abonamentului, Premium se oprește imediat; înregistrările de pe telefon și copia din cloud nu se șterg.</p>
 
-<h2 id="availability">9. Continuitatea serviciului</h2>
-<p>9.1. Continuăm să dezvoltăm Aplicația; putem adăuga, modifica sau elimina funcții. Dacă eliminăm o funcție plătită, vom anunța acest lucru în prealabil în Aplicație.</p>
-<p>9.2. Funcțiile care depind de server pot fi temporar indisponibile din cauza lucrărilor de întreținere, a defecțiunilor sau a întreruperilor la furnizorii noștri de infrastructură. Funcțiile care rulează pe telefonul dvs. funcționează și fără internet.</p>
-<p>9.3. Înregistrările de pe telefonul dvs. sunt păstrate numai pe acel telefon. Dacă telefonul se pierde sau se defectează ori dacă Aplicația este ștearsă, puteți restabili aceste înregistrări numai dacă ați făcut o copie în cloud. Fotografiile de progres nu intră în copia în cloud; se pierd împreună cu telefonul.</p>
+<h2 id="fiyat">8. Modificarea prețului</h2>
+<p>Putem modifica prețul numai din aceste motive: costuri mai mari sau mai mici pentru servere și găzduire, comisioanele magazinelor, taxe și impozite, cursul de schimb, obligații legale noi sau mai multe funcții în Premium. O perioadă pe care ați plătit-o deja nu se scumpește niciodată.</p>
+<p>Magazinul vă anunță înainte ca prețul nou să se aplice (în România, cu cel puțin 30 de zile înainte), iar până atunci puteți anula fără niciun cost. În România, pentru un abonament din Google Play, un preț mai mare se aplică numai dacă îl acceptați expres. Și în celelalte cazuri în care legea sau magazinul cere acordul dvs., prețul nou se aplică numai dacă sunteți de acord. Fără acest acord, abonamentul se încheie la sfârșitul perioadei plătite.</p>
 
-<h2 id="liability">10. Limitarea răspunderii</h2>
-<p>10.1. Aplicația este oferită „ca atare”. Nu garantăm că va funcționa fără întreruperi sau fără erori și nici că veți obține un anumit rezultat (greutate, performanță, sănătate).</p>
-<p>10.2. Nu răspundem pentru prejudiciile rezultate din aplicarea de către dvs. a programelor și planurilor din Aplicație ori din comunicările și plățile din afara Aplicației.</p>
-<p>10.3. Dacă vă cauzăm un prejudiciu care decurge din prezenții termeni, suma maximă pe care o vom plăti este contravaloarea abonamentelor pe care ni le-ați plătit în cele douăsprezece luni anterioare producerii prejudiciului; dacă nu ați efectuat nicio plată, această sumă este zero. Prejudiciile indirecte, precum pierderea de profit sau pierderea de date, nu sunt acoperite.</p>
-<p>10.4. Limitele de mai sus nu se aplică dacă am cauzat prejudiciul cu intenție sau din culpă gravă, în cazul prejudiciilor aduse vieții sau sănătății și în celelalte cazuri în care legea nu permite limitarea. Drepturile dvs. legale de consumator rămân neafectate.</p>
+<h2 id="icerik">9. Conținutul dvs. și folosirea corectă</h2>
+<p>Ce introduceți în aplicație este al dvs. Păstrăm și prelucrăm acest conținut numai pentru ca aplicația să funcționeze pentru dvs. În prezent, utilizatorii nu pot vedea conținutul altor utilizatori.</p>
+<p>Vă rugăm să nu păstrați și să nu trimiteți nimic ilegal, jignitor, amenințător sau care incită la ură și nici afirmații înșelătoare despre sănătate, date cu caracter personal ale altora sau lucrări care aparțin altora. Dacă credeți că ceva legat de In1 este ilegal, scrieți la <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> și spuneți-ne despre ce este vorba, unde se află și de ce îl considerați ilegal. Fiecare sesizare este analizată de o persoană, care vă răspunde prin e-mail. Dacă eliminăm un conținut sau restricționăm un cont din cauza conținutului său, vă comunicăm motivele prin e-mail.</p>
+<p>Această adresă de e-mail este și punctul nostru de contact pentru utilizatori și autorități potrivit Regulamentului (UE) 2022/2065 privind serviciile digitale (art. 11 și 12). Autoritățile sunt rugate să ne scrie în engleză.</p>
 
-<h2 id="termination">11. Încetarea</h2>
-<p>11.1. Puteți înceta oricând să folosiți Aplicația. Puteți cere ștergerea contului dvs. din Aplicație (Meniu › Profil › Ștergeți contul meu) sau prin e-mail; detaliile privind datele care se șterg se află în secțiunea 11 a Politicii de confidențialitate. Nu uitați să vă anulați separat abonamentul din magazin (6.3).</p>
-<p>11.2. Dacă încălcați prezenții termeni, vă putem restricționa sau închide contul. În cazul încălcărilor care nu sunt grave, vă avertizăm mai întâi.</p>
+<h2 id="fikri">10. Drepturile noastre și sursele de date</h2>
+<p>Aplicația, împreună cu software-ul, designul, numele, sigla, imaginile și videoclipurile exercițiilor, textele și biblioteca de alimente, ne aparține nouă sau celor care ne-au acordat licențe. Primiți numai dreptul de folosire descris în <a href="#kullanim">secțiunea 3</a>.</p>
+<p>Valorile nutriționale provin din tabele alimentare oficiale și publice; unele sunt convertite sau recalculate, pentru ca toate alimentele să urmeze aceeași regulă. Sursele și, acolo unde ele indică una, licențele lor sunt enumerate în Meniu › Confidențialitate și informații legale › Surse de date.</p>
 
-<h2 id="apple">12. Prevederi Apple pentru utilizatorii de iPhone</h2>
-<p>Dacă ați descărcat Aplicația din App Store, se aplică în plus următoarele:</p>
-<p>12.1. Prezenții termeni sunt încheiați între dvs. și Platformă, nu cu Apple Inc. („Apple”). Răspunderea pentru Aplicație și pentru conținutul acesteia o poartă exclusiv Platforma, nu Apple.</p>
-<p>12.2. Dreptul dvs. de utilizare se limitează la utilizarea pe produsele marca Apple pe care le dețineți sau pe care le controlați, în conformitate cu regulile de utilizare din Termenii și condițiile pentru Servicii multimedia Apple (Apple Media Services Terms and Conditions); totuși, Aplicația poate fi accesată și folosită și de alte conturi asociate cumpărătorului prin Partajare familială sau prin achiziții în volum (această excepție privește Aplicația însăși; achizițiile din Aplicație nu se partajează prin Partajare familială).</p>
-<p>12.3. Întreținerea și asistența pentru Aplicație sunt responsabilitatea exclusivă a Platformei; Apple nu are absolut nicio obligație de a furniza servicii de întreținere și asistență pentru Aplicație.</p>
-<p>12.4. Dacă Aplicația nu respectă o garanție aplicabilă, puteți notifica Apple, iar Apple vă va rambursa prețul de achiziție plătit pentru Aplicație, dacă este cazul. În măsura maximă permisă de lege, Apple nu are absolut nicio altă obligație de garanție cu privire la Aplicație, iar orice alte pretenții, pierderi, obligații, daune, costuri sau cheltuieli care decurg din nerespectarea unei garanții sunt responsabilitatea exclusivă a Platformei.</p>
-<p>12.5. Platforma, nu Apple, răspunde de soluționarea pretențiilor formulate de dvs. sau de terți în legătură cu Aplicația ori cu deținerea și folosirea ei de către dvs.; aceste pretenții includ, fără a se limita la acestea: (i) pretențiile privind răspunderea pentru produse; (ii) orice afirmație potrivit căreia Aplicația nu respectă o cerință legală sau de reglementare aplicabilă; și (iii) pretențiile întemeiate pe legislația privind protecția consumatorilor, confidențialitatea sau pe o legislație similară.</p>
-<p>12.6. Dacă un terț afirmă că Aplicația ori deținerea și folosirea ei de către dvs. îi încalcă drepturile de proprietate intelectuală, investigarea, apărarea, soluționarea pe cale amiabilă și stingerea acestei pretenții sunt responsabilitatea exclusivă a Platformei, nu a Apple.</p>
-<p>12.7. Declarați și garantați că nu vă aflați într-o țară supusă unui embargo al guvernului SUA sau considerată de guvernul SUA drept țară „care sprijină terorismul” și că nu figurați pe nicio listă a guvernului SUA cu persoane interzise sau restricționate.</p>
-<p>12.8. Când folosiți Aplicația, trebuie să respectați condițiile contului dvs. Apple și ale celorlalte servicii terțe pe care le folosiți.</p>
-<p>12.9. Apple și filialele Apple sunt, în temeiul prezenților termeni, terți beneficiari; când acceptați prezenții termeni, Apple dobândește dreptul (și se consideră că a acceptat acest drept) de a-i pune în aplicare împotriva dvs. în calitate de terț beneficiar.</p>
+<h2 id="hizmet">11. Disponibilitatea și modificarea aplicației</h2>
+<p>Ce funcționează pe telefonul dvs. nu are nevoie de internet. Funcțiile care folosesc serverul nostru pot fi o vreme indisponibile, din cauza lucrărilor de mentenanță, a defecțiunilor sau a întreruperilor la furnizorii noștri.</p>
+<p>Dezvoltăm aplicația în continuare și putem adăuga sau modifica funcții. Modificăm sau eliminăm o funcție plătită numai dintr-un motiv întemeiat: securitate, o obligație legală, o schimbare la Apple, la Google sau la furnizorul nostru de găzduire ori abuzuri. Modificarea nu vă aduce costuri în plus și vă anunțăm înainte. Dacă modificarea înrăutățește accesul dvs. la Premium sau folosirea lui, iar efectul nu este minor, vă informăm din timp prin e-mail. Puteți atunci să puneți capăt contractului fără niciun cost, în 30 de zile de la primirea informării sau de la modificare, dacă aceasta are loc mai târziu, și primiți înapoi ce ați plătit pentru timpul nefolosit.</p>
 
-<h2 id="changes">13. Modificări</h2>
-<p>13.1. Putem modifica prezenții termeni. La fiecare modificare se schimbă data și numărul versiunii de mai sus. Orice modificare importantă care vă afectează drepturile sau plățile o anunțăm în Aplicație înainte de intrarea ei în vigoare.</p>
-<p>13.2. Dacă după o modificare continuați să folosiți Aplicația, înseamnă că acceptați noua versiune. Dacă nu o acceptați, puteți înceta să folosiți Aplicația și puteți cere ștergerea contului dvs.</p>
+<h2 id="sorumluluk">12. Dacă ceva nu merge bine: drepturile dvs. și răspunderea noastră</h2>
+<p><strong>Garanția legală de conformitate.</strong> În România, pentru Premium beneficiați de garanția legală de conformitate pentru serviciile digitale (OUG nr. 141/2021). În Republica Moldova aveți drepturile prevăzute de Legea nr. 247/2024 pentru serviciile digitale care nu sunt conforme. Dacă Premium nu funcționează așa cum este descris sau cum vă puteți aștepta în mod rezonabil, puteți cere să remediem gratuit problema. În condițiile legii, puteți cere și o reducere a prețului sau puteți pune capăt contractului. Cât timp durează abonamentul, furnizăm și actualizările de care Premium are nevoie ca să funcționeze corect, inclusiv pe cele de securitate. Cel mai simplu este să ne scrieți întâi nouă ce nu merge.</p>
+<p><strong>Răspunderea noastră.</strong> Răspundem potrivit legii pentru prejudiciile pe care vi le cauzăm. Nimic din acești termeni nu exclude și nu limitează răspunderea noastră pentru intenție sau culpă gravă, pentru deces, vătămare corporală sau afectarea sănătății și nici pentru neîndeplinirea obligațiilor noastre din contract.</p>
+<p>Drepturile dvs. potrivit legislației privind răspunderea pentru produsele defecte și dreptul la despăgubiri pentru încălcarea regulilor de protecție a datelor nu sunt afectate.</p>
 
-<h2 id="law">14. Legea aplicabilă</h2>
-<p>14.1. Prezenților termeni li se aplică legea turcă.</p>
-<p>14.2. Pentru litigii sunt competente instanțele și birourile de executare de la domiciliul Platformei. Dreptul dvs., în calitate de consumator, de a vă adresa comisiilor de arbitraj pentru consumatori și instanțelor pentru consumatori rămâne neafectat. Dacă locuiți în afara Turciei, vi se aplică și dispozițiile de protecție a consumatorului din țara în care locuiți, de la care nu se poate deroga prin contract.</p>
-<p>14.3. Dacă o dispoziție este considerată nevalidă, celelalte dispoziții nu sunt afectate.</p>
+<h2 id="sona-erme">13. Încetarea contractului</h2>
+<p>Puteți înceta oricând să folosiți aplicația și vă puteți șterge contul în Meniu › Profil › Ștergeți contul meu sau prin e-mail (<a href="./#hesap-silme">Politica de confidențialitate</a>). Dacă aveți un abonament în curs, anulați-l și în magazin.</p>
+<p>Putem restricționa sau închide un cont numai pentru o încălcare gravă sau repetată a acestor termeni. Vă avertizăm mai întâi, cu excepția cazului în care nu ar fi rezonabil să așteptăm, și vă comunicăm motivele prin e-mail; puteți contesta răspunzând la acel e-mail. Puteți cere datele din copia dvs. în cloud. Dacă noi oprim Premium înainte de termen, primiți înapoi ce ați plătit pentru timpul nefolosit.</p>
+<p>De asemenea, putem înceta complet să mai oferim Premium sau aplicația, de exemplu dacă nu le mai putem administra. În acest caz vă anunțăm cu cel puțin două luni înainte, primiți înapoi ce ați plătit pentru timpul nefolosit și, până în ziua respectivă, ne puteți cere datele din copia dvs. în cloud.</p>
 
-<h2 id="contact">15. Contact</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (persoană fizică)<br>E-mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Adresă poștală: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>Puteți scrie la aceste adrese pentru orice întrebare, cerere de asistență sau plângere legată de Aplicație.</p>
+<h2 id="apple">14. Termeni suplimentari pentru utilizatorii de iPhone</h2>
+<p>Dacă ați descărcat aplicația din App Store:</p>
+<ol>
+  <li>Acești termeni sunt încheiați între dvs. și noi, nu cu Apple Inc. („Apple”). Numai noi, nu Apple, răspundem de aplicație și de conținutul ei.</li>
+  <li>Licența dvs. se limitează la folosirea aplicației pe produse marca Apple pe care le dețineți sau le controlați, așa cum permit Regulile de utilizare din Termenii și condițiile pentru Servicii multimedia Apple. Aplicația poate fi folosită și de alte conturi asociate cumpărătorului, prin Partajare familială, prin achiziții angro sau de către Contacte de moștenire. Achizițiile din aplicație nu se partajează prin Partajare familială.</li>
+  <li>Numai noi răspundem de mentenanța aplicației și de asistența pentru ea. Apple nu are nicio obligație să le ofere.</li>
+  <li>Dacă aplicația nu respectă o garanție aplicabilă, puteți anunța Apple, iar Apple vă va rambursa prețul de cumpărare al aplicației, dacă a existat unul. În măsura maximă permisă de legea aplicabilă, Apple nu are nicio altă obligație de garanție pentru aplicație. De orice alte pretenții, pierderi, răspunderi, daune, costuri sau cheltuieli cauzate de nerespectarea unei garanții răspundem noi.</li>
+  <li>Noi, nu Apple, răspundem de soluționarea pretențiilor dvs. sau ale unui terț legate de aplicație ori de deținerea și folosirea ei de către dvs., inclusiv a pretențiilor privind răspunderea pentru produse, a celor potrivit cărora aplicația nu respectă o cerință legală sau de reglementare și a celor întemeiate pe legislația privind protecția consumatorilor, protecția vieții private sau pe o legislație asemănătoare.</li>
+  <li>Dacă un terț susține că aplicația ori deținerea și folosirea ei de către dvs. îi încalcă drepturile de proprietate intelectuală, numai noi, nu Apple, răspundem de investigarea acelei pretenții, de apărarea împotriva ei, de soluționarea ei pe cale amiabilă și de stingerea ei.</li>
+  <li>Declarați și garantați că nu vă aflați într-o țară supusă unui embargo al guvernului SUA sau desemnată de guvernul SUA drept țară care „sprijină terorismul” și că nu figurați pe nicio listă a guvernului SUA cu persoane interzise sau supuse restricțiilor.</li>
+  <li>Când folosiți aplicația, trebuie să respectați condițiile terților care vi se aplică, de exemplu pe cele ale operatorului dvs. de telefonie mobilă.</li>
+  <li>Apple și filialele sale sunt terți beneficiari ai acestor termeni. După ce îi acceptați, Apple are dreptul (și se consideră că a acceptat acest drept) de a-i invoca împotriva dvs., în calitate de terț beneficiar.</li>
+</ol>
+
+<h2 id="degisiklik">15. Modificarea acestor termeni</h2>
+<p>Modificăm acești termeni numai dintr-un motiv întemeiat: o lege nouă, securitatea, o schimbare la Apple, la Google sau la furnizorul nostru de găzduire ori funcții noi sau modificate. Vă anunțăm înainte, printr-o actualizare a aplicației care arată modificarea sau prin e-mail, la adresa contului dvs. Se schimbă atunci și data și versiunea de la început.</p>
+<p>O modificare în defavoarea dvs. se aplică numai dacă o acceptați expres. Folosirea în continuare a aplicației sau lipsa unui răspuns nu înseamnă acceptare. Dacă nu sunteți de acord, rămâne valabilă pentru dvs. versiunea anterioară; puteți, de asemenea, să puneți capăt contractului. Dacă nu mai putem oferi Premium în condițiile versiunii anterioare, putem pune și noi capăt contractului, cu un preaviz rezonabil. În ambele cazuri primiți înapoi ce ați plătit pentru timpul nefolosit.</p>
+
+<h2 id="hukuk">16. Legea aplicabilă, instanțele și litigiile</h2>
+<p>Se aplică legea țării în care aveți reședința obișnuită. Vă puteți adresa instanței de la domiciliul dvs.; noi vă putem chema în judecată numai în țara în care locuiți.</p>
+<p>Dacă aveți o nemulțumire, scrieți-ne la <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>; vă răspundem prin e-mail. Nu vă cerem să faceți acest lucru înainte de a vă adresa instanței.</p>
+<p>În România vă puteți adresa și Autorității Naționale pentru Protecția Consumatorilor (ANPC), <a href="https://www.anpc.ro">www.anpc.ro</a>. Pentru Republica Moldova, vedeți <a href="#ulkeler">secțiunea 17</a>.</p>
+<p>Dacă o prevedere nu este valabilă, celelalte rămân în vigoare.</p>
+
+<h2 id="ulkeler">17. Dacă locuiți în Republica Moldova</h2>
+<ul>
+  <li><strong>Dreptul de revocare:</strong> puteți revoca contractul în 14 zile de la încheierea lui, fără motiv (art. 1059-1062 din Codul civil). Este suficient un mesaj clar; puteți folosi și formularul standard de revocare prevăzut de lege sau modelul din <a href="#cayma">secțiunea 7</a>. Banii vi se restituie în cel mult 14 zile de la data la care vânzătorul află de revocare, prin aceeași metodă de plată. Dacă ați cerut expres ca Premium să înceapă în cursul celor 14 zile, se poate reține o sumă proporțională cu serviciul furnizat până atunci (art. 1064 alin. (6)).</li>
+  <li><strong>Dacă ați cumpărat din Google Play,</strong> scrieți-ne la <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>. Rambursarea se face prin Google Play. În primele 48 de ore o puteți cere și direct la <a href="https://support.google.com/googleplay/answer/15574897">Google Play</a>.</li>
+  <li><strong>Dacă ați cumpărat din App Store,</strong> cereți rambursarea la Apple, la <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Dacă Apple vă refuză, scrieți-ne.</li>
+  <li><strong>Anunțarea unui preț nou:</strong> Google Play vă anunță cu cel puțin 30 de zile înainte, iar App Store cu cel puțin 27 de zile înainte pentru planul lunar și cu cel puțin 30 de zile înainte pentru cel anual.</li>
+  <li><strong>Reclamații:</strong> vă puteți adresa <a href="https://consumator.gov.md/ro/contacte">Inspectoratului de Stat pentru Supravegherea Produselor Nealimentare și Protecția Consumatorilor</a>, secretariat@isspnpc.gov.md.</li>
+</ul>
+
+<h2 id="iletisim">18. Contact</h2>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (persoană fizică, nu o firmă)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>E-mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
 
 </body>
 </html>
