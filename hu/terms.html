@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>In1 - Felhasználási feltételek</title>
+<title>In1 – Felhasználási feltételek (ÁSZF)</title>
 <link rel="canonical" href="https://legal.in1app.net/hu/terms.html">
 <link rel="alternate" hreflang="tr" href="https://legal.in1app.net/kosullar.html">
 <link rel="alternate" hreflang="en" href="https://legal.in1app.net/en/terms.html">
@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,140 +57,170 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları'nın İngilizcesi (28 Ekim 2026). Türkçe asıl ../kosullar.html; ikisi
-     birlikte değişir, madde numaraları aynı kalır. 14 December 2026 (Version 10), same day (before publishing): sections 12.1-12.7 and 12.9 (Apple's minimum terms) corrected after the translation review. Same day (before publishing; Ali Emre: "let's add my postal address too"): 4.3 aligned with the device rule in the code (one phone plus one large-screen device, CihazSinifi.kt), 6.7 moved to the past tense like privacy 3.7, and a postal address added to section 15 (the sentence in section 15 now says "these addresses"; the 24-hour review promise in 7.3 stays tied to the e-mail address only, as before). -->
-<h1>In1 - Felhasználási feltételek</h1>
-<p class="meta">Utolsó frissítés: 2026. december 14. · 10. verzió · <a href="../kosullar.html">Türkçe</a></p>
-<p class="en">Ez a török eredeti szöveg kényelmi célból közzétett fordítása. Ha a két szöveg eltér, a <a href="../kosullar.html">török szöveg</a> az irányadó.</p>
+<h1>In1 – Felhasználási feltételek (ÁSZF)</h1>
+<p class="meta">Hatályos: 2026. december 24-től · 11. verzió</p>
 <p class="diller"><a href="../kosullar.html" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/terms.html" lang="en" hreflang="en">English</a> · <a href="../de/terms.html" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="../es/terms.html" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/terms.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="../ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/terms.html" lang="ro" hreflang="ro">Română</a> · <a href="../pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/terms.html" lang="bg" hreflang="bg">Български</a> · <a href="../cs/terms.html" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/terms.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/terms.html" lang="sq" hreflang="sq">Shqip</a> · <strong lang="hu">Magyar</strong> · <a href="../ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/terms.html" lang="id" hreflang="id">Bahasa Indonesia</a></p>
+<p class="en">Ez az oldal a Magyarországon élő olvasóknak készült. Ha más országban élsz, fent választhatsz másik oldalt; az itt leírt alapvető vállalásaink mindenkire vonatkoznak.</p>
 
 <nav>
 <strong>Tartalom</strong>
 <ul>
-  <li><a href="#summary">Röviden</a></li>
-  <li><a href="#parties">1. Felek és elfogadás</a></li>
-  <li><a href="#nature">2. Mi az Alkalmazás, és mi nem</a></li>
-  <li><a href="#licence">3. Használati jog</a></li>
-  <li><a href="#account">4. Fiók és életkor</a></li>
-  <li><a href="#free">5. Ami ingyenes, és a Premium</a></li>
-  <li><a href="#subscriptions">6. Előfizetések és vásárlások</a></li>
-  <li><a href="#content">7. Felhasználói tartalom és magatartás</a></li>
-  <li><a href="#ip">8. Szellemi tulajdon</a></li>
-  <li><a href="#availability">9. A szolgáltatás folyamatossága</a></li>
-  <li><a href="#liability">10. A felelősség korlátozása</a></li>
-  <li><a href="#termination">11. Megszűnés</a></li>
-  <li><a href="#apple">12. Az Apple-lel kapcsolatos rendelkezések iPhone-felhasználóknak</a></li>
-  <li><a href="#changes">13. Módosítások</a></li>
-  <li><a href="#law">14. Alkalmazandó jog</a></li>
-  <li><a href="#contact">15. Kapcsolat</a></li>
+  <li><a href="#ozet">Röviden</a></li>
+  <li><a href="#taraflar">1. Kik vagyunk, és mikor érvényesek ezek a feltételek</a></li>
+  <li><a href="#saglik">2. Az In1 nem orvostechnikai eszköz</a></li>
+  <li><a href="#kullanim">3. Az alkalmazás használata</a></li>
+  <li><a href="#hesap">4. A fiókod</a></li>
+  <li><a href="#premium">5. Mi ingyenes, és mit ad a Premium</a></li>
+  <li><a href="#abonelik">6. A Premium megvásárlása, megújulása és lemondása</a></li>
+  <li><a href="#cayma">7. Elállás, felmondás és visszatérítés</a></li>
+  <li><a href="#fiyat">8. Árváltozás</a></li>
+  <li><a href="#icerik">9. A tartalmaid és a tisztességes használat</a></li>
+  <li><a href="#fikri">10. A jogaink és az adatforrások</a></li>
+  <li><a href="#hizmet">11. A funkciók elérhetősége és az alkalmazás változásai</a></li>
+  <li><a href="#sorumluluk">12. Ha valami nem működik: a jogaid és a felelősségünk</a></li>
+  <li><a href="#sona-erme">13. A szerződés megszűnése</a></li>
+  <li><a href="#apple">14. Kiegészítő feltételek iPhone-felhasználóknak</a></li>
+  <li><a href="#degisiklik">15. A feltételek módosítása</a></li>
+  <li><a href="#hukuk">16. Panaszok, jogviták és az irányadó jog</a></li>
+  <li><a href="#iletisim">17. Impresszum és kapcsolat</a></li>
 </ul>
 </nav>
 
-<h2 id="summary">Röviden</h2>
+<h2 id="ozet">Röviden</h2>
 <ul>
-  <li><strong>Minden, ami a telefonodon fut, ingyenes és korlátlan.</strong> Csak a szerverünket használó funkciók fizetősek: a felhőmentés és a másik telefonra való átállás.</li>
-  <li><strong>Az In1 nem orvostechnikai eszköz</strong>, és nem ad orvosi tanácsot.</li>
-  <li><strong>Az előfizetéseket a Google Playen vagy az App Store-ban</strong> lehet megvásárolni; automatikusan megújulnak, és ugyanabban az áruházban lehet lemondani őket. A fiókod törlése nem mondja le az előfizetésedet.</li>
-  <li>A személyes adataidra az <a href="./">Adatvédelmi szabályzat</a> vonatkozik.</li>
+  <li>Minden, ami a telefonodon fut, ingyenes. Csak a szerverünket használó felhőmentés fizetős (Premium).</li>
+  <li>Az In1 nem orvostechnikai eszköz, és nem ad orvosi tanácsot.</li>
+  <li>A Premiumot a Google Playen vagy az App Store-ban veheted meg, és ugyanott mondhatod le. Automatikusan megújul, amíg le nem mondod. Az alkalmazás vagy a fiókod törlése nem szünteti meg az előfizetést.</li>
+  <li>Azt, hogy hogyan bánunk az adataiddal, az <a href="./">Adatvédelmi szabályzat</a> írja le.</li>
 </ul>
 
-<h2 id="parties">1. Felek és elfogadás</h2>
-<p>1.1. Ezek a feltételek szabályozzák a jogviszonyt közted, aki az In1 alkalmazást („Alkalmazás”) használod („Felhasználó”), és Ali Emre CİNEMRE között, aki az Alkalmazást fejleszti és üzemelteti („Platform”, „mi”). A Platform elérhetőségei a <a href="#contact">15. szakaszban</a> találhatók.</p>
-<p>1.2. Az Alkalmazás letöltésével vagy használatával elfogadod ezeket a feltételeket. Ha nem fogadod el őket, ne használd az Alkalmazást.</p>
-<p>1.3. Azt, hogy hogyan kezeljük a személyes adataidat, egy külön dokumentum, az <a href="./">Adatvédelmi szabályzat és adatkezelési tájékoztató</a> ismerteti.</p>
+<h2 id="taraflar">1. Kik vagyunk, és mikor érvényesek ezek a feltételek</h2>
+<p>Az In1-et („alkalmazás”) Ali Emre CİNEMRE („mi”), egy törökországi magánszemély fejleszti és működteti. A címe és az e-mail-címe a <a href="#iletisim">17. szakaszban</a> található.</p>
+<p>Ezek az általános szerződési feltételeink (ÁSZF). Akkor érvényesek, ha fiókot hozol létre, vagy Premiumot vásárolsz. A bejelentkezési oldalról és a Premium oldalról is megnyithatók, és bármikor elolvashatod őket itt: Menü › Adatvédelem és jogi információk › Felhasználási feltételek. Ha fiók nélkül használod az alkalmazást, csak ezek a részek érvényesek: az egészségügyi tudnivalók (<a href="#saglik">2. szakasz</a>), a használati jog és a szabályai (<a href="#kullanim">3. szakasz</a>), a tisztességes használat szabályai (<a href="#icerik">9. szakasz</a>), és ha az App Store-ból töltötted le, az iPhone-felhasználókra vonatkozó kiegészítő feltételek (<a href="#apple">14. szakasz</a>).</p>
+<p>A szerződést elektronikus úton, magyar nyelven kötjük; aláírt példány nem készül róla. Ezt a szöveget itt bármikor elolvashatod, elmentheted vagy kinyomtathatod, a korábbi verziókat pedig kérésre elküldjük. Magatartási kódexnek nem vetettük alá magunkat.</p>
 
-<h2 id="nature">2. Mi az Alkalmazás, és mi nem</h2>
-<p>2.1. Az In1 olyan eszköz, amellyel megtervezheted és nyomon követheted az edzéseidet, az étkezéseidet és a testméreteidet. Saját programot, receptet és tervet állíthatsz össze, és ha szeretnéd, használhatod az Alkalmazás által elkészített programokat.</p>
-<p>2.2. <strong>Az Alkalmazás nem orvostechnikai eszköz; nem nyújt diagnózist, kezelést vagy orvosi tanácsot.</strong> Az Alkalmazás által kiszámított kalória- és makrócélok általános képleteken alapulnak, és nem helyettesítik az egyéni egészségügyi értékelést.</p>
-<p>2.3. Ha várandós vagy, szoptatsz, krónikus betegséged van, korábban evészavarod volt, rendszeresen szedsz gyógyszert, vagy 18 évesnél fiatalabb vagy, mielőtt edzés- vagy táplálkozási tervbe kezdesz, konzultálj az orvosoddal vagy egy dietetikussal. Ha edzés közben fájdalmat, szédülést vagy légszomjat érzel, hagyd abba, és szükség esetén fordulj orvoshoz.</p>
-<p>2.4. A te felelősséged, hogy a gyakorlatokat helyes technikával és a saját teherbírásodnak megfelelő súllyal végezd.</p>
-<p>2.5. Ha a saját AI-asszisztensedet (például a Claude-ot vagy a ChatGPT-t) csatlakoztatod a fiókodhoz, az az asszisztens egy általad választott, harmadik fél által nyújtott szolgáltatás; nem mi üzemeltetjük. Amit az asszisztens mond neked, és amilyen javaslatokat az Alkalmazásban hagy, azokat mi nem vizsgáljuk felül, és nem minősülnek orvosi tanácsnak; egy javaslat csak akkor kerül a bejegyzéseid közé, ha te elfogadod, és az általad elfogadott javaslatokért te felelsz. Az asszisztens használatára az azt nyújtó cég saját feltételei vonatkoznak. Hogy az asszisztens mit olvashat, azt az Adatvédelmi szabályzat (3.8. pont) ismerteti.</p>
+<h2 id="saglik">2. Az In1 nem orvostechnikai eszköz</h2>
+<p>Az In1 abban segít, hogy megtervezd és feljegyezd az edzéseidet, az étkezéseidet és a méréseidet. Nem orvostechnikai eszköz, és nem diagnosztizál, nem kezel, nem gyógyít és nem előz meg semmilyen betegséget vagy egészségi problémát. A kalória- és makrócélok általános képletekből származnak, és nem helyettesítik egy egészségügyi szakember személyre szabott tanácsát.</p>
+<p>Mielőtt edzéstervbe vagy étrendbe kezdesz, kérj tanácsot orvostól vagy dietetikustól, ha várandós vagy, szoptatsz, krónikus betegséged van, volt már evészavarod, rendszeresen szedsz gyógyszert, vagy még nem vagy 18 éves. Ha fájdalmat, szédülést vagy légszomjat érzel, hagyd abba az edzést, és kérj orvosi segítséget. Olyan súlyokat és gyakorlatokat válassz, amelyek megfelelnek neked, és tanuld meg a helyes technikát.</p>
+<p>Nem ígérünk meghatározott testsúlyt, edzettségi szintet vagy egészségi eredményt.</p>
 
-<h2 id="licence">3. Használati jog</h2>
-<p>3.1. Az Alkalmazás használatára át nem ruházható, nem kizárólagos, visszavonható jogot biztosítunk számodra a tulajdonodban lévő vagy általad használt Android- és iPhone-eszközökön, személyes és nem kereskedelmi célra. Annak az áruháznak (Google Play vagy App Store) a használati szabályai is érvényesek, ahonnan az Alkalmazást letöltötted.</p>
-<p>3.2. Nem szabad:</p>
+<h2 id="kullanim">3. Az alkalmazás használata</h2>
+<p>Az alkalmazást ingyenesen használhatod a saját vagy az általad használt androidos eszközökön és iPhone-okon, magáncélra, nem kereskedelmi célra. Ez a jog csak téged illet meg, és nem ruházható át. Annak az áruháznak a szabályai is érvényesek, ahonnan az alkalmazást letöltötted.</p>
+<p>Kérjük, tartsd be a következőket:</p>
 <ul>
-  <li>az Alkalmazást lemásolni, módosítani, megpróbálni hozzáférni a forráskódjához (visszafejtés), bérbe adni, eladni vagy másoknak terjeszteni (kivéve, ha ezt a jogszabály kötelezően megengedi);</li>
-  <li>az Alkalmazáson kívülről, automatizált eszközökkel vagy a számodra nem hozzáférhető adatok elérése céljából megpróbálni hozzáférni a szerverünkhöz, illetve megkísérelni a biztonsági intézkedések megkerülését;</li>
-  <li>túlterhelni a szervert, vagy megzavarni az Alkalmazás működését;</li>
-  <li>más fiókját használni, vagy valaki más nevében fiókot nyitni;</li>
-  <li>az Alkalmazást jogellenes célra használni.</li>
+  <li>ne másold, ne módosítsd, ne add bérbe és ne add el az alkalmazást, és ne próbáld megszerezni a forráskódját, kivéve, ha ezt jogszabály megengedi;</li>
+  <li>a szerverünket csak az alkalmazáson keresztül érd el, ne próbálj hozzáférni mások adataihoz, ne kerüld meg a biztonsági intézkedéseket, és ne terheld túl a szervert;</li>
+  <li>ne használd más fiókját, és ne használd az alkalmazást jogellenes célra.</li>
 </ul>
 
-<h2 id="account">4. Fiók és életkor</h2>
-<p>4.1. Az Alkalmazást fiók nélkül is használhatod. Fiókra a felhőmentéshez és a másik telefonra való átálláshoz van szükség, és kizárólag a Google-fiókoddal vagy (iPhone-on) az Apple-fiókoddal nyitható. A fióknyitás ingyenes.</p>
-<p>4.2. A fiókod biztonsága annak a Google- vagy Apple-fióknak a biztonságától függ, amellyel bejelentkezel. Az Alkalmazásban nincs külön jelszó.</p>
-<p>4.3. Egy fiók egyszerre legfeljebb egy telefonon és egy nagy képernyős eszközön (táblagépen vagy számítógépen) marad bejelentkezve: ha ugyanazzal a fiókkal egy azonos típusú másik eszközön bejelentkezel, az adott típusú előző eszközön a munkamenet véget ér. Ez nem érinti a telefonodon lévő bejegyzéseket.</p>
-<p>4.4. Az Alkalmazás nem 13 év alatti gyermekeknek szól.</p>
+<h2 id="hesap">4. A fiókod</h2>
+<p>Az alkalmazás használatához nem kell fiók. A Premium megvásárlásához és a felhőmentéshez viszont kell. Ingyen létrehozhatod a Google-fiókoddal, iPhone-on az Apple-fiókoddal is. Külön In1-jelszó nincs, ezért vigyázz arra a Google- vagy Apple-fiókra, amellyel bejelentkezel.</p>
+<p>Egy fiókkal egyszerre egy telefonon és egy nagy képernyős eszközön (például egy androidos táblagépen) lehetsz bejelentkezve. Az iPaden az iPhone-os változat fut, ezért telefonnak számít. Ha egy másik, azonos típusú eszközön jelentkezel be, a korábbi eszközön kijelentkeztetünk, amikor ott legközelebb megnyitod az alkalmazást. A rajta lévő bejegyzések megmaradnak, de az automatikus mentés szünetel, amíg ott újra be nem jelentkezel.</p>
+<p>Ha még nem vagy 18 éves, Premiumra csak a törvényes képviselőd, általában a szülőd hozzájárulásával fizethetsz elő. 14 éves kor alatt a szerződést a törvényes képviselő köti meg.</p>
 
-<h2 id="free">5. Ami ingyenes, és a Premium</h2>
-<p>5.1. A telefonodon futó összes funkció (edzés- és táplálkozási bejegyzések, sablonok, receptek, tervek, ciklusok, mérések, előzmények, az Alkalmazás által elkészített programok) ingyenes, és nincs mennyiségi korlátja.</p>
-<p>5.2. Az Alkalmazás fizetős funkciói („Premium”) azok, amelyek a szerverünket használják: a felhőmentés, a felhőből történő visszaállítás és a másik telefonra való átállás.</p>
+<h2 id="premium">5. Mi ingyenes, és mit ad a Premium</h2>
+<p><strong>Ingyenes:</strong> minden, ami a telefonodon fut, köztük az edzés- és táplálkozási napló, a sablonok, a receptek, az étrendek, a ciklusok, a mérések, az előzmények és az alkalmazás által összeállított programok. Azt nem korlátozzuk, hogy ezekből mennyit tárolsz; néhány technikai határ azért van (például egy ciklus legfeljebb 52 hetes lehet).</p>
+<p><strong>Premium:</strong> felhőmentés, visszaállítás a felhőből, a bejegyzéseid átvitele másik telefonra, és két, ugyanazzal a fiókkal használt eszköz szinkronban tartása. A mentés fiókonként legfeljebb 15 000 bejegyzést vagy 20 MB adatot tartalmazhat, jóval többet, mint amennyi a szokásos használathoz kell. Ha valaha eléred ezt a határt, az alkalmazás szól.</p>
+<p>Két csomag van, havi és éves. Mindkettővel ugyanazokat a funkciókat kapod. A Premium ahhoz az In1-fiókhoz tartozik, amellyel a vásárláskor be voltál jelentkezve: ezzel a fiókkal Androidon és iPhone-on is működik, akármelyik áruházban vetted, másik In1-fiókkal viszont nem.</p>
+<p><strong>Mi nincs benne a mentésben:</strong> a fejlődésfotók, valamint az általad létrehozott gyakorlatok a fotóikkal és videóikkal. Ha elveszik a telefonod, vagy törlődik az alkalmazás, a többi bejegyzésedet csak akkor tudod visszaállítani, ha korábban készítettél mentést, ugyanazzal a fiókkal jelentkezel be, és a visszaállításkor is van Premiumod. A számodra fontos fotókról készíts saját másolatot.</p>
 
-<h2 id="subscriptions">6. Előfizetések és vásárlások</h2>
-<p>6.1. <strong>Vásárlás.</strong> A Premium-előfizetést Androidon a Google Playen, iPhone-on az App Store-ban lehet megvásárolni. Az árat, az időtartamot és a megújítás feltételeit vásárlás előtt az áruház fizetési képernyője mutatja. A fizetést az áruház szedi be; a kártya- és fizetési adataid nem jutnak el hozzánk.</p>
-<p>6.2. <strong>Automatikus megújítás.</strong> Az előfizetések, amíg le nem mondod őket, minden időszak végén ugyanilyen időtartamra automatikusan megújulnak, és a díjat az áruházi fiókodra terhelik. Az App Store-ban a megújítás leállításához legalább 24 órával az időszak vége előtt le kell mondanod az előfizetést.</p>
-<p>6.3. <strong>Lemondás.</strong> Az előfizetésedet abban az áruházban mondhatod le, ahol megvásároltad: Androidon Google Play › Fizetések és előfizetések › Előfizetések; iPhone-on Beállítások › a saját neved › Előfizetések. Lemondás után a kifizetett időszak végéig továbbra is használhatod a Premiumot. <strong>Az Alkalmazás vagy a fiókod törlése nem mondja le az előfizetést.</strong></p>
-<p>6.4. <strong>Amikor a Premium megszűnik.</strong> A telefonodon lévő bejegyzéseid a helyükön maradnak, és az ingyenes funkciók tovább működnek; csak a szerverre épülő funkciók nem használhatók.</p>
-<p>6.5. <strong>Visszatérítés.</strong> Mivel a fizetést az áruház szedi be, a visszatérítési kérelmek is annál az áruháznál intézhetők, ahol a vásárlás történt, az adott áruház visszatérítési szabályzata szerint: Androidon a Google Playnél, iPhone-on az Apple-nél. A fogyasztóként téged megillető törvényes jogok (beleértve az Európai Unióban élő felhasználók törvényes elállási jogát) nem sérülnek.</p>
-<p>6.6. <strong>Árváltozás.</strong> Az előfizetési árakat megváltoztathatjuk. Az új árról az áruház szabályai szerint előre értesítést kapsz, és az új ár a következő megújítástól alkalmazandó; ha az áruház a jóváhagyásodat kéri, és nem hagyod jóvá, az előfizetés nem újul meg.</p>
-<p>6.7. <strong>Zárt tesztidőszak.</strong> Az Alkalmazás nyilvános megjelenése előtti zárt teszt ideje alatt a Premium ingyenesen volt elérhető. A tesztidőszak az Alkalmazás nyilvános megjelenésével véget ért, és vele együtt ez az ingyenes használat is automatikusan megszűnt; a tudtod nélkül nem indult el semmilyen fizetés.</p>
-
-<h2 id="content">7. Felhasználói tartalom és magatartás</h2>
-<p>7.1. Az Alkalmazásba általad bevitt tartalom (a bejegyzéseid, a receptjeid, a fejlődésfotóid, a saját gyakorlataid, valamint azok fotói és videói) a tiéd. Csak arra adsz nekünk engedélyt, hogy ezt a tartalmat az Alkalmazás működéséhez szükséges mértékben tároljuk, kezeljük és az Alkalmazáson belül megjelenítsük.</p>
-<p>7.2. Az általad írt tartalomért te felelsz. A nem megfelelő tartalmat és a visszaéléseket nem toleráljuk. Nem írhatsz és nem oszthatsz meg olyan tartalmat, amely a következőket tartalmazza:</p>
+<h2 id="abonelik">6. A Premium megvásárlása, megújulása és lemondása</h2>
+<p><strong>Eladó és fizetés.</strong> Magát a szolgáltatást mindig mi nyújtjuk. Az eladó az áruháztól függ:</p>
 <ul>
-  <li>sértegetés, zaklatás, fenyegetés, gyűlöletbeszéd vagy megkülönböztetés;</li>
-  <li>obszcén vagy erőszakos tartalom;</li>
-  <li>félrevezető egészségügyi állítások, betegségek gyógyításának ígérete, gyógyszer vagy gyógyászati termék ajánlása;</li>
-  <li>mások személyes adatai vagy másokat megillető szellemi tulajdon;</li>
-  <li>reklám, kéretlen üzenet vagy bármilyen jogellenes tartalom.</li>
+  <li>App Store: az Apple Distribution International Ltd.-től (Írország) vásárolsz.</li>
+  <li>Google Play: 2027. február 28-ig a Google Commerce Limitedtől (Írország) vásárolsz. Ha 2027. március 1-jén vagy azután vásárolsz, mi vagyunk az eladó.</li>
 </ul>
-<p>7.3. Az ezeket a szabályokat sértő tartalmat előzetes értesítés nélkül eltávolíthatjuk, a szabályszegő fiókot pedig korlátozhatjuk vagy megszüntethetjük. Panaszaidat a <a href="#contact">15. szakaszban</a> megadott e-mail-címre küldheted; legkésőbb 24 órán belül megvizsgáljuk őket.</p>
+<p>Az áruház a jóváhagyás előtt megmutatja az árat, az időszakot és a megújulás feltételeit, beszedi a díjat, és elküldi a visszaigazolást. A kártyaadataid soha nem jutnak el hozzánk.</p>
+<p><strong>Így jön létre a szerződés.</strong> A Premium oldalon kiválasztod a csomagot, az áruház fizetési ablakában ellenőrzöd, mit vásárolsz, és ott hagyod jóvá a vásárlást. Addig bármikor módosíthatsz a választásodon, vagy kiléphetsz; a fizetési kötelezettséggel járó megrendelést a jóváhagyással adod le.</p>
+<p><strong>Megújulás.</strong> A Premium minden időszak végén automatikusan megújul további egy hónapra vagy egy évre, és az áruház minden alkalommal beszedi a díjat, amíg le nem mondod.</p>
+<p><strong>Lemondás.</strong> Bármikor lemondhatod abban az áruházban, ahol a Premiumot vetted:</p>
+<ul>
+  <li>Android: Google Play › Fizetések és előfizetések › Előfizetések (<a href="https://support.google.com/googleplay/answer/7018481">súgó</a>)</li>
+  <li>iPhone: Beállítások › a saját neved › Előfizetések (<a href="https://support.apple.com/118428">súgó</a>)</li>
+</ul>
+<p>Hogy a következő díjat már ne vonják le, legalább egy nappal a megújulás napja előtt mondd le az előfizetést: az Apple és a Google Play is már az új időszak kezdete előtti 24 órában levonhatja a díjat. A lemondás után a kifizetett időszak végéig megmarad a Premium. <strong>Az alkalmazás vagy az In1-fiókod törlése nem szünteti meg az előfizetést.</strong></p>
+<p><strong>Csomagváltás.</strong> A havi és az éves csomag között az alkalmazásban válthatsz, olyan telefonon, amelyen az az áruház működik, ahol vásároltál. Azt, hogy a váltás mikor lép életbe, az áruház határozza meg.</p>
+<p><strong>Ha a Premium megszűnik,</strong> vagy a megújulás díját nem sikerül levonni, és az áruház türelmi ideje is lejár, a telefonodon lévő bejegyzések megmaradnak, és minden ingyenes funkció tovább működik. Az automatikus mentés leáll, és a mentés az alkalmazásban már nem tölthető le, de nem törlődik: bármikor törölheted, újra előfizethetsz, vagy ingyenes másolatot kérhetsz tőlünk.</p>
 
-<h2 id="ip">8. Szellemi tulajdon</h2>
-<p>8.1. Az Alkalmazás, beleértve a szoftverét, a dizájnját, az In1 nevet és logót, a gyakorlatok képeit és videóit, a szövegeit, valamint az élelmiszer-könyvtár összeállítását, a Platform vagy licencadói tulajdona. Ezek a feltételek a 3.1. pontban meghatározott használati jogon kívül semmilyen jogot nem biztosítanak számodra.</p>
-<p>8.2. A tápértékek nyilvános, hivatalos adatforrásokból származnak; a forrásokat és licenceiket az Alkalmazás „Adatforrások” oldala sorolja fel.</p>
+<h2 id="cayma">7. Elállás, felmondás és visszatérítés</h2>
+<p>A Premiumra kötött szerződéstől a megkötésének napjától számított 14 napon belül indokolás nélkül elállhatsz. Ha a szolgáltatás addigra már megkezdődött, ugyanezen a határidőn belül, szintén indokolás nélkül felmondhatod a szerződést. Elég, ha a nyilatkozatodat a 14 nap lejárta előtt elküldöd az eladónak. Kötött formája nincs, csak egyértelműnek kell lennie:</p>
+<ul>
+  <li><strong>App Store:</strong> az Apple-fiókodban a „Vásárlási előzmények” között válaszd ki a megrendelést, majd a „Tranzakció visszavonása” gombot, vagy írj a rightofwithdrawal@apple.com címre. A lépéseket és a nyilatkozatmintát az <a href="https://www.apple.com/legal/internet-services/itunes/hu/terms.html">Apple feltételei</a> tartalmazzák.</li>
+  <li><strong>Google Play, vásárlás 2027. február 28-ig:</strong> használd a <a href="https://support.google.com/googleplay/contact/withdrawal_form">Google elállási űrlapját</a>, vagy írj ide: Google Commerce Limited, 70 Sir John Rogerson's Quay, Dublin 2, D02R296, Írország.</li>
+  <li><strong>Google Play, vásárlás 2027. március 1-jétől:</strong> írj nekünk az <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> címre vagy a <a href="#iletisim">17. szakaszban</a> megadott postacímre. Használhatod ezt a mintát, de nem kötelező: „Kijelentem, hogy gyakorlom az elállási/felmondási jogomat az In1 Premium szolgáltatás nyújtására irányuló szerződés tekintetében.” Írd mellé a szerződéskötés időpontját, a nevedet, a címedet, az In1-fiókod e-mail-címét és az aznapi dátumot. Az előfizetést ilyenkor a Google Playen is mondd le, hogy ne vonjanak le újabb díjat.</li>
+</ul>
+<p>Az eladó haladéktalanul, de legkésőbb a nyilatkozatod kézhezvételétől számított 14 napon belül visszatéríti a pénzedet, ugyanazzal a fizetési móddal, amellyel fizettél, külön költség nélkül. Az addig nyújtott szolgáltatás arányos díját csak akkor kell megfizetned, ha te kérted, hogy a szolgáltatás már a 14 napon belül megkezdődjön, és az eladó előtte megfelelően tájékoztatott erről a jogodról.</p>
+<p>Ettől függetlenül is kérhetsz visszatérítést: a Google Playnél a <a href="https://support.google.com/googleplay/answer/15575720">Google súgóoldalán</a>, az App Store-nál a <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> oldalon. Ahol ezek a feltételek a fel nem használt idő díjának visszatérítéséről szólnak, a pénzt általában az az áruház küldi vissza, amelyik beszedte. Ott kérd, és írj nekünk is, hogy segíthessünk. Ha mi vagyunk az eladó, fordulj közvetlenül hozzánk.</p>
+<p>Ha az áruház visszatérít egy díjat, és megszünteti az előfizetést, a Premium azonnal véget ér; a telefonodon lévő bejegyzések és a biztonsági mentésed nem törlődnek.</p>
 
-<h2 id="availability">9. A szolgáltatás folyamatossága</h2>
-<p>9.1. Folyamatosan fejlesztjük az Alkalmazást; funkciókat adhatunk hozzá, módosíthatunk vagy távolíthatunk el. Ha egy fizetős funkciót megszüntetünk, ezt előre bejelentjük az Alkalmazásban.</p>
-<p>9.2. A szerverre épülő funkciók karbantartás, meghibásodás vagy infrastruktúra-szolgáltatóink kiesései miatt átmenetileg elérhetetlenek lehetnek. A telefonodon futó funkciók internetkapcsolat nélkül is működnek.</p>
-<p>9.3. A telefonodon lévő bejegyzéseket csak az a telefon tárolja. Ha a telefonod elveszik vagy meghibásodik, vagy az Alkalmazás törlődik, ezeket a bejegyzéseket csak akkor tudod visszaállítani, ha készítettél felhőmentést. A fejlődésfotók nem kerülnek bele a felhőmentésbe; a telefonoddal együtt elvesznek.</p>
+<h2 id="fiyat">8. Árváltozás</h2>
+<p>Az árat csak a következő okokból változtathatjuk meg: magasabb vagy alacsonyabb szerver- és tárhelyköltségek, az áruházak díjainak, az adóknak vagy az árfolyamoknak a változása, új jogszabályi kötelezettségek vagy a Premium funkcióinak bővülése. Egy már kifizetett időszak soha nem lesz drágább.</p>
+<p>Az áruház legalább 30 nappal az új ár életbelépése előtt értesít, és addig költség nélkül lemondhatod az előfizetést. Ha jogszabály vagy az áruház a hozzájárulásodat kéri, az új ár csak akkor érvényes, ha megadod; ha nem adod meg, az előfizetés a kifizetett időszak végén megszűnik.</p>
 
-<h2 id="liability">10. A felelősség korlátozása</h2>
-<p>10.1. Az Alkalmazást „ahogy van” alapon nyújtjuk. Nem vállaljuk, hogy megszakítás nélkül vagy hibamentesen fog működni, sem azt, hogy egy bizonyos eredményt (testsúly, teljesítmény, egészség) érsz el.</p>
-<p>10.2. Nem vállalunk felelősséget az olyan károkért, amelyek abból erednek, hogy az Alkalmazásban szereplő programokat és terveket követed, vagy amelyek az Alkalmazáson kívüli kommunikációból és fizetésekből származnak.</p>
-<p>10.3. Ha az e feltételekből eredő kárt okozunk, az általunk fizetendő legmagasabb összeg a kár keletkezésének napját megelőző tizenkét hónapban nekünk fizetett előfizetési díj; ha semmit sem fizettél, ez az összeg nulla. Az olyan közvetett károk, mint az elmaradt haszon és az adatvesztés, nem tartoznak ide.</p>
-<p>10.4. A fenti korlátozások nem alkalmazandók, ha a kárt szándékosan vagy súlyos gondatlansággal okoztuk, az életben és egészségben okozott károk esetén, valamint minden más olyan esetben, amelyben a jogszabály nem teszi lehetővé a korlátozást. A fogyasztóként téged megillető törvényes jogok nem sérülnek.</p>
+<h2 id="icerik">9. A tartalmaid és a tisztességes használat</h2>
+<p>Amit az alkalmazásba beírsz, az a tiéd. Csak azért tároljuk és kezeljük, hogy az alkalmazás el tudja végezni neked a feladatát. A felhasználók jelenleg nem láthatják egymás tartalmait.</p>
+<p>Kérjük, ne tárolj és ne küldj jogellenes, sértő, fenyegető vagy gyűlöletkeltő tartalmat, félrevezető egészségügyi állítást, mások személyes adatait vagy mások műveit. Ha úgy gondolod, hogy az In1-gyel kapcsolatban valami jogellenes, írj az <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> címre, és írd meg, mi az, hol van, és miért gondolod így. Minden bejelentést ember néz át, és e-mailben válaszol. Ha tartalmat távolítunk el, vagy a tartalma miatt korlátozunk egy fiókot, e-mailben megírjuk az okát.</p>
+<p>Ugyanez az e-mail-cím a kapcsolattartó pontunk a felhasználók és a hatóságok számára a digitális szolgáltatásokról szóló uniós rendelet szerint ((EU) 2022/2065 rendelet, 11. és 12. cikk). A hatóságokat arra kérjük, hogy angolul írjanak.</p>
 
-<h2 id="termination">11. Megszűnés</h2>
-<p>11.1. Az Alkalmazás használatát bármikor abbahagyhatod. A fiókodat az Alkalmazásban (Menü › Profil › Fiókom törlése) vagy e-mailben töröltetheted; hogy pontosan mi törlődik, azt az Adatvédelmi szabályzat 11. szakasza ismerteti. Ne felejtsd el az előfizetésedet külön is lemondani az áruházban (6.3).</p>
-<p>11.2. Ha megszeged ezeket a feltételeket, korlátozhatjuk vagy megszüntethetjük a fiókodat. A nem súlyos szabályszegések esetén előbb figyelmeztetünk.</p>
+<h2 id="fikri">10. A jogaink és az adatforrások</h2>
+<p>Az alkalmazás, a szoftvere, a dizájnja, a neve, a logója, a gyakorlatok képei és videói, a szövegek és az élelmiszer-könyvtár a mieink, vagy azoké, akiktől a felhasználásukra engedélyt kaptunk. Te csak a <a href="#kullanim">3. szakaszban</a> leírt használati jogot kapod meg.</p>
+<p>A tápértékek nyilvános, hivatalos élelmiszer-táblázatokból származnak; néhányat átváltottunk vagy újraszámoltunk, hogy minden élelmiszer ugyanazt a szabályt kövesse. A forrásokat és, ahol megadják, a licencüket itt találod: Menü › Adatvédelem és jogi információk › Adatforrások.</p>
 
-<h2 id="apple">12. Az Apple-lel kapcsolatos rendelkezések iPhone-felhasználóknak</h2>
-<p>Ha az Alkalmazást az App Store-ból töltötted le, a következők is érvényesek:</p>
-<p>12.1. Ezek a feltételek közted és a Platform között jönnek létre, nem pedig az Apple Inc.-vel („Apple”). Az Alkalmazásért és annak tartalmáért nem az Apple, hanem kizárólag a Platform felel.</p>
-<p>12.2. A használati jogod a tulajdonodban vagy az ellenőrzésed alatt lévő Apple márkájú termékeken történő, az Apple médiaszolgáltatásainak általános szerződési feltételeiben foglalt használati szabályoknak megfelelő használatra korlátozódik; az Alkalmazást azonban a vásárlóhoz Családi megosztás vagy mennyiségi vásárlás révén kapcsolódó más fiókok is elérhetik és használhatják (ez a kivétel magára az Alkalmazásra vonatkozik; az alkalmazáson belüli vásárlások nem oszthatók meg Családi megosztással).</p>
-<p>12.3. Az Alkalmazás karbantartása és támogatása kizárólag a Platform felelőssége; az Apple-nek semmilyen kötelezettsége nincs arra, hogy az Alkalmazáshoz karbantartási vagy támogatási szolgáltatást nyújtson.</p>
-<p>12.4. Ha az Alkalmazás nem felel meg valamely alkalmazandó jótállásnak, ezt jelezheted az Apple-nek; az Apple visszatéríti neked az Alkalmazásért kifizetett vételárat, ha volt ilyen. A jogszabályok által megengedett legteljesebb mértékben az Apple-nek az Alkalmazással kapcsolatban semmilyen más jótállási kötelezettsége nincs; a jótállásnak való meg nem felelésből eredő minden egyéb igény, veszteség, kötelezettség, kár, költség és kiadás kizárólag a Platform felelőssége.</p>
-<p>12.5. Az Alkalmazással, illetve annak birtoklásával és használatával kapcsolatban általad vagy harmadik személyek által érvényesített igények kezeléséért nem az Apple, hanem a Platform felel; ezek az igények – a teljesség igénye nélkül – kiterjednek (i) a termékfelelősségi igényekre, (ii) azokra az állításokra, hogy az Alkalmazás nem felel meg valamely alkalmazandó jogi vagy szabályozási követelménynek, és (iii) a fogyasztóvédelmi, adatvédelmi vagy hasonló jogszabályokból eredő igényekre.</p>
-<p>12.6. Ha egy harmadik személy azt állítja, hogy az Alkalmazás, illetve annak birtoklása és általad történő használata sérti a szellemi tulajdonjogát, ennek az állításnak a kivizsgálása, az ellene való védekezés, az egyezséggel történő rendezése és a lezárása nem az Apple, hanem kizárólag a Platform felelőssége.</p>
-<p>12.7. Kijelented és szavatolod, hogy nem tartózkodsz olyan országban, amely az Egyesült Államok kormánya által elrendelt embargó alatt áll, vagy amelyet az Egyesült Államok kormánya „terrorizmust támogató” országnak minősített, és hogy nem szerepelsz az Egyesült Államok kormányának tiltott vagy korlátozott személyeket tartalmazó listáin.</p>
-<p>12.8. Az Alkalmazás használata során be kell tartanod az Apple-fiókodra és az általad használt egyéb, harmadik felek által nyújtott szolgáltatásokra vonatkozó feltételeket.</p>
-<p>12.9. Az Apple és az Apple leányvállalatai ezeknek a feltételeknek a kedvezményezett harmadik felei; amikor elfogadod ezeket a feltételeket, az Apple jogot szerez arra (és úgy tekintendő, hogy elfogadta ezt a jogot), hogy kedvezményezett harmadik félként érvényesítse őket veled szemben.</p>
+<h2 id="hizmet">11. A funkciók elérhetősége és az alkalmazás változásai</h2>
+<p>Ami a telefonodon fut, internet nélkül is működik. A szerverünket használó funkciók karbantartás, hiba vagy a szolgáltatóink leállása miatt időnként elérhetetlenek lehetnek.</p>
+<p>Az alkalmazást folyamatosan fejlesztjük, új funkciókat adhatunk hozzá, és a meglévőket módosíthatjuk. Fizetős funkciót csak alapos okból módosítunk vagy szüntetünk meg: biztonság, jogszabályi kötelezettség, az Apple, a Google vagy a tárhelyszolgáltatónk változtatása vagy visszaélés miatt. Ez neked nem jár többletköltséggel, és előre szólunk.</p>
+<p>Ha egy ilyen változás a Premium elérését vagy használatát nem csupán csekély mértékben rontja, ésszerű idővel előtte e-mailben megírjuk, mi és mikor változik. Ekkor az értesítésünk kézhezvételétől vagy, ha a változás később lép életbe, a változástól számított 30 napon belül díjmentesen megszüntetheted a szerződést, és visszakapod a hátralévő időre kifizetett díjat.</p>
 
-<h2 id="changes">13. Módosítások</h2>
-<p>13.1. Ezeket a feltételeket módosíthatjuk. Minden módosításkor megváltozik a fenti dátum és a verziószám. A jogaidat vagy a fizetéseidet érintő lényeges módosítást a hatálybalépése előtt bejelentjük az Alkalmazásban.</p>
-<p>13.2. Ha a módosítás után tovább használod az Alkalmazást, azzal elfogadod az új verziót. Ha nem fogadod el, abbahagyhatod az Alkalmazás használatát, és töröltetheted a fiókodat.</p>
+<h2 id="sorumluluk">12. Ha valami nem működik: a jogaid és a felelősségünk</h2>
+<p><strong>Kellékszavatosság.</strong> Így nevezi a törvény azt, hogy az eladó felel a hibás teljesítésért. A Premiumnak az előfizetés teljes ideje alatt úgy kell működnie, ahogyan leírtuk, és ahogyan egy ilyen szolgáltatástól ésszerűen elvárható. Ha hibás, kérheted, hogy ésszerű időn belül, díjmentesen javítsuk ki. Ha a javítás nem lehetséges, elmarad vagy nem oldja meg a hibát, illetve ha a hiba súlya ezt indokolja, kérheted az ár arányos csökkentését, vagy megszüntetheted a szerződést; jelentéktelen hiba miatt a szerződést nem lehet megszüntetni. Ezeket a jogokat a Polgári Törvénykönyv (Ptk.) és a digitális szolgáltatásokra kötött fogyasztói szerződések szabályait tartalmazó 373/2021. (VI. 30.) Korm. rendelet biztosítja. Írd meg nekünk, mi nem működik; a jogaidat annál az áruháznál is érvényesítheted, amelyik a Premiumot eladta neked.</p>
+<p>A Premium-előfizetés teljes ideje alatt biztosítjuk a szerződésszerű működéshez szükséges frissítéseket, a biztonsági frissítéseket is. A termékszavatosság ingó dolgokra vonatkozik, ezért a Premium-előfizetésre nem alkalmazható. Önkéntes jótállást nem vállalunk.</p>
+<p><strong>A felelősségünk.</strong> A felelősségünkre a Polgári Törvénykönyv szabályai irányadók. A szándékosan okozott, valamint az emberi életet, testi épséget vagy egészséget megkárosító szerződésszegésért és károkozásért fennálló felelősségünket nem korlátozzuk és nem zárjuk ki. Szerződésszegésnél a törvény szerint a szolgáltatás tárgyán kívül, a vagyonodban keletkezett károkat és az elmaradt hasznodat annyiban kell megtérítenünk, amennyiben a szerződés megkötésekor előre látható volt, hogy a szerződésszegés ilyen kárral járhat. Szándékos szerződésszegésnél a teljes kárt meg kell térítenünk (Ptk. 6:143. §).</p>
+<p>A hibás termék által okozott károkért (termékkár) fennálló felelősségünket ezek a feltételek nem érintik. A <a href="#saglik">2. szakasz</a> tanácsai a biztonságodat szolgálják, és nem korlátozzák a jogaidat.</p>
 
-<h2 id="law">14. Alkalmazandó jog</h2>
-<p>14.1. Ezekre a feltételekre a török jog az irányadó.</p>
-<p>14.2. A jogviták elbírálására a Platform lakóhelye szerinti bíróságok és végrehajtási hivatalok illetékesek. Fogyasztóként megmarad a jogod arra, hogy a fogyasztói döntőbizottságokhoz és a fogyasztói bíróságokhoz fordulj. Ha Törökországon kívül élsz, a lakóhelyed szerinti ország fogyasztókat védő, szerződéssel nem módosítható rendelkezései is vonatkoznak rád.</p>
-<p>14.3. Egy rendelkezés érvénytelensége nem érinti a többi rendelkezést.</p>
+<h2 id="sona-erme">13. A szerződés megszűnése</h2>
+<p>Bármikor abbahagyhatod az alkalmazás használatát, és törölheted a fiókodat itt: Menü › Profil › Fiókom törlése, vagy kérd a törlését e-mailben (<a href="./#hesap-silme">Adatvédelmi szabályzat</a>). A futó előfizetést az áruházban is mondd le.</p>
+<p>A fiókodat csak akkor korlátozhatjuk vagy zárhatjuk le, ha súlyosan vagy ismételten megszeged ezeket a feltételeket. Előbb figyelmeztetünk, kivéve, ha a várakozás nem lenne ésszerű, és e-mailben megírjuk az okokat; erre válaszolva kifogást tehetsz. Kérheted a biztonsági mentésed másolatát. Ha mi szüntetjük meg idő előtt a Premiumot, visszakapod a fel nem használt időre kifizetett díjat.</p>
+<p>A Premiumot vagy akár az egész alkalmazást is megszüntethetjük, például ha már nem tudjuk tovább működtetni. Erről legalább két hónappal előre szólunk, visszakapod a fel nem használt időre kifizetett díjat, és a megszűnés napjáig kérheted a biztonsági mentésed másolatát.</p>
 
-<h2 id="contact">15. Kapcsolat</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (természetes személy)<br>E-mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Postacím: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>Az Alkalmazással kapcsolatos bármilyen kérdéssel, támogatási kéréssel és panasszal ezekre a címekre írhatsz.</p>
+<h2 id="apple">14. Kiegészítő feltételek iPhone-felhasználóknak</h2>
+<p>Ha az alkalmazást az App Store-ból töltötted le, a következők is érvényesek:</p>
+<ol>
+  <li>Ezek a feltételek közted és köztünk érvényesek, nem közted és az Apple Inc. („Apple”) között. Az alkalmazásért és a tartalmáért kizárólag mi felelünk, nem az Apple.</li>
+  <li>A licenced arra korlátozódik, hogy az alkalmazást a tulajdonodban vagy az ellenőrzésed alatt lévő, Apple márkájú termékeken használd, ahogyan azt az Apple médiaszolgáltatásainak általános szerződési feltételeiben szereplő használati szabályok megengedik. A vásárlóhoz kapcsolódó más fiókok szintén használhatják az alkalmazást Családi megosztás, mennyiségi vásárlás vagy Hagyatéki kontakt révén. Az alkalmazáson belüli vásárlások nem oszthatók meg Családi megosztással.</li>
+  <li>Az alkalmazás karbantartásáért és támogatásáért kizárólag mi felelünk. Az Apple egyikre sem köteles.</li>
+  <li>Ha az alkalmazás nem felel meg valamely alkalmazandó szavatosságnak vagy jótállásnak, értesítheted az Apple-t, és az Apple visszatéríti az alkalmazás vételárát, ha volt ilyen. Az alkalmazandó jog által megengedett legnagyobb mértékben az Apple-t az alkalmazással kapcsolatban más szavatossági vagy jótállási kötelezettség nem terheli. Minden egyéb igényért, veszteségért, felelősségért, kárért, költségért és kiadásért, amely abból ered, hogy az alkalmazás nem felel meg valamely szavatosságnak vagy jótállásnak, mi felelünk.</li>
+  <li>Az alkalmazással, illetve annak birtoklásával és használatával kapcsolatos, általad vagy harmadik személy által támasztott igények rendezéséért mi felelünk, nem az Apple. Ilyenek a termékfelelősségi igények, az arra vonatkozó igények, hogy az alkalmazás nem felel meg valamely jogszabályi vagy hatósági követelménynek, valamint a fogyasztóvédelmi, adatvédelmi vagy hasonló jogszabályokon alapuló igények.</li>
+  <li>Ha egy harmadik személy azt állítja, hogy az alkalmazás, vagy az, hogy birtoklod és használod, sérti a szellemitulajdon-jogait, az igény kivizsgálásáért, a védekezésért, az egyezségért és a rendezésért kizárólag mi felelünk, nem az Apple.</li>
+  <li>Kijelented és szavatolod, hogy nem tartózkodsz olyan országban, amely az Egyesült Államok kormányának embargója alatt áll, vagy amelyet az Egyesült Államok kormánya „terrorizmust támogató” országnak minősített, és hogy nem szerepelsz az Egyesült Államok kormányának egyetlen olyan listáján sem, amely tiltott vagy korlátozott személyeket sorol fel.</li>
+  <li>Az alkalmazás használata közben be kell tartanod a rád vonatkozó, harmadik felekkel kötött szerződések feltételeit is, például a mobilszolgáltatódéit.</li>
+  <li>Az Apple és leányvállalatai e feltételek harmadik fél kedvezményezettjei. Amikor elfogadod ezeket a feltételeket, az Apple jogot szerez arra (és úgy kell tekinteni, hogy ezt a jogot elfogadta), hogy harmadik fél kedvezményezettként veled szemben érvényesítse őket.</li>
+</ol>
+
+<h2 id="degisiklik">15. A feltételek módosítása</h2>
+<p>Ezeket a feltételeket csak alapos okból módosítjuk: jogszabályváltozás, biztonság, az Apple, a Google vagy a tárhelyszolgáltatónk változtatása, illetve új, módosuló vagy megszűnő funkciók miatt. A módosításról ésszerű idővel előre szólunk: vagy egy olyan alkalmazásfrissítéssel, amely megmutatja a változást, vagy a fiókod címére küldött e-mailben. A fenti dátum és verziószám is megváltozik.</p>
+<p>A számodra hátrányos módosítás csak akkor érvényes, ha kifejezetten elfogadod. Az, hogy tovább használod az alkalmazást, vagy nem válaszolsz, nem számít elfogadásnak. Ha nem fogadod el, rád továbbra is a korábbi verzió érvényes, és a szerződést meg is szüntetheted. Ha a Premiumot a korábbi feltételek szerint nem tudjuk tovább nyújtani, ésszerű határidővel mi is megszüntethetjük a szerződést. Mindkét esetben visszakapod a fel nem használt időre kifizetett díjat.</p>
+
+<h2 id="hukuk">16. Panaszok, jogviták és az irányadó jog</h2>
+<p><strong>Panaszkezelés.</strong> A panaszodat az <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> címre vagy a <a href="#iletisim">17. szakaszban</a> megadott postacímre küldheted. Az írásbeli panaszra a beérkezésétől számított 30 napon belül, írásban, érdemben válaszolunk. Ha elutasítjuk, megindokoljuk, és megírjuk, melyik hatósághoz vagy békéltető testülethez fordulhatsz.</p>
+<p><strong>Fogyasztóvédelmi hatóság.</strong> A lakóhelyed szerint illetékes kormányhivatalhoz fordulhatsz; az elérhetőségeket a Nemzeti Kereskedelmi és Fogyasztóvédelmi Hatóság (NKFH) <a href="https://nkfh.gov.hu/hova-fordulhatok">oldalán</a> találod.</p>
+<p><strong>Békéltető testület.</strong> Fogyasztói jogvita esetén ingyenesen a lakóhelyed vagy tartózkodási helyed szerint illetékes békéltető testülethez fordulhatsz. A törvény szerint ennek feltétele, hogy előbb megpróbáld közvetlenül velünk rendezni a vitát.</p>
+<div class="scroll"><table>
+<tr><th>Lakóhely</th><th>Békéltető testület</th><th>Elérhetőség</th></tr>
+<tr><td>Budapest</td><td>Budapesti Békéltető Testület</td><td>1016 Budapest, Krisztina krt. 99. I. em. 111.; levelezési cím: 1253 Budapest, Pf. 10.; +36 1 488 2131; <a href="https://bekeltet.bkik.hu/elerhetosegek">bekeltet.bkik.hu</a></td></tr>
+<tr><td>Baranya, Somogy, Tolna megye</td><td>Baranya Megyei Békéltető Testület</td><td>7625 Pécs, Majorossy I. u. 36.; +36 72 507 154; <a href="https://baranyabekeltetes.hu/kapcsolat/">baranyabekeltetes.hu</a></td></tr>
+<tr><td>Borsod-Abaúj-Zemplén, Heves, Nógrád megye</td><td>Borsod-Abaúj-Zemplén Megyei Békéltető Testület</td><td>3525 Miskolc, Szentpáli u. 1.; levelezési cím: 3501 Miskolc, Pf. 376.; +36 46 501 091; <a href="https://bekeltetes.borsodmegye.hu/">bekeltetes.borsodmegye.hu</a></td></tr>
+<tr><td>Csongrád-Csanád, Békés, Bács-Kiskun megye</td><td>Csongrád-Csanád Megyei Békéltető Testület</td><td>6721 Szeged, Párizsi krt. 8-12.; +36 62 549 392; <a href="https://www.bekeltetes-csongrad.hu/">bekeltetes-csongrad.hu</a></td></tr>
+<tr><td>Fejér, Komárom-Esztergom, Veszprém megye</td><td>Fejér Megyei Békéltető Testület</td><td>8000 Székesfehérvár, Hosszúsétatér 4-6.; +36 22 510 310; <a href="https://www.bekeltetesfejer.hu/">bekeltetesfejer.hu</a></td></tr>
+<tr><td>Győr-Moson-Sopron, Vas, Zala megye</td><td>Győr-Moson-Sopron Megyei Békéltető Testület</td><td>9022 Győr, Szent István út 10/A; +36 96 520 200; <a href="https://bekeltetesgyor.hu/hu/">bekeltetesgyor.hu</a></td></tr>
+<tr><td>Hajdú-Bihar, Jász-Nagykun-Szolnok, Szabolcs-Szatmár-Bereg megye</td><td>Hajdú-Bihar Megyei Békéltető Testület</td><td>4025 Debrecen, Vörösmarty u. 13-15.; +36 52 500 743; <a href="https://www.hbmbekeltetes.hu/">hbmbekeltetes.hu</a></td></tr>
+<tr><td>Pest megye</td><td>Pest Megyei Békéltető Testület</td><td>1055 Budapest, Balassi Bálint u. 25. IV. em. 2.; +36 1 792 7881; <a href="https://panaszrendezes.hu/">panaszrendezes.hu</a></td></tr>
+</table></div>
+<p><strong>Irányadó jog és bíróság.</strong> A szerződésre annak az országnak a joga irányadó, ahol a szokásos tartózkodási helyed van. Magyarországon a lakóhelyed szerint illetékes bíróság előtt indíthatsz pert ellenünk, és mi is csak ott perelhetünk téged. A bírósághoz fordulásnak nem feltétele, hogy előbb nekünk írj, vagy békéltető testülethez fordulj.</p>
+<p>Ha valamelyik rendelkezés érvénytelen, a többi érvényben marad.</p>
+
+<h2 id="iletisim">17. Impresszum és kapcsolat</h2>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (természetes személy, nem cég)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>E-mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
+<p>Tárhelyszolgáltatók: az alkalmazás szerverénél a Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapore 049513 (<a href="https://supabase.com">supabase.com</a>, privacy@supabase.com), a weboldalainknál a GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA (<a href="https://github.com">github.com</a>, dpo@github.com).</p>
 
 </body>
 </html>
