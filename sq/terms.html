@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,140 +57,164 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları'nın İngilizcesi (28 Ekim 2026). Türkçe asıl ../kosullar.html; ikisi
-     birlikte değişir, madde numaraları aynı kalır. Same day (before publishing): sections 12.1-12.7 and 12.9 (Apple's minimum terms) corrected after the translation review. Same day (before publishing; Ali Emre: "let's add my postal address too"): 4.3 aligned with the device rule in the code (one phone plus one large-screen device, CihazSinifi.kt), 6.7 moved to the past tense like privacy 3.7, and a postal address added to section 15 (the sentence in section 15 now says "these addresses"; the 24-hour review promise in 7.3 stays tied to the e-mail address only, as before). -->
 <h1>In1 - Kushtet e përdorimit</h1>
-<p class="meta">Përditësimi i fundit: 14 dhjetor 2026 · Versioni 10 · <a href="../kosullar.html">Türkçe</a></p>
-<p class="en">Ky është një përkthim i origjinalit në turqisht, i ofruar për lehtësi. Nëse dy tekstet nuk përputhen, mbizotëron <a href="../kosullar.html">teksti në turqisht</a>.</p>
+<p class="meta">Në fuqi nga: 24 dhjetor 2026 · Versioni 11</p>
 <p class="diller"><a href="../kosullar.html" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/terms.html" lang="en" hreflang="en">English</a> · <a href="../de/terms.html" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="../es/terms.html" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/terms.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="../ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/terms.html" lang="ro" hreflang="ro">Română</a> · <a href="../pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/terms.html" lang="bg" hreflang="bg">Български</a> · <a href="../cs/terms.html" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/terms.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <strong lang="sq">Shqip</strong> · <a href="../hu/terms.html" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/terms.html" lang="id" hreflang="id">Bahasa Indonesia</a></p>
+<p class="en">Kjo faqe është shkruar për lexuesit në Shqipëri dhe në Kosovë, si dhe për shqipfolësit në Maqedoninë e Veriut; nëse jeton diku tjetër, mund të zgjedhësh më lart një faqe tjetër, por premtimet kryesore të kësaj faqeje vlejnë për të gjithë.</p>
 
 <nav>
 <strong>Përmbajtja</strong>
 <ul>
-  <li><a href="#summary">Përmbledhje e shkurtër</a></li>
-  <li><a href="#parties">1. Palët dhe pranimi</a></li>
-  <li><a href="#nature">2. Çfarë është dhe çfarë nuk është Aplikacioni</a></li>
-  <li><a href="#licence">3. E drejta e përdorimit</a></li>
-  <li><a href="#account">4. Llogaria dhe mosha</a></li>
-  <li><a href="#free">5. Çfarë është falas dhe Premium</a></li>
-  <li><a href="#subscriptions">6. Abonimet dhe blerjet</a></li>
-  <li><a href="#content">7. Përmbajtja e përdoruesit dhe sjellja</a></li>
-  <li><a href="#ip">8. Pronësia intelektuale</a></li>
-  <li><a href="#availability">9. Vazhdimësia e shërbimit</a></li>
-  <li><a href="#liability">10. Kufizimi i përgjegjësisë</a></li>
-  <li><a href="#termination">11. Përfundimi</a></li>
-  <li><a href="#apple">12. Dispozitat e Apple për përdoruesit e iPhone</a></li>
-  <li><a href="#changes">13. Ndryshimet</a></li>
-  <li><a href="#law">14. Ligji i zbatueshëm</a></li>
-  <li><a href="#contact">15. Kontakti</a></li>
+  <li><a href="#ozet">Shkurtimisht</a></li>
+  <li><a href="#taraflar">1. Kush jemi dhe kur zbatohen këto kushte</a></li>
+  <li><a href="#saglik">2. In1 nuk është pajisje mjekësore</a></li>
+  <li><a href="#kullanim">3. Përdorimi i aplikacionit</a></li>
+  <li><a href="#hesap">4. Llogaria jote</a></li>
+  <li><a href="#premium">5. Çfarë është falas dhe çfarë shton Premium</a></li>
+  <li><a href="#abonelik">6. Blerja, rinovimi dhe anulimi i Premium</a></li>
+  <li><a href="#cayma">7. Tërheqja nga kontrata dhe rimbursimet</a></li>
+  <li><a href="#fiyat">8. Ndryshimet e çmimit</a></li>
+  <li><a href="#icerik">9. Përmbajtja jote dhe përdorimi i ndershëm</a></li>
+  <li><a href="#fikri">10. Të drejtat tona dhe burimet e të dhënave</a></li>
+  <li><a href="#hizmet">11. Disponueshmëria dhe ndryshimet e aplikacionit</a></li>
+  <li><a href="#sorumluluk">12. Nëse diçka nuk shkon: të drejtat e tua dhe përgjegjësia jonë</a></li>
+  <li><a href="#sona-erme">13. Përfundimi i kontratës</a></li>
+  <li><a href="#apple">14. Kushte shtesë për përdoruesit e iPhone</a></li>
+  <li><a href="#degisiklik">15. Ndryshimet e këtyre kushteve</a></li>
+  <li><a href="#hukuk">16. Ligji, gjykatat dhe mosmarrëveshjet</a></li>
+  <li><a href="#ulkeler">17. Nëse jeton në Shqipëri, në Kosovë ose në Maqedoninë e Veriut</a></li>
+  <li><a href="#iletisim">18. Kontakti</a></li>
 </ul>
 </nav>
 
-<h2 id="summary">Përmbledhje e shkurtër</h2>
+<h2 id="ozet">Shkurtimisht</h2>
 <ul>
-  <li><strong>Gjithçka që punon në telefonin tënd është falas dhe pa kufi.</strong> Me pagesë janë vetëm funksionet që përdorin serverin tonë: kopja rezervë në re dhe kalimi në një telefon tjetër.</li>
-  <li><strong>In1 nuk është pajisje mjekësore</strong> dhe nuk jep këshilla mjekësore.</li>
-  <li><strong>Abonimet blihen përmes Google Play ose App Store</strong>, rinovohen automatikisht dhe anulohen po në atë dyqan. Fshirja e llogarisë sate nuk e anulon abonimin tënd.</li>
-  <li>Për të dhënat e tua personale zbatohet <a href="./">Politika e privatësisë</a>.</li>
+  <li>Gjithçka që punon në telefonin tënd është falas. Me pagesë (Premium) është vetëm kopja rezervë në re, e cila përdor serverin tonë.</li>
+  <li>In1 nuk është pajisje mjekësore dhe nuk jep këshilla mjekësore.</li>
+  <li>Premium blihet dhe anulohet në Google Play ose në App Store. Rinovohet derisa ta anulosh. Fshirja e aplikacionit ose e llogarisë nuk e anulon.</li>
+  <li><a href="./">Politika e privatësisë</a> shpjegon si i trajtojmë të dhënat e tua.</li>
 </ul>
 
-<h2 id="parties">1. Palët dhe pranimi</h2>
-<p>1.1. Këto kushte rregullojnë marrëdhënien midis teje («Përdoruesi»), që përdor aplikacionin In1 («Aplikacioni»), dhe zhvilluesit dhe operatorit të Aplikacionit, Ali Emre CİNEMRE («Platforma», «ne»). Të dhënat e kontaktit të Platformës janë në <a href="#contact">seksionin 15</a>.</p>
-<p>1.2. Duke e shkarkuar ose duke e përdorur Aplikacionin, i pranon këto kushte. Nëse nuk i pranon, mos e përdor Aplikacionin.</p>
-<p>1.3. Mënyra se si përpunohen të dhënat e tua personale shpjegohet në një tekst të veçantë, te <a href="./">Politika e privatësisë dhe Njoftimi për privatësinë</a>.</p>
+<h2 id="taraflar">1. Kush jemi dhe kur zbatohen këto kushte</h2>
+<p>Aplikacionin In1 («aplikacioni») e zhvillon dhe e menaxhon Ali Emre CİNEMRE, person fizik në Turqi («ne»). Adresa dhe emaili janë në seksionin <a href="#iletisim">18</a>.</p>
+<p>Këto kushte zbatohen midis nesh kur hap një llogari ose kur blen Premium. I gjen në faqen e hyrjes, në faqen Premium dhe te Menyja › Privatësia dhe informacioni ligjor › Kushtet e përdorimit, kështu që mund t'i lexosh më parë dhe t'i ruash ose t'i printosh. Nëse e përdor aplikacionin pa llogari, zbatohen vetëm shënimet për shëndetin (seksioni <a href="#saglik">2</a>), e drejta e përdorimit (seksioni <a href="#kullanim">3</a>) dhe rregullat e përdorimit të ndershëm (seksioni <a href="#icerik">9</a>). Nëse aplikacionin e ke marrë nga App Store, zbatohen edhe kushtet shtesë për përdoruesit e iPhone (seksioni <a href="#apple">14</a>).</p>
+<p>Gjuha e kontratës është shqipja. Çfarë ndryshon nga një vend në tjetrin, e gjen në seksionin <a href="#ulkeler">17</a>.</p>
 
-<h2 id="nature">2. Çfarë është dhe çfarë nuk është Aplikacioni</h2>
-<p>2.1. In1 është një mjet për të planifikuar dhe për të ndjekur stërvitjet, vaktet dhe matjet e trupit tënd. Mund të krijosh vetë programet, recetat dhe planet e tua ose, nëse dëshiron, mund të përdorësh programet që përgatit Aplikacioni.</p>
-<p>2.2. <strong>Aplikacioni nuk është pajisje mjekësore; nuk bën diagnoza, nuk jep trajtim dhe nuk jep këshilla mjekësore.</strong> Objektivat e kalorive dhe të makrove që llogarit Aplikacioni bazohen në formula të përgjithshme dhe nuk zëvendësojnë një vlerësim individual të shëndetit.</p>
-<p>2.3. Nëse je shtatzënë ose po ushqen me gji, nëse ke një sëmundje kronike, një histori çrregullimesh të të ngrënit ose merr rregullisht ilaçe, ose nëse je nën 18 vjeç, para se të fillosh një plan stërvitjeje ose ushqyerjeje konsultohu me mjekun tënd ose me një dietolog. Nëse gjatë ushtrimeve ndien dhimbje, marramendje ose vështirësi në frymëmarrje, ndalo dhe, nëse duhet, drejtohu te mjeku.</p>
-<p>2.4. Kryerja e ushtrimeve me teknikë të saktë dhe me pesha të përshtatshme për kapacitetin tënd është përgjegjësi jote.</p>
-<p>2.5. Nëse lidh me llogarinë tënde asistentin tënd të inteligjencës artificiale (për shembull Claude ose ChatGPT), ai asistent është një shërbim i palës së tretë që e ke zgjedhur ti; nuk e operojmë ne. Ato që të thotë dhe sugjerimet që lë në Aplikacion nuk shqyrtohen nga ne dhe nuk janë këshilla mjekësore; një sugjerim hyn në regjistrimet e tua vetëm nëse e pranon ti, dhe përgjegjësia për sugjerimet që pranon është jotja. Përdorimi i asistentit nga ana jote u nënshtrohet kushteve të vetë shoqërisë që e ofron. Çfarë mund të lexojë asistenti shpjegohet në Politikën e privatësisë (seksioni 3.8).</p>
+<h2 id="saglik">2. In1 nuk është pajisje mjekësore</h2>
+<p>In1 të ndihmon të planifikosh dhe të regjistrosh stërvitjet, vaktet dhe matjet. Nuk është pajisje mjekësore dhe nuk diagnostikon, nuk trajton, nuk shëron dhe nuk parandalon asnjë gjendje mjekësore. Objektivat e kalorive dhe të makrove dalin nga formula të përgjithshme dhe nuk e zëvendësojnë këshillën individuale të një profesionisti të shëndetit.</p>
+<p>Para se të fillosh një plan stërvitjeje ose ushqyerjeje, këshillohu me mjekun ose me dietologun në këto raste: nëse je shtatzënë ose ushqen fëmijën me gji, nëse ke një sëmundje kronike ose ke pasur një çrregullim të të ngrënit, nëse merr rregullisht ilaçe ose nëse je nën 18 vjeç. Ndaloje stërvitjen dhe kërko ndihmë mjekësore nëse ndien dhimbje, marramendje ose vështirësi në frymëmarrje. Zgjidh pesha dhe ushtrime të përshtatshme për ty dhe mëso teknikën e saktë.</p>
+<p>Nuk premtojmë ndonjë rezultat të caktuar për peshën, formën fizike ose shëndetin.</p>
 
-<h2 id="licence">3. E drejta e përdorimit</h2>
-<p>3.1. Të japim një të drejtë përdorimi të patransferueshme, jo ekskluzive dhe të revokueshme për ta përdorur Aplikacionin në pajisjet Android dhe iPhone që zotëron ose përdor, për qëllime personale dhe jo tregtare. Zbatohen edhe rregullat e përdorimit të dyqanit nga i cili e ke shkarkuar Aplikacionin (Google Play ose App Store).</p>
-<p>3.2. Nuk të lejohet:</p>
+<h2 id="kullanim">3. Përdorimi i aplikacionit</h2>
+<p>Aplikacionin mund ta përdorësh falas në pajisjet Android dhe iPhone që zotëron ose përdor, për qëllime private, jo tregtare. Kjo e drejtë është personale dhe nuk mund t'i kalohet dikujt tjetër. Zbatohen edhe rregullat e dyqanit nga i cili e ke marrë aplikacionin.</p>
+<p>Të lutemi:</p>
 <ul>
-  <li>ta kopjosh ose ta modifikosh Aplikacionin, të përpiqesh të arrish te kodi i tij burimor (inxhinieria e kundërt), ta japësh me qira, ta shesësh ose t'ua shpërndash të tjerëve (përveç rasteve kur ligji e lejon detyrimisht);</li>
-  <li>të përpiqesh të hysh në serverin tonë jashtë Aplikacionit, me mjete të automatizuara ose me qëllim që të arrish te të dhëna që nuk të janë vënë në dispozicion, ose të përpiqesh të anashkalosh masat e sigurisë;</li>
-  <li>ta mbingarkosh serverin ose ta pengosh funksionimin e Aplikacionit;</li>
-  <li>të përdorësh llogarinë e dikujt tjetër ose të hapësh llogari në emër të dikujt tjetër;</li>
-  <li>ta përdorësh Aplikacionin për një qëllim të paligjshëm.</li>
+  <li>mos e kopjo, mos e ndrysho, mos e jep me qira dhe mos e shit aplikacionin, dhe mos u përpiq ta nxjerrësh kodin e tij burimor, përveç kur ligji e lejon;</li>
+  <li>mos hyr në serverin tonë në asnjë mënyrë tjetër përveçse përmes aplikacionit, mos u përpiq të arrish te të dhënat e të tjerëve, mos i anashkalo masat e sigurisë dhe mos e mbingarko serverin;</li>
+  <li>mos e përdor llogarinë e dikujt tjetër dhe mos e përdor aplikacionin për diçka të paligjshme.</li>
 </ul>
 
-<h2 id="account">4. Llogaria dhe mosha</h2>
-<p>4.1. Aplikacionin mund ta përdorësh pa hapur llogari. Llogaria nevojitet për kopjen rezervë në re dhe për kalimin në një telefon tjetër dhe hapet vetëm me llogarinë tënde Google ose (në iPhone) me llogarinë tënde Apple. Hapja e llogarisë është falas.</p>
-<p>4.2. Siguria e llogarisë sate varet nga siguria e llogarisë Google ose Apple me të cilën hyn. Në Aplikacion nuk ka fjalëkalim të veçantë.</p>
-<p>4.3. Një llogari mbetet e hapur njëkohësisht në të shumtën një telefon dhe një pajisje me ekran të madh (tablet ose kompjuter): kur hyn me të njëjtën llogari në një pajisje tjetër të të njëjtit lloj, sesioni në pajisjen e mëparshme të atij lloji mbyllet. Regjistrimet në telefonin tënd nuk preken nga kjo.</p>
-<p>4.4. Aplikacioni nuk u drejtohet personave nën 13 vjeç.</p>
+<h2 id="hesap">4. Llogaria jote</h2>
+<p>Për ta përdorur aplikacionin nuk të duhet llogari. Të duhet për të blerë Premium dhe për kopjen rezervë në re. E hap me llogarinë tënde Google ose, në iPhone, me llogarinë tënde Apple; është falas. In1 nuk ka fjalëkalim të vetin, prandaj ruaje mirë llogarinë Google ose Apple me të cilën hyn.</p>
+<p>Një llogari mund të jetë e hapur njëkohësisht në një telefon dhe në një pajisje me ekran të madh (për shembull një tablet Android). iPad-i përdor versionin për iPhone dhe numërohet si telefon. Nëse hyn nga një pajisje tjetër e të njëjtit lloj, pajisja e mëparshme del nga llogaria herën tjetër që aplikacioni hapet atje. Regjistrimet në të mbeten, por kopja rezervë automatike ndalet aty derisa të hysh përsëri.</p>
+<p>Nëse nuk ke mbushur 18 vjeç, të lutemi ta blesh Premium vetëm me lejen paraprake të prindit ose të kujdestarit ligjor. Nga cila moshë mund ta aktivizosh vetë kopjen rezervë në re, e thotë <a href="./#cocuklar">Politika e privatësisë</a>.</p>
 
-<h2 id="free">5. Çfarë është falas dhe Premium</h2>
-<p>5.1. Të gjitha funksionet që punojnë në telefonin tënd (regjistrimet e stërvitjeve dhe të ushqyerjes, shabllonet, recetat, planet, ciklet, matjet, historiku dhe programet që përgatit Aplikacioni) janë falas dhe nuk kanë kufi numri.</p>
-<p>5.2. Funksionet me pagesë të Aplikacionit («Premium») janë ato që përdorin serverin tonë: kopja rezervë në re, rikthimi nga reja dhe kalimi në një telefon tjetër.</p>
+<h2 id="premium">5. Çfarë është falas dhe çfarë shton Premium</h2>
+<p><strong>Falas:</strong> gjithçka që punon në telefonin tënd, përfshirë regjistrimet e stërvitjes dhe të ushqyerjes, shabllonet, recetat, planet, ciklet, matjet, historikun dhe programet që përgatit aplikacioni. Nuk e kufizojmë sa prej tyre mund të kesh; ka vetëm disa kufij teknikë (për shembull, një cikël mund të zgjasë jo më shumë se 52 javë).</p>
+<p><strong>Premium:</strong> kopja rezervë në re, rikthimi nga reja, kalimi i regjistrimeve në një telefon tjetër dhe sinkronizimi i dy pajisjeve me të njëjtën llogari. Për këto të duhet lidhje interneti. Kopja rezervë mban deri në 15 000 regjistrime ose 20 MB për çdo llogari, shumë më tepër sesa kërkon përdorimi i zakonshëm; nëse e arrin ndonjëherë këtë kufi, aplikacioni të njofton.</p>
+<p>Ka dy plane, mujor dhe vjetor. Të dyja ofrojnë të njëjtat funksione. Premium lidhet me llogarinë In1 në të cilën ishe kur e bleve: me atë llogari funksionon në Android dhe në iPhone, pavarësisht nga dyqani ku e ke blerë, por jo me një llogari tjetër In1.</p>
+<p><strong>Çfarë nuk përmban kopja rezervë:</strong> fotot e progresit dhe ushtrimet që krijon ti vetë, me fotot dhe videot e tyre. Nëse të humbet telefoni ose fshihet aplikacioni, regjistrimet e tjera mund t'i rikthesh vetëm nëse kishe bërë më parë një kopje rezervë, hyn me të njëjtën llogari dhe në atë kohë ke Premium. Fotot që janë të rëndësishme për ty ruaji edhe diku tjetër.</p>
 
-<h2 id="subscriptions">6. Abonimet dhe blerjet</h2>
-<p>6.1. <strong>Blerja.</strong> Abonimi Premium blihet në Android përmes Google Play dhe në iPhone përmes App Store. Çmimi, kohëzgjatja dhe kushtet e rinovimit tregohen para blerjes në ekranin e pagesës të dyqanit. Pagesën e merr dyqani; të dhënat e kartës dhe të pagesës nuk vijnë tek ne.</p>
-<p>6.2. <strong>Rinovimi automatik.</strong> Nëse nuk i anulon, abonimet rinovohen automatikisht në fund të çdo periudhe për të njëjtën kohëzgjatje dhe shuma tërhiqet nga llogaria jote në dyqan. Në App Store, për ta ndaluar rinovimin duhet ta anulosh të paktën 24 orë para përfundimit të periudhës.</p>
-<p>6.3. <strong>Anulimi.</strong> Abonimin e anulon në dyqanin nga i cili e ke blerë: në Android, Google Play › Pagesat dhe abonimet › Abonimet; në iPhone, Cilësimet › emri yt › Abonimet (Settings › your name › Subscriptions). Pasi e anulon, vazhdon ta përdorësh Premium deri në fund të periudhës që ke paguar. <strong>Fshirja e Aplikacionit ose fshirja e llogarisë sate nuk e anulon abonimin.</strong></p>
-<p>6.4. <strong>Kur mbaron Premium.</strong> Regjistrimet në telefonin tënd mbeten në vend dhe funksionet falas vazhdojnë të punojnë; vetëm funksionet që mbështeten te serveri nuk mund të përdoren më.</p>
-<p>6.5. <strong>Rimbursimi.</strong> Meqë pagesën e merr dyqani, edhe kërkesat për rimbursim kryhen përmes dyqanit nga i cili ke blerë, sipas politikës së rimbursimit të atij dyqani: në Android, Google Play; në iPhone, Apple. Të drejtat që të njeh ligji si konsumator (përfshirë të drejtën ligjore të tërheqjes për përdoruesit në Bashkimin Evropian) mbeten të paprekura.</p>
-<p>6.6. <strong>Ndryshimi i çmimit.</strong> Mund t'i ndryshojmë çmimet e abonimit. Çmimi i ri të njoftohet paraprakisht sipas rregullave të dyqanit dhe zbatohet nga rinovimi i ardhshëm; nëse dyqani kërkon miratimin tënd dhe ti nuk e jep, abonimi nuk rinovohet.</p>
-<p>6.7. <strong>Periudha e testimit të mbyllur.</strong> Gjatë testimit të mbyllur para publikimit të Aplikacionit, Premium u ofrua falas. Periudha e testimit përfundoi me publikimin e Aplikacionit, dhe ky përdorim falas përfundoi vetë bashkë me të; asnjë pagesë nuk nisi pa dijeninë tënde.</p>
-
-<h2 id="content">7. Përmbajtja e përdoruesit dhe sjellja</h2>
-<p>7.1. Përmbajtja që fut në Aplikacion (regjistrimet e tua, recetat, fotot e progresit, ushtrimet e tua vetjake dhe fotot e videot e tyre) të përket ty. Ti na jep vetëm lejen ta ruajmë, ta përpunojmë dhe ta shfaqim brenda Aplikacionit në masën që nevojitet që Aplikacioni të funksionojë.</p>
-<p>7.2. Përgjegjësia për përmbajtjen që shkruan është jotja. Ndaj përmbajtjes së papërshtatshme dhe keqpërdorimit nuk tregojmë asnjë tolerancë. Nuk mund të shkruash ose të ndash përmbajtje që përfshin:</p>
+<h2 id="abonelik">6. Blerja, rinovimi dhe anulimi i Premium</h2>
+<p><strong>Shitësi dhe pagesa.</strong> Në Google Play shitësi jemi ne, dhe Google e merr pagesën në emrin tonë. Në App Store shitësi është Apple Distribution International Ltd. (Irlandë). Në të dyja rastet shërbimin ta ofrojmë ne. Para se ta konfirmosh blerjen, dyqani të tregon çmimin, periudhën dhe rinovimin; pastaj merr pagesën dhe të dërgon konfirmimin. Të dhënat e kartës sate nuk vijnë kurrë tek ne.</p>
+<p><strong>Rinovimi.</strong> Premium rinovohet për një muaj ose për një vit tjetër, dhe dyqani e merr pagesën çdo herë, derisa ta anulosh. Kontrata nuk të detyron për më gjatë se periudha që ke paguar.</p>
+<p><strong>Anulimi.</strong> Mund ta anulosh në çdo kohë në dyqanin ku e ke blerë Premium:</p>
 <ul>
-  <li>fyerje, ngacmim, kërcënim, gjuhë urrejtjeje ose diskriminim;</li>
-  <li>përmbajtje të turpshme ose të dhunshme;</li>
-  <li>pretendime mashtruese për shëndetin, premtime për shërimin e sëmundjeve, rekomandime ilaçesh ose produktesh mjekësore;</li>
-  <li>të dhëna personale të të tjerëve ose pronë intelektuale që u përket të tjerëve;</li>
-  <li>reklama, mesazhe të padëshiruara ose çfarëdo përmbajtjeje të paligjshme.</li>
+  <li>Android: Google Play › Pagesat dhe abonimet › Abonimet (<a href="https://support.google.com/googleplay/answer/7018481">ndihmë</a>)</li>
+  <li>iPhone: Settings (Cilësimet) › emri yt › Subscriptions (Abonimet) (<a href="https://support.apple.com/118428">ndihmë</a>)</li>
 </ul>
-<p>7.3. Përmbajtjen që shkel këto rregulla mund ta heqim pa njoftim paraprak dhe mund ta kufizojmë ose ta mbyllim llogarinë që i shkel ato. Ankesat e tua mund t'i dërgosh në adresën e emailit në <a href="#contact">seksionin 15</a>; i shqyrtojmë brenda 24 orëve më së voni.</p>
+<p>Që të mos të merret pagesa e radhës, anuloje të paktën dy ditë para datës së rinovimit: Apple mund ta marrë pagesën deri në 24 orë para se të fillojë periudha e re, dhe Google Play, sipas vendit, deri në 48 orë më parë. Pasi ta anulosh, Premium të mbetet deri në fund të periudhës që ke paguar. <strong>Fshirja e aplikacionit ose e llogarisë In1 nuk e anulon abonimin.</strong></p>
+<p><strong>Ndryshimi i planit.</strong> Mund të kalosh nga plani mujor te ai vjetor, ose anasjelltas, brenda aplikacionit, në një telefon që përdor dyqanin ku e ke blerë Premium. Kur hyn në fuqi ndryshimi, e vendos dyqani.</p>
+<p><strong>Kur Premium mbaron</strong>, ose kur një pagesë rinovimi nuk kryhet dhe mbaron edhe koha shtesë që jep dyqani, regjistrimet në telefonin tënd mbeten dhe gjithçka që është falas vazhdon të funksionojë. Kopja rezervë automatike ndalet dhe kopja që ke në server nuk mund të shkarkohet më në aplikacion. Ajo nuk fshihet: mund ta fshish vetë në çdo kohë, të abonohesh përsëri ose të na kërkosh një kopje falas.</p>
 
-<h2 id="ip">8. Pronësia intelektuale</h2>
-<p>8.1. Aplikacioni, përfshirë softuerin, dizajnin, emrin dhe logon In1, pamjet dhe videot e ushtrimeve, tekstet dhe përpilimin e bibliotekës së ushqimeve, i përket Platformës ose dhënësve të saj të licencës. Këto kushte nuk të japin asnjë të drejtë tjetër përveç të drejtës së përdorimit në 3.1.</p>
-<p>8.2. Vlerat ushqyese janë përpiluar nga burime zyrtare të dhënash të aksesueshme publikisht; burimet dhe licencat e tyre renditen në faqen «Burimet e të dhënave» në Aplikacion.</p>
+<h2 id="cayma">7. Tërheqja nga kontrata dhe rimbursimet</h2>
+<p><strong>Ke 14 ditë kohë për të ndërruar mendje.</strong> Nga blerja e Premium mund të tërhiqesh brenda 14 ditëve nga dita e blerjes, pa dhënë asnjë arsye. Në Shqipëri kjo e drejtë quhet edhe «heqje dorë nga kontrata».</p>
+<p>Mjafton një deklaratë e qartë, e dërguar para se të mbarojnë 14 ditët. Dërgoja shitësit:</p>
+<ul>
+  <li><strong>Google Play:</strong> shitësi jemi ne. Na shkruaj te <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> ose me postë (seksioni <a href="#iletisim">18</a>). Të kthejmë gjithë shumën që ke paguar, edhe nëse ndërkohë e ke përdorur Premium. Paratë vijnë përmes Google Play, me të njëjtin mjet pagese, më së voni 14 ditë pasi të na kesh njoftuar.</li>
+  <li><strong>App Store:</strong> shitësi është Apple, dhe rimbursimin mund ta bëjë vetëm Apple. Bëje kërkesën te <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Nëse has vështirësi, na shkruaj edhe ne.</li>
+</ul>
+<p>Nëse deklaratën na e dërgon ne, mund të përdorësh këtë formular; nuk është i detyrueshëm:</p>
+<div class="kutu">(Plotësoje dhe dërgoje këtë formular vetëm nëse dëshiron të tërhiqesh nga kontrata.)<br>Për: Ali Emre CİNEMRE, Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye, in1destek@gmail.com<br>Njoftoj se tërhiqem nga kontrata ime për këtë shërbim: abonimi In1 Premium.<br>Data e blerjes:<br>Emri im:<br>Adresa ime:<br>Emaili i llogarisë sime In1:<br>Data:<br>Nënshkrimi (vetëm nëse dërgohet në letër):</div>
+<p>Anuloje abonimin edhe në dyqan, që të mos të merret pagesa e radhës.</p>
+<p><strong>Rimbursime të tjera.</strong> Edhe pas 14 ditëve mund të kërkosh rimbursim, për shembull nëse Premium nuk funksionon: te <a href="https://support.google.com/googleplay/answer/15574897">Google Play</a> ose te <a href="https://reportaproblem.apple.com">App Store</a>. Mund të na shkruash edhe ne. Rregullat e rimbursimit të dyqanit nuk i kufizojnë të drejtat që të jep ligji.</p>
+<p>Nëse dyqani e rimburson një pagesë dhe e mbyll abonimin, Premium ndalet menjëherë; regjistrimet në telefonin tënd dhe kopja jote rezervë nuk fshihen.</p>
 
-<h2 id="availability">9. Vazhdimësia e shërbimit</h2>
-<p>9.1. Vazhdojmë ta zhvillojmë Aplikacionin; mund të shtojmë, të ndryshojmë ose të heqim funksione. Nëse heqim një funksion me pagesë, e njoftojmë paraprakisht brenda Aplikacionit.</p>
-<p>9.2. Funksionet që mbështeten te serveri mund të mos jenë të disponueshme përkohësisht për shkak të mirëmbajtjes, defekteve ose ndërprerjeve te ofruesit tanë të infrastrukturës. Funksionet që punojnë në telefonin tënd punojnë edhe pa internet.</p>
-<p>9.3. Regjistrimet në telefonin tënd mbahen vetëm në atë telefon. Nëse telefoni yt humbet ose prishet, ose nëse Aplikacioni fshihet, këto regjistrime mund t'i rikthesh vetëm nëse ke bërë kopje rezervë në re. Fotot e progresit nuk përfshihen në kopjen rezervë në re; humbasin bashkë me telefonin tënd.</p>
+<h2 id="fiyat">8. Ndryshimet e çmimit</h2>
+<p>Çmimin mund ta ndryshojmë vetëm për këto arsye: kur rriten ose ulen kostot e serverëve dhe të strehimit (hosting), kur ndryshojnë tarifat e dyqaneve, taksat ose kursi i këmbimit, kur lindin detyrime të reja ligjore ose kur zgjerohen funksionet e Premium. Një periudhë që e ke paguar tashmë nuk shtrenjtohet kurrë. Çmimi i ri vlen vetëm nga rinovimi i ardhshëm e tutje. Dyqani ta njofton para se të zbatohet, dhe deri atëherë mund ta anulosh abonimin pa asnjë kosto.</p>
+<p>Google Play të njofton të paktën 30 ditë para rinovimit të parë me çmimin e ri. App Store të njofton të paktën 27 ditë më parë për planin mujor dhe të paktën 30 ditë më parë për planin vjetor. Kur ligji ose rregullat e dyqanit kërkojnë miratimin tënd, çmimi i ri vlen vetëm nëse e pranon. Nëse nuk e pranon, abonimi mbaron bashkë me periudhën që ke paguar.</p>
 
-<h2 id="liability">10. Kufizimi i përgjegjësisë</h2>
-<p>10.1. Aplikacioni ofrohet «ashtu siç është». Nuk marrim përsipër që do të funksionojë pa ndërprerje ose pa gabime, as që do të arrish një rezultat të caktuar (peshë, performancë, shëndet).</p>
-<p>10.2. Nuk mbajmë përgjegjësi për dëmet që rrjedhin nga zbatimi prej teje i programeve dhe i planeve në Aplikacion, as nga komunikimi dhe pagesat jashtë Aplikacionit.</p>
-<p>10.3. Nëse shkaktojmë një dëm që rrjedh nga këto kushte, shuma më e lartë që do të paguajmë është tarifa e abonimit që na ke paguar në dymbëdhjetë muajt para datës kur ndodhi dëmi; nëse nuk ke bërë asnjë pagesë, kjo shumë është zero. Dëmet e tërthorta, si humbja e fitimit dhe humbja e të dhënave, nuk përfshihen.</p>
-<p>10.4. Kufijtë e mësipërm nuk zbatohen nëse dëmin e kemi shkaktuar me dashje ose nga pakujdesi e rëndë, për dëmet ndaj jetës dhe shëndetit dhe në rastet e tjera kur ligji nuk lejon kufizim. Të drejtat që të njeh ligji si konsumator mbeten të paprekura.</p>
+<h2 id="icerik">9. Përmbajtja jote dhe përdorimi i ndershëm</h2>
+<p>Ajo që fut në aplikacion të përket ty. Ne e ruajmë dhe e përpunojmë vetëm që aplikacioni të funksionojë për ty. Sot për sot përdoruesit nuk mund ta shohin përmbajtjen e njëri-tjetrit.</p>
+<p>Të lutemi mos ruaj dhe mos dërgo asgjë që është e paligjshme, fyese, kërcënuese ose që nxit urrejtje, as pretendime mashtruese për shëndetin, të dhëna personale të të tjerëve ose vepra që u përkasin të tjerëve. Nëse mendon se diçka që lidhet me In1 është e paligjshme, shkruaj te <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> dhe na trego çfarë është, ku ndodhet dhe pse mendon kështu. Çdo njoftim e shqyrton një person, i cili të përgjigjet me email.</p>
 
-<h2 id="termination">11. Përfundimi</h2>
-<p>11.1. Mund të ndalosh së përdoruri Aplikacionin në çdo kohë. Llogarinë tënde mund ta fshish nga brenda Aplikacionit (Menyja › Profili › Fshi llogarinë time) ose të kërkosh fshirjen e saj me email; hollësitë për të dhënat që fshihen janë në seksionin 11 të Politikës së privatësisë. Mos harro ta anulosh abonimin veçmas në dyqan (6.3).</p>
-<p>11.2. Nëse i shkel këto kushte, mund ta kufizojmë ose ta mbyllim llogarinë tënde. Për shkeljet që nuk janë të rënda, fillimisht të paralajmërojmë.</p>
+<h2 id="fikri">10. Të drejtat tona dhe burimet e të dhënave</h2>
+<p>Aplikacioni, softueri, dizajni, emri, logoja, pamjet dhe videot e ushtrimeve, tekstet dhe biblioteka e ushqimeve na përkasin neve ose atyre që na kanë dhënë licencë. Ti fiton vetëm të drejtën e përdorimit të përshkruar në seksionin <a href="#kullanim">3</a>.</p>
+<p>Vlerat ushqyese vijnë nga tabela zyrtare publike të ushqimeve; disa janë shndërruar ose rillogaritur, që për të gjitha ushqimet të vlejë i njëjti rregull. Burimet dhe licencat e tyre (kur burimi e përmend një të tillë) i gjen te Menyja › Privatësia dhe informacioni ligjor › Burimet e të dhënave.</p>
 
-<h2 id="apple">12. Dispozitat e Apple për përdoruesit e iPhone</h2>
-<p>Nëse e ke shkarkuar Aplikacionin nga App Store, zbatohen edhe sa vijon:</p>
-<p>12.1. Këto kushte janë midis teje dhe Platformës, jo midis teje dhe Apple Inc. («Apple»). Për Aplikacionin dhe përmbajtjen e tij përgjegjëse është vetëm Platforma, jo Apple.</p>
-<p>12.2. E drejta jote e përdorimit kufizohet në përdorimin në produktet e markës Apple që zotëron ose që janë nën kontrollin tënd, në përputhje me rregullat e përdorimit në Kushtet e përgjithshme të shërbimeve të medias së Apple (Apple Media Services Terms and Conditions); megjithatë, Aplikacioni mund të përdoret edhe nga llogari të tjera të lidhura me blerësin përmes Ndarjes në Familje (Family Sharing) ose blerjes në sasi (ky përjashtim vlen për vetë Aplikacionin; blerjet brenda Aplikacionit nuk ndahen përmes Ndarjes në Familje).</p>
-<p>12.3. Mirëmbajtja dhe mbështetja e Aplikacionit janë përgjegjësi vetëm e Platformës; Apple nuk ka në asnjë mënyrë detyrimin të ofrojë shërbime mirëmbajtjeje dhe mbështetjeje për Aplikacionin.</p>
-<p>12.4. Nëse Aplikacioni nuk përputhet me ndonjë garanci të zbatueshme, mund ta njoftosh Apple; Apple do të ta rimbursojë çmimin e blerjes që ke paguar për Aplikacionin, nëse ka të tillë. Në masën më të gjerë të lejuar nga ligji, Apple nuk ka asnjë detyrim tjetër garancie, të çfarëdo lloji, në lidhje me Aplikacionin; të gjitha pretendimet, humbjet, detyrimet, dëmet, kostot dhe shpenzimet e tjera që rrjedhin nga mospërputhja me ndonjë garanci janë përgjegjësi vetëm e Platformës.</p>
-<p>12.5. Për trajtimin e pretendimeve që ngre ti ose palë të treta lidhur me Aplikacionin ose me zotërimin dhe përdorimin e tij prej teje, përgjegjëse është Platforma, jo Apple; këto pretendime përfshijnë, pa u kufizuar në to: (i) pretendimet për përgjegjësinë për produktin; (ii) çdo pretendim se Aplikacioni nuk përmbush ndonjë kërkesë ligjore ose rregullatore të zbatueshme; dhe (iii) pretendimet që rrjedhin nga legjislacioni për mbrojtjen e konsumatorit, për privatësinë ose nga legjislacion i ngjashëm.</p>
-<p>12.6. Nëse një palë e tretë pretendon se Aplikacioni ose zotërimi dhe përdorimi i tij prej teje shkel të drejtën e saj të pronësisë intelektuale, hetimi, mbrojtja, zgjidhja me marrëveshje dhe përmbyllja e këtij pretendimi janë përgjegjësi vetëm e Platformës, jo e Apple.</p>
-<p>12.7. Deklaron dhe garanton se nuk ndodhesh në një vend ndaj të cilit qeveria e SHBA-së zbaton embargo ose që qeveria e SHBA-së e ka cilësuar «vend që mbështet terrorizmin», dhe se nuk figuron në asnjë listë të qeverisë së SHBA-së për palët e ndaluara ose të kufizuara.</p>
-<p>12.8. Gjatë përdorimit të Aplikacionit duhet t'u përmbahesh kushteve të llogarisë sate Apple dhe të shërbimeve të tjera të palëve të treta që përdor.</p>
-<p>12.9. Apple dhe filialet e Apple janë palë të treta përfituese të këtyre kushteve; kur i pranon këto kushte, Apple fiton të drejtën (dhe konsiderohet se e ka pranuar këtë të drejtë) t'i zbatojë ato ndaj teje si palë e tretë përfituese.</p>
+<h2 id="hizmet">11. Disponueshmëria dhe ndryshimet e aplikacionit</h2>
+<p>Ajo që punon në telefonin tënd funksionon pa internet. Funksionet që përdorin serverin tonë mund të jenë përkohësisht të padisponueshme për shkak të mirëmbajtjes, defekteve ose ndërprerjeve te ofruesit tanë. Aplikacionin vazhdojmë ta zhvillojmë dhe mund të shtojmë ose të ndryshojmë funksione.</p>
+<p>Një funksion me pagesë e ndryshojmë ose e heqim vetëm për një arsye të mirë (siguria, një detyrim ligjor, një ndryshim te Apple, te Google ose te ofruesi ynë i serverit, ose keqpërdorimi) dhe të njoftojmë më parë. Nëse kjo e përkeqëson Premium për ty në mënyrë të ndjeshme, mund t'i japësh fund abonimit pa asnjë kosto brenda 30 ditëve. Afati fillon nga ai që vjen më vonë: njoftimi ose ndryshimi. Atëherë të kthehet, përmes dyqanit, ajo që ke paguar për kohën e papërdorur.</p>
 
-<h2 id="changes">13. Ndryshimet</h2>
-<p>13.1. Këto kushte mund t'i ndryshojmë. Me çdo ndryshim ndryshojnë data dhe numri i versionit më lart. Për një ndryshim të rëndësishëm që ndikon në të drejtat ose në pagesat e tua, të njoftojmë brenda Aplikacionit para se të hyjë në fuqi.</p>
-<p>13.2. Nëse vazhdon ta përdorësh Aplikacionin pas një ndryshimi, kjo do të thotë se e pranon versionin e ri. Nëse nuk e pranon, mund të ndalosh së përdoruri Aplikacionin dhe të kërkosh fshirjen e llogarisë sate.</p>
+<h2 id="sorumluluk">12. Nëse diçka nuk shkon: të drejtat e tua dhe përgjegjësia jonë</h2>
+<p><strong>Të drejtat e tua.</strong> Premium duhet të funksionojë siç e përshkruajnë këto kushte. Gjatë gjithë kohës që paguan, ne e mirëmbajmë dhe e përditësojmë. Nëse ka një defekt, na shkruaj: e ndreqim falas brenda një kohe të arsyeshme. Nëse nuk arrijmë ta ndreqim, mund të kërkosh ulje të çmimit ose t'i japësh fund kontratës dhe të kërkosh kthimin e parave për kohën kur Premium nuk funksionoi dhe për kohën e papërdorur. Paratë kthehen përmes dyqanit ku ke paguar (seksioni <a href="#cayma">7</a>). Të drejtat e tjera që të jep ligji për mbrojtjen e konsumatorit në vendin tënd mbeten të plota.</p>
+<p><strong>Përgjegjësia jonë.</strong> Për dëmet që të shkaktojmë përgjigjemi sipas ligjit të vendit ku jeton. Asgjë në këto kushte nuk e përjashton dhe nuk e kufizon përgjegjësinë tonë për vdekje ose dëmtim të shëndetit, për dëme të shkaktuara me dashje ose nga pakujdesia e rëndë, as të drejtat e tua kur shërbimi me pagesë mungon ose ka defekt.</p>
 
-<h2 id="law">14. Ligji i zbatueshëm</h2>
-<p>14.1. Për këto kushte zbatohet ligji turk.</p>
-<p>14.2. Për mosmarrëveshjet janë kompetente gjykatat dhe zyrat përmbarimore të vendbanimit të Platformës. E drejta jote si konsumator për t'iu drejtuar komisioneve të arbitrazhit të konsumatorit dhe gjykatave të konsumatorit mbetet e paprekur. Nëse jeton jashtë Turqisë, për ty zbatohen edhe dispozitat e vendit ku jeton që mbrojnë konsumatorin dhe që nuk mund të ndryshohen me kontratë.</p>
-<p>14.3. Pavlefshmëria e një dispozite nuk ndikon në dispozitat e tjera.</p>
+<h2 id="sona-erme">13. Përfundimi i kontratës</h2>
+<p>Përdorimin e aplikacionit mund ta ndërpresësh kur të duash, dhe llogarinë mund ta fshish te Menyja › Profili › Fshi llogarinë time ose me email (<a href="./#hesap-silme">Politika e privatësisë</a>). Nëse ke një abonim aktiv, anuloje edhe në dyqan.</p>
+<p>Një llogari mund ta kufizojmë ose ta mbyllim vetëm për shkelje të rëndë ose të përsëritur të këtyre kushteve. Më parë të paralajmërojmë, përveç kur pritja do të ishte e paarsyeshme, dhe arsyet t'i japim me email; mund të kundërshtosh duke iu përgjigjur atij emaili. Mund të na kërkosh një kopje të regjistrimeve që ke në kopjen rezervë. Nëse Premium e mbyllim ne para kohe, të kthehet ajo që ke paguar për kohën e papërdorur.</p>
+<p>Mund të vendosim edhe ta ndërpresim plotësisht ofrimin e Premium ose të vetë aplikacionit, për shembull nëse nuk mund ta mbajmë më në punë. Në këtë rast të njoftojmë të paktën dy muaj më parë dhe të kthehet ajo që ke paguar për kohën e papërdorur. Deri në ditën e ndërprerjes mund të na kërkosh një kopje të regjistrimeve që ke në kopjen rezervë.</p>
 
-<h2 id="contact">15. Kontakti</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (person fizik)<br>Email: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Adresa postare: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>Për çdo pyetje, kërkesë për mbështetje dhe ankesë lidhur me Aplikacionin mund të shkruash në këto adresa.</p>
+<h2 id="apple">14. Kushte shtesë për përdoruesit e iPhone</h2>
+<p>Nëse e ke shkarkuar aplikacionin nga App Store:</p>
+<ol>
+  <li>Këto kushte janë midis teje dhe nesh, jo midis teje dhe Apple Inc. («Apple»). Për aplikacionin dhe përmbajtjen e tij përgjigjemi vetëm ne, jo Apple.</li>
+  <li>Licenca jote kufizohet në përdorimin e aplikacionit në produkte të markës Apple që zotëron ose që i ke nën kontroll, siç e lejojnë Rregullat e përdorimit (Usage Rules) në Kushtet e shërbimeve mediatike të Apple (Apple Media Services Terms and Conditions). Përmes ndarjes në familje (Family Sharing), blerjes në sasi (volume purchasing) ose kontakteve të trashëgimisë (Legacy Contacts), aplikacionin mund ta përdorin edhe llogari të tjera të lidhura me blerësin. Blerjet brenda aplikacionit nuk ndahen përmes ndarjes në familje.</li>
+  <li>Për mirëmbajtjen dhe mbështetjen e aplikacionit përgjigjemi vetëm ne. Apple nuk ka asnjë detyrim t'i ofrojë ato.</li>
+  <li>Nëse aplikacioni nuk përputhet me një garanci të zbatueshme, mund të njoftosh Apple, dhe Apple do të ta kthejë çmimin e blerjes së aplikacionit, nëse ka pasur një të tillë. Në masën më të gjerë që lejon ligji i zbatueshëm, Apple nuk ka asnjë detyrim tjetër garancie për aplikacionin. Për çdo pretendim, humbje, detyrim, dëm, kosto ose shpenzim tjetër që vjen nga mospërputhja me një garanci përgjigjemi ne.</li>
+  <li>Pretendimet e tua ose të një pale të tretë që lidhen me aplikacionin, me zotërimin ose me përdorimin e tij prej teje i trajtojmë ne, jo Apple. Këtu përfshihen pretendimet për përgjegjësinë për produktin, pretendimet se aplikacioni nuk përmbush një kërkesë ligjore ose rregullatore, si dhe pretendimet sipas ligjeve për mbrojtjen e konsumatorit, për privatësinë ose ligjeve të ngjashme.</li>
+  <li>Nëse një palë e tretë pretendon se aplikacioni, ose zotërimi dhe përdorimi i tij prej teje, i shkel të drejtat e saj të pronësisë intelektuale, për hetimin, mbrojtjen, zgjidhjen dhe shlyerjen e këtij pretendimi përgjigjemi vetëm ne, jo Apple.</li>
+  <li>Ti deklaron dhe garanton se nuk ndodhesh në një vend që i nënshtrohet një embargoje të qeverisë së SHBA-së ose që qeveria e SHBA-së e ka cilësuar si vend «që mbështet terrorizmin», dhe se nuk je në asnjë listë të qeverisë së SHBA-së për palët e ndaluara ose të kufizuara.</li>
+  <li>Kur e përdor aplikacionin, duhet të respektosh kushtet e palëve të treta që vlejnë për ty, për shembull ato të operatorit tënd celular.</li>
+  <li>Apple dhe filialet e saj janë palë të treta përfituese të këtyre kushteve. Pasi t'i pranosh kushtet, Apple ka të drejtën (dhe konsiderohet se e ka pranuar këtë të drejtë) t'i zbatojë ato ndaj teje si palë e tretë përfituese.</li>
+</ol>
+
+<h2 id="degisiklik">15. Ndryshimet e këtyre kushteve</h2>
+<p>Këto kushte i ndryshojmë vetëm për një arsye të vlefshme: një ligj i ri, siguria, një ndryshim teknik te Apple, te Google ose te ofruesi ynë i serverit, ose funksione të reja apo të ndryshuara. Të njoftojmë më parë, me një përditësim të aplikacionit që e tregon ndryshimin ose me email në adresën e llogarisë sate. Ndryshojnë edhe data dhe versioni në krye të kësaj faqeje.</p>
+<p>Një ndryshim në dëmin tënd vlen për ty vetëm nëse e pranon shprehimisht. Vazhdimi i përdorimit të aplikacionit ose mungesa e përgjigjes nuk vlen si pranim. Nëse nuk e pranon, për ty vazhdon të vlejë versioni i mëparshëm, dhe mund t'i japësh edhe fund kontratës. Nëse Premium nuk mund ta ofrojmë më sipas versionit të mëparshëm, kontratës mund t'i japim fund edhe ne, duke të njoftuar një kohë të arsyeshme më parë. Në të dyja rastet të kthehet ajo që ke paguar për kohën e papërdorur.</p>
+
+<h2 id="hukuk">16. Ligji, gjykatat dhe mosmarrëveshjet</h2>
+<p>Për këto kushte zbatohet ligji i vendit ku jeton. Pranojmë që të na padisësh në gjykatat e atij vendi, dhe ne mund të të padisim vetëm atje.</p>
+<p><strong>Ankesat.</strong> Shumica e problemeve zgjidhen me email. Na shkruaj te <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> ose me postë; ankesën e shqyrtojmë dhe të përgjigjemi me shkrim, pa vonesë dhe brenda afatit që cakton ligji i vendit tënd. Nuk ke detyrim të na shkruash para se t'i drejtohesh gjykatës. Kush mund të të ndihmojë në vendin tënd, e gjen në seksionin <a href="#ulkeler">17</a>.</p>
+<p>Nëse një dispozitë është e pavlefshme, të tjerat mbeten në fuqi.</p>
+
+<h2 id="ulkeler">17. Nëse jeton në Shqipëri, në Kosovë ose në Maqedoninë e Veriut</h2>
+
+<h3 id="ulke-al">Shqipëri</h3>
+<p>E drejta për të hequr dorë nga kontrata brenda 14 ditëve dhe të drejtat e tua kur shërbimi nuk përputhet me kontratën vijnë nga legjislacioni shqiptar në fuqi për mbrojtjen e konsumatorit. Si konsumator mund t'i drejtohesh <a href="https://kmk.ekonomia.gov.al/">Komisionit të Mbrojtjes së Konsumatorëve</a>.</p>
+
+<h3 id="ulke-xk">Kosovë</h3>
+<ul>
+  <li><strong>Ligji.</strong> E drejta për t'u tërhequr brenda 14 ditëve vjen nga Ligji nr. 06/L-034 për mbrojtjen e konsumatorit.</li>
+  <li><strong>Ankesat.</strong> Sipas nenit 116 të këtij ligji, ankesës sate duhet t'i përgjigjemi pa vonesë dhe më së voni brenda 15 ditëve, me një vlerësim dhe me një propozim për zgjidhje. Nëse nuk të përgjigjemi në këtë afat ose e refuzojmë ankesën, mund t'i drejtohesh organit të inspektimit (neni 117). Gjykatës ose një procedure jashtëgjyqësore mund t'i drejtohesh edhe pa na shkruar më parë.</li>
+  <li><strong>Ndihmë.</strong> <a href="https://konsumatori.rks-gov.net/">Departamenti për Mbrojtjen e Konsumatorit</a>, konsumatori@rks-gov.net.</li>
+</ul>
+
+<h3 id="ulke-mk">Maqedonia e Veriut</h3>
+<p>Edhe këtu ke 14 ditë për t'u tërhequr nga blerja, sipas ligjit të Maqedonisë së Veriut për mbrojtjen e konsumatorit; për një blerje në App Store mund t'i shkruash Apple edhe te rightofwithdrawal@apple.com. Si konsumator mund t'i drejtohesh Inspektoratit Shtetëror të Tregut (<a href="https://www.economy.gov.mk/mk-MK/ministerstvo/sektor-za-vnatresen-pazar/zastita-na-potrosuvaci">Државен пазарен инспекторат</a>).</p>
+
+<h2 id="iletisim">18. Kontakti</h2>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (person fizik, jo shoqëri)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>Email: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
 
 </body>
 </html>
