@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,140 +57,171 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları'nın İngilizcesi (28 Ekim 2026). Türkçe asıl ../kosullar.html; ikisi
-     birlikte değişir, madde numaraları aynı kalır. Same day (before publishing, 14 December 2026): sections 12.1-12.7 and 12.9 (Apple's minimum terms) corrected after the translation review. Same day (before publishing; Ali Emre: "let's add my postal address too"): 4.3 aligned with the device rule in the code (one phone plus one large-screen device, CihazSinifi.kt), 6.7 moved to the past tense like privacy 3.7, and a postal address added to section 15 (the sentence in section 15 now says "these addresses"; the 24-hour review promise in 7.3 stays tied to the e-mail address only, as before). -->
 <h1>In1 – Uslovi korišćenja</h1>
-<p class="meta">Poslednje ažuriranje: 14. decembar 2026. · Verzija 10 · <a href="../kosullar.html">Türkçe</a></p>
-<p class="en">Ovo je prevod turskog originala koji se pruža radi lakšeg razumevanja. Ako se dva teksta razlikuju, merodavan je <a href="../kosullar.html">tekst na turskom jeziku</a>.</p>
+<p class="meta">Važi od 24. decembra 2026. · Verzija 11</p>
 <p class="diller"><a href="../kosullar.html" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/terms.html" lang="en" hreflang="en">English</a> · <a href="../de/terms.html" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="../es/terms.html" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/terms.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="../ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/terms.html" lang="ro" hreflang="ro">Română</a> · <a href="../pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/terms.html" lang="bg" hreflang="bg">Български</a> · <a href="../cs/terms.html" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <strong lang="sr-Latn">Srpski</strong> · <a href="../el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/terms.html" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/terms.html" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/terms.html" lang="id" hreflang="id">Bahasa Indonesia</a></p>
+<p class="en">Ova stranica je napisana za čitaoce u Srbiji, Crnoj Gori i Severnoj Makedoniji. Ako živite u drugoj zemlji, iznad možete da izaberete neku drugu stranicu; osnovna obećanja sa ove stranice važe za sve.</p>
 
 <nav>
 <strong>Sadržaj</strong>
 <ul>
-  <li><a href="#summary">Kratak pregled</a></li>
-  <li><a href="#parties">1. Strane i prihvatanje</a></li>
-  <li><a href="#nature">2. Šta Aplikacija jeste, a šta nije</a></li>
-  <li><a href="#licence">3. Pravo korišćenja</a></li>
-  <li><a href="#account">4. Nalog i uzrast</a></li>
-  <li><a href="#free">5. Šta je besplatno i Premijum</a></li>
-  <li><a href="#subscriptions">6. Pretplate i kupovine</a></li>
-  <li><a href="#content">7. Korisnički sadržaj i ponašanje</a></li>
-  <li><a href="#ip">8. Intelektualna svojina</a></li>
-  <li><a href="#availability">9. Kontinuitet usluge</a></li>
-  <li><a href="#liability">10. Ograničenje odgovornosti</a></li>
-  <li><a href="#termination">11. Prestanak</a></li>
-  <li><a href="#apple">12. Odredbe kompanije Apple za korisnike iPhone-a</a></li>
-  <li><a href="#changes">13. Izmene</a></li>
-  <li><a href="#law">14. Merodavno pravo</a></li>
-  <li><a href="#contact">15. Kontakt</a></li>
+  <li><a href="#ozet">Ukratko</a></li>
+  <li><a href="#taraflar">1. Ko smo mi i kada ovi uslovi važe</a></li>
+  <li><a href="#saglik">2. In1 nije medicinsko sredstvo</a></li>
+  <li><a href="#kullanim">3. Korišćenje aplikacije</a></li>
+  <li><a href="#hesap">4. Vaš nalog</a></li>
+  <li><a href="#premium">5. Šta je besplatno, a šta dodaje Premijum</a></li>
+  <li><a href="#abonelik">6. Kupovina, obnavljanje i otkazivanje Premijuma</a></li>
+  <li><a href="#cayma">7. Odustanak od ugovora i povraćaj novca</a></li>
+  <li><a href="#fiyat">8. Promena cene</a></li>
+  <li><a href="#icerik">9. Vaš sadržaj i pravila ponašanja</a></li>
+  <li><a href="#fikri">10. Naša prava i izvori podataka</a></li>
+  <li><a href="#hizmet">11. Dostupnost i izmene aplikacije</a></li>
+  <li><a href="#sorumluluk">12. Ako nešto ne radi: vaša prava i naša odgovornost</a></li>
+  <li><a href="#sona-erme">13. Prestanak ugovora</a></li>
+  <li><a href="#apple">14. Dodatni uslovi za korisnike iPhone-a</a></li>
+  <li><a href="#degisiklik">15. Izmene ovih uslova</a></li>
+  <li><a href="#hukuk">16. Pravo, sudovi i sporovi</a></li>
+  <li><a href="#ulkeler">17. Šta posebno važi u vašoj zemlji</a></li>
+  <li><a href="#iletisim">18. Kontakt</a></li>
 </ul>
 </nav>
 
-<h2 id="summary">Kratak pregled</h2>
+<h2 id="ozet">Ukratko</h2>
 <ul>
-  <li><strong>Sve što radi na vašem telefonu besplatno je i neograničeno.</strong> Plaćaju se samo funkcije koje koriste naš server: rezervna kopija u oblaku i prelazak na drugi telefon.</li>
-  <li><strong>In1 nije medicinsko sredstvo</strong> i ne daje medicinske savete.</li>
-  <li><strong>Pretplate se kupuju preko Google Play-a ili App Store-a</strong>, automatski se obnavljaju i otkazuju se u istoj toj prodavnici. Brisanje naloga ne otkazuje vašu pretplatu.</li>
-  <li>Na vaše podatke o ličnosti primenjuje se <a href="./">Politika privatnosti</a>.</li>
+  <li>Sve što radi na vašem telefonu je besplatno. Plaća se samo kopija u oblaku, koja koristi naš server (Premijum).</li>
+  <li>In1 nije medicinsko sredstvo i ne daje medicinske savete.</li>
+  <li>Premijum kupujete i otkazujete u prodavnici Google Play ili App Store. Obnavlja se dok ga ne otkažete. Brisanjem aplikacije ili naloga pretplata se ne otkazuje.</li>
+  <li>Kako postupamo sa vašim podacima, piše u <a href="./">Politici privatnosti</a>.</li>
 </ul>
 
-<h2 id="parties">1. Strane i prihvatanje</h2>
-<p>1.1. Ovi uslovi uređuju odnos između vas („Korisnik“), kao korisnika aplikacije In1 („Aplikacija“), i lica Ali Emre CİNEMRE, koje razvija Aplikaciju i njome upravlja („Platforma“, „mi“). Podaci za kontakt Platforme nalaze se u <a href="#contact">odeljku 15</a>.</p>
-<p>1.2. Preuzimanjem ili korišćenjem Aplikacije prihvatate ove uslove. Ako ih ne prihvatate, nemojte koristiti Aplikaciju.</p>
-<p>1.3. Način na koji se obrađuju vaši podaci o ličnosti opisan je u posebnom dokumentu, <a href="./">Politici privatnosti i obaveštenju o obradi podataka o ličnosti</a>.</p>
+<h2 id="taraflar">1. Ko smo mi i kada ovi uslovi važe</h2>
+<p>Aplikaciju In1 („aplikacija“) razvija i vodi Ali Emre CİNEMRE, fizičko lice u Turskoj („mi“). Adresa i e-pošta su u odeljku <a href="#iletisim">18</a>.</p>
+<p>Ovi uslovi važe između vas i nas kada otvorite nalog ili kupite Premijum. Linkovi ka njima nalaze se na stranici za prijavu, na stranici Premijum i u aplikaciji pod Meni › Privatnost i pravne informacije › Uslovi korišćenja. Tako možete unapred da ih pročitate, sačuvate ili odštampate. Raniju verziju šaljemo na zahtev.</p>
+<p>Ako aplikaciju koristite bez naloga, od ovih uslova važe samo napomene o zdravlju (odeljak <a href="#saglik">2</a>), pravo korišćenja (odeljak <a href="#kullanim">3</a>), pravila ponašanja (odeljak <a href="#icerik">9</a>) i, ako je aplikacija preuzeta iz App Store-a, dodatni uslovi za korisnike iPhone-a (odeljak <a href="#apple">14</a>).</p>
+<p>Ugovor se zaključuje na srpskom jeziku. Šta posebno važi u Srbiji, Crnoj Gori i Severnoj Makedoniji, piše u odeljku <a href="#ulkeler">17</a>.</p>
 
-<h2 id="nature">2. Šta Aplikacija jeste, a šta nije</h2>
-<p>2.1. In1 je alat za planiranje i praćenje vaših treninga, obroka i telesnih mera. Možete da napravite sopstvene programe, recepte i planove ili, po želji, da koristite programe koje priprema Aplikacija.</p>
-<p>2.2. <strong>Aplikacija nije medicinsko sredstvo i ne pruža dijagnozu, lečenje ni medicinske savete.</strong> Ciljevi za kalorije i makronutrijente koje Aplikacija izračunava zasnivaju se na opštim formulama i ne zamenjuju individualnu procenu zdravlja.</p>
-<p>2.3. U slučaju trudnoće ili dojenja, hronične bolesti, poremećaja ishrane u istoriji bolesti ili redovne upotrebe lekova, kao i ako imate manje od 18 godina, pre početka plana treninga ili ishrane posavetujte se sa svojim lekarom ili dijetetičarom. Ako tokom vežbanja osetite bol, vrtoglavicu ili nedostatak vazduha, prekinite i, ako je potrebno, obratite se lekaru.</p>
-<p>2.4. Odgovornost za izvođenje vežbi pravilnom tehnikom i sa opterećenjem koje odgovara vašim sopstvenim mogućnostima snosite vi.</p>
-<p>2.5. Ako svom nalogu povežete sopstvenog asistenta veštačke inteligencije (na primer Claude ili ChatGPT), taj asistent je usluga treće strane po vašem izboru; njome ne upravljamo mi. Ono što vam asistent kaže i predlozi koje ostavlja u Aplikaciji ne podležu našem pregledu i nisu medicinski savet; predlog ulazi u vaše zapise samo ako ga vi prihvatite, a odgovornost za predloge koje prihvatite snosite vi. Na vaše korišćenje asistenta primenjuju se sopstveni uslovi kompanije koja ga nudi. Šta asistent može da čita objašnjeno je u Politici privatnosti (odeljak 3.8).</p>
+<h2 id="saglik">2. In1 nije medicinsko sredstvo</h2>
+<p>In1 vam pomaže da planirate i beležite treninge, obroke i telesne mere. Nije medicinsko sredstvo i ne služi za dijagnostikovanje, lečenje, izlečenje ni sprečavanje bilo koje bolesti ili drugog zdravstvenog stanja. Ciljevi za kalorije i makronutrijente izračunavaju se po opštim formulama i ne zamenjuju individualni savet zdravstvenog radnika.</p>
+<p>Pre nego što počnete sa planom treninga ili ishrane, posavetujte se sa lekarom ili dijetetičarom ako je u pitanju trudnoća ili dojenje, ako imate hroničnu bolest, sadašnji ili raniji poremećaj ishrane, ako redovno uzimate lekove ili ako imate manje od 18 godina. Prekinite vežbanje i potražite medicinsku pomoć ako osetite bol, vrtoglavicu ili nedostatak vazduha. Birajte težine i vežbe koje vam odgovaraju i naučite pravilnu tehniku.</p>
+<p>Ne obećavamo određenu težinu, kondiciju ni zdravstveni rezultat.</p>
 
-<h2 id="licence">3. Pravo korišćenja</h2>
-<p>3.1. Dajemo vam neprenosivo, neisključivo i opozivo pravo da Aplikaciju koristite na Android i iPhone uređajima koje posedujete ili koristite, u lične i nekomercijalne svrhe. Primenjuju se i pravila korišćenja prodavnice iz koje je Aplikacija preuzeta (Google Play ili App Store).</p>
-<p>3.2. Ne smete:</p>
+<h2 id="kullanim">3. Korišćenje aplikacije</h2>
+<p>Aplikaciju možete besplatno da koristite na Android i iPhone uređajima koje posedujete ili koristite, u privatne, nekomercijalne svrhe. To pravo je lično i ne može da se prenese na drugog. Važe i pravila prodavnice iz koje je aplikacija preuzeta.</p>
+<p>Molimo vas da:</p>
 <ul>
-  <li>kopirati Aplikaciju, menjati je, pokušavati da dođete do njenog izvornog koda (obrnuti inženjering), iznajmljivati je, prodavati je ili distribuirati drugima (osim u slučajevima u kojima to zakon obavezno dozvoljava);</li>
-  <li>pokušavati da našem serveru pristupite van Aplikacije, automatizovanim alatima ili radi dolaska do podataka koji vam nisu stavljeni na raspolaganje, niti pokušavati da zaobiđete bezbednosne mere;</li>
-  <li>preopterećivati server ili ometati rad Aplikacije;</li>
-  <li>koristiti tuđi nalog ili otvarati nalog u tuđe ime;</li>
-  <li>koristiti Aplikaciju u nezakonite svrhe.</li>
+  <li>ne kopirate, ne menjate, ne iznajmljujete i ne prodajete aplikaciju i ne pokušavate da dođete do njenog izvornog koda, osim kada to zakon dozvoljava;</li>
+  <li>ne pristupate našem serveru mimo aplikacije, ne pokušavate da dođete do tuđih podataka, ne zaobilazite bezbednosne mere i ne preopterećujete server;</li>
+  <li>ne koristite tuđi nalog i ne koristite aplikaciju za nešto nezakonito.</li>
 </ul>
 
-<h2 id="account">4. Nalog i uzrast</h2>
-<p>4.1. Aplikaciju možete koristiti bez naloga. Nalog je potreban za rezervnu kopiju u oblaku i prelazak na drugi telefon i može se otvoriti samo vašim Google nalogom ili (na iPhone-u) vašim Apple nalogom. Otvaranje naloga je besplatno.</p>
-<p>4.2. Bezbednost vašeg naloga zavisi od bezbednosti Google ili Apple naloga kojim se prijavljujete. Aplikacija nema zasebnu lozinku.</p>
-<p>4.3. Nalog istovremeno ostaje prijavljen na najviše jednom telefonu i jednom uređaju sa velikim ekranom (tabletu ili računaru): kada se istim nalogom prijavite na drugom uređaju iste vrste, sesija na prethodnom uređaju te vrste se zatvara. To ne utiče na zapise na vašem telefonu.</p>
-<p>4.4. Aplikacija nije namenjena deci mlađoj od 13 godina.</p>
+<h2 id="hesap">4. Vaš nalog</h2>
+<p>Za korišćenje aplikacije nalog nije potreban. Potreban je za kupovinu Premijuma i za kopiju u oblaku. Otvarate ga svojim Google nalogom ili, na iPhone-u, svojim Apple nalogom, i to je besplatno. Posebna lozinka za In1 ne postoji, zato dobro čuvajte Google ili Apple nalog kojim se prijavljujete.</p>
+<p>Nalog istovremeno može da bude prijavljen na jednom telefonu i jednom uređaju sa velikim ekranom (na primer na Android tabletu). Na iPad-u radi verzija za iPhone, pa se on računa kao telefon. Kada se prijavite na drugom uređaju iste vrste, prethodni se odjavljuje čim se aplikacija na njemu sledeći put otvori. Zapisi na njemu ostaju, ali se automatsko kopiranje prekida dok se ponovo ne prijavite.</p>
+<p>Ako nemate 18 godina, molimo vas da Premijum kupite samo uz dozvolu roditelja ili drugog zakonskog zastupnika. Sa koliko godina možete samostalno da date pristanak za kopiju u oblaku, piše u <a href="./#cocuklar">Politici privatnosti</a>.</p>
 
-<h2 id="free">5. Šta je besplatno i Premijum</h2>
-<p>5.1. Sve funkcije koje rade na vašem telefonu (zapisi o treningu i ishrani, šabloni, recepti, planovi, ciklusi, mere, istorija i programi koje priprema Aplikacija) besplatne su i nemaju ograničenje broja.</p>
-<p>5.2. Funkcije Aplikacije koje se plaćaju („Premijum“) jesu one koje koriste naš server: rezervna kopija u oblaku, vraćanje iz oblaka i prelazak na drugi telefon.</p>
+<h2 id="premium">5. Šta je besplatno, a šta dodaje Premijum</h2>
+<p><strong>Besplatno:</strong> sve što radi na vašem telefonu, uključujući dnevnike treninga i ishrane, šablone, recepte, jelovnike, cikluse, telesne mere, istoriju i programe koje aplikacija pripremi. Ne ograničavamo njihov broj; postoji nekoliko tehničkih granica (na primer, ciklus može da traje najviše 52 nedelje).</p>
+<p><strong>Premijum:</strong> kopija u oblaku, vraćanje zapisa iz oblaka, prenos zapisa na drugi telefon i usklađivanje dva uređaja na istom nalogu. Kopija može da sadrži do 15.000 zapisa ili 20 MB po nalogu, što je mnogo više nego što je za uobičajeno korišćenje potrebno; ako ikada dođete do te granice, aplikacija vas o tome obaveštava.</p>
+<p>Postoje dva plana, mesečni i godišnji. Oba uključuju iste funkcije. Premijum je vezan za In1 nalog koji je prijavljen pri kupovini: sa tim nalogom radi i na Android-u i na iPhone-u, bez obzira na to u kojoj je prodavnici kupljen, a sa drugim In1 nalogom ne radi.</p>
+<p><strong>Šta kopija ne sadrži:</strong> fotografije napretka i sopstvene vežbe sa njihovim fotografijama i video-snimcima. Ako izgubite telefon ili se aplikacija izbriše, ostale zapise možete da vratite samo ako kopija već postoji, ako se prijavite na isti nalog i ako u tom trenutku imate Premijum. Fotografije koje su vam važne čuvajte i na drugom mestu.</p>
 
-<h2 id="subscriptions">6. Pretplate i kupovine</h2>
-<p>6.1. <strong>Kupovina.</strong> Pretplata Premijum kupuje se preko Google Play-a na Android-u i preko App Store-a na iPhone-u. Cena, trajanje i uslovi obnavljanja prikazuju se pre kupovine na ekranu za plaćanje u prodavnici. Plaćanje prima prodavnica; podaci o vašoj kartici i plaćanju ne stižu do nas.</p>
-<p>6.2. <strong>Automatsko obnavljanje.</strong> Pretplate se, ako ih ne otkažete, na kraju svakog perioda automatski obnavljaju za isti period, a iznos se naplaćuje sa vašeg naloga u prodavnici. Za zaustavljanje obnavljanja u App Store-u pretplatu je potrebno otkazati najmanje 24 sata pre kraja tekućeg perioda.</p>
-<p>6.3. <strong>Otkazivanje.</strong> Pretplatu otkazujete u prodavnici u kojoj je kupljena: na Android-u Google Play › Plaćanja i pretplate › Pretplate; na iPhone-u Podešavanja › vaše ime › Pretplate (Settings › your name › Subscriptions). Posle otkazivanja Premijum vam ostaje dostupan do kraja plaćenog perioda. <strong>Brisanje Aplikacije ili brisanje naloga ne otkazuje pretplatu.</strong></p>
-<p>6.4. <strong>Kada Premijum istekne.</strong> Zapisi na vašem telefonu ostaju na mestu i besplatne funkcije nastavljaju da rade; nedostupne postaju samo funkcije koje se oslanjaju na server.</p>
-<p>6.5. <strong>Povraćaj novca.</strong> Pošto plaćanje prima prodavnica, i zahtevi za povraćaj novca rešavaju se preko prodavnice u kojoj je obavljena kupovina, prema njenoj politici povraćaja: Google Play na Android-u, Apple na iPhone-u. Vaša zakonska prava potrošača (uključujući zakonsko pravo korisnika u Evropskoj uniji na odustanak od ugovora) ostaju netaknuta.</p>
-<p>6.6. <strong>Promena cene.</strong> Cene pretplata možemo menjati. Nova cena vam se unapred saopštava u skladu sa pravilima prodavnice i primenjuje se od sledećeg obnavljanja; ako prodavnica zatraži vašu saglasnost, a vi je ne date, pretplata se ne obnavlja.</p>
-<p>6.7. <strong>Period zatvorenog testiranja.</strong> Tokom zatvorenog testiranja pre javnog objavljivanja Aplikacije Premijum je bio ponuđen besplatno. Period testiranja okončan je javnim objavljivanjem Aplikacije, a sa njim je automatski prestalo i ovo besplatno korišćenje; nijedno plaćanje nije počelo bez vašeg znanja.</p>
-
-<h2 id="content">7. Korisnički sadržaj i ponašanje</h2>
-<p>7.1. Sadržaj koji unosite u Aplikaciju (vaši zapisi, recepti, fotografije napretka, sopstvene vežbe i njihove fotografije i video-snimci) pripada vama. Nama dajete dozvolu samo da taj sadržaj čuvamo, obrađujemo i prikazujemo unutar Aplikacije u meri u kojoj je to potrebno za rad Aplikacije.</p>
-<p>7.2. Za sadržaj koji pišete odgovornost snosite vi. Ne tolerišemo neprikladan sadržaj ni zloupotrebu. Ne smete pisati ni deliti sadržaj koji sadrži:</p>
+<h2 id="abonelik">6. Kupovina, obnavljanje i otkazivanje Premijuma</h2>
+<p><strong>Prodavac i plaćanje.</strong> Uslugu vam uvek pružamo mi. U prodavnici Google Play pretplatu kupujete od nas, a Google kao posrednik naplaćuje cenu za naš račun. U App Store-u je kupujete od kompanije Apple Distribution International Ltd. iz Irske. Pre nego što potvrdite kupovinu, prodavnica prikazuje cenu, period i način obnavljanja; zatim naplaćuje iznos i šalje vam potvrdu. Podaci o vašoj kartici nikada ne stižu do nas.</p>
+<p><strong>Obnavljanje.</strong> Premijum se obnavlja za još jedan mesec ili još jednu godinu, a prodavnica ga naplaćuje dok ga ne otkažete. Obaveznog trajanja nema, osim perioda koji je već plaćen.</p>
+<p><strong>Otkazivanje.</strong> Pretplatu možete da otkažete u svakom trenutku, u prodavnici u kojoj je kupljena:</p>
 <ul>
-  <li>uvrede, uznemiravanje, pretnje, govor mržnje ili diskriminaciju;</li>
-  <li>opscen ili nasilan sadržaj;</li>
-  <li>obmanjujuće tvrdnje o zdravlju, obećanja lečenja bolesti ili preporuke lekova ili medicinskih proizvoda;</li>
-  <li>tuđe podatke o ličnosti ili intelektualnu svojinu koja pripada drugima;</li>
-  <li>reklame, neželjene poruke ili bilo kakav nezakonit sadržaj.</li>
+  <li>Android: Google Play › Plaćanja i pretplate › Pretplate (<a href="https://support.google.com/googleplay/answer/7018481">pomoć</a>)</li>
+  <li>iPhone: Podešavanja › vaše ime › Pretplate (Settings › your name › Subscriptions) (<a href="https://support.apple.com/118428">pomoć</a>)</li>
 </ul>
-<p>7.3. Sadržaj koji krši ova pravila možemo ukloniti bez prethodnog obaveštenja, a nalog koji ih krši ograničiti ili zatvoriti. Svoje pritužbe možete poslati na adresu e-pošte iz <a href="#contact">odeljka 15</a>; razmatramo ih najkasnije u roku od 24 sata.</p>
+<p>Ako ne želite novu naplatu, otkažite pretplatu najmanje dva dana pre datuma obnavljanja: Apple može da naplati do 24 sata pre početka novog perioda, a Google Play, zavisno od zemlje, do 48 sati pre toga. Posle otkazivanja Premijum vam ostaje do kraja plaćenog perioda. <strong>Brisanjem aplikacije ili In1 naloga pretplata se ne otkazuje.</strong></p>
+<p><strong>Promena plana.</strong> Između mesečnog i godišnjeg plana možete da pređete u aplikaciji, na telefonu koji koristi prodavnicu u kojoj je pretplata kupljena. Od kada promena važi, određuje prodavnica.</p>
+<p><strong>Kada Premijum istekne</strong> ili kada naplata obnove ne uspe, a prođe i dodatni rok koji daje prodavnica, zapisi na vašem telefonu ostaju i sve što je besplatno radi dalje. Automatsko kopiranje prestaje, a kopija više ne može da se preuzme u aplikaciji. Ona se ne briše: u svakom trenutku možete da je izbrišete, da se ponovo pretplatite ili da od nas zatražite njen besplatan primerak.</p>
 
-<h2 id="ip">8. Intelektualna svojina</h2>
-<p>8.1. Aplikacija, uključujući softver, dizajn, naziv i logotip In1, slike i video-snimke vežbi, tekstove i kompilaciju biblioteke namirnica, pripada Platformi ili njenim davaocima licence. Ovi uslovi vam ne daju nikakvo pravo osim prava korišćenja iz tačke 3.1.</p>
-<p>8.2. Nutritivne vrednosti prikupljene su iz javno dostupnih zvaničnih izvora podataka; izvori i njihove licence navedeni su na stranici „Izvori podataka“ u Aplikaciji.</p>
+<h2 id="cayma">7. Odustanak od ugovora i povraćaj novca</h2>
+<p>Od kupovine Premijuma možete da odustanete u roku od 14 dana od dana kupovine, bez navođenja razloga i bez troškova. To pravo postoji u zakonima sve tri zemlje (odeljak <a href="#ulkeler">17</a>). Dovoljna je svaka jasna izjava, a rok je ispoštovan ako je pošaljete pre njegovog isteka. Izjavu šaljete prodavcu:</p>
+<ul>
+  <li><strong>Google Play:</strong> prodavac smo mi, pa pišite nama, na <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> ili poštom (odeljak <a href="#iletisim">18</a>). Obrazac koji možete da upotrebite, ali ne morate, nalazi se u delu <a href="#ulke-rs">Srbija</a>. U prvih 48 sati od kupovine povraćaj novca možete da zatražite i na <a href="https://support.google.com/googleplay/answer/15574897">stranici prodavnice Google Play</a>.</li>
+  <li><strong>App Store:</strong> prodavac je Apple. Izjavu pošaljite kompaniji Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irska, a povraćaj novca zatražite na stranici <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Za Crnu Goru i Severnu Makedoniju Apple ima jednostavniji postupak (odeljak <a href="#ulkeler">17</a>). Ako tamo naiđete na problem, pišite nam.</li>
+</ul>
+<p>Po zakonu se vraća ceo plaćeni iznos, istim sredstvom plaćanja, najkasnije u roku od 14 dana od prijema izjave. Deo cene za već iskorišćene dane može da se zadrži samo ako je usluga počela odmah na vaš izričit zahtev i ako vam je ta posledica unapred objašnjena.</p>
+<p>Povraćaj novca možete da zatražite na istim stranicama i nezavisno od odustanka, na primer kada nešto ne radi. Pravila prodavnice o povraćaju novca ne ograničavaju vaša zakonska prava. Ako ugovor raskinete porukom nama, otkažite pretplatu i u prodavnici, da ne bi naplatila novi period. Posle odustanka ili raskida možete da zatražite besplatan primerak sadržaja koji čuvate u oblaku, u uobičajenom, mašinski čitljivom formatu.</p>
+<p>Ako prodavnica vrati novac i prekine pretplatu, Premijum prestaje odmah; zapisi na vašem telefonu i vaša kopija u oblaku se ne brišu.</p>
 
-<h2 id="availability">9. Kontinuitet usluge</h2>
-<p>9.1. Nastavljamo da razvijamo Aplikaciju i možemo dodavati, menjati ili uklanjati funkcije. Ako uklonimo neku funkciju koja se plaća, to ćemo unapred objaviti u Aplikaciji.</p>
-<p>9.2. Funkcije koje se oslanjaju na server mogu privremeno biti nedostupne zbog održavanja, kvarova ili prekida rada kod naših dobavljača infrastrukture. Funkcije koje rade na vašem telefonu rade i bez interneta.</p>
-<p>9.3. Zapisi na vašem telefonu čuvaju se samo na tom telefonu. Ako se telefon izgubi ili ošteti ili se Aplikacija izbriše, te zapise možete vratiti samo ako postoji vaša rezervna kopija u oblaku. Fotografije napretka ne ulaze u rezervnu kopiju u oblaku; gube se zajedno sa vašim telefonom.</p>
+<h2 id="fiyat">8. Promena cene</h2>
+<p>Cenu možemo da promenimo samo iz ovih razloga: viši ili niži troškovi servera i hostinga, naknade prodavnica, porezi, devizni kurs, nove zakonske obaveze ili širi obim funkcija Premijuma. Period koji je već plaćen nikada ne poskupljuje. Prodavnica vas obaveštava pre nego što nova cena počne da važi, a do tada možete besplatno da otkažete pretplatu.</p>
+<p>Google Play vas obaveštava najmanje 30 dana pre prve naplate po novoj ceni, a App Store najmanje 27 dana ranije kod mesečnog i najmanje 30 dana ranije kod godišnjeg plana. Kada zakon ili pravila prodavnice traže vašu saglasnost, nova cena važi samo ako je date; bez nje se pretplata završava sa istekom plaćenog perioda.</p>
 
-<h2 id="liability">10. Ograničenje odgovornosti</h2>
-<p>10.1. Aplikacija se pruža „onakva kakva jeste“. Ne obećavamo da će raditi bez prekida ili grešaka, niti da ćete postići određeni rezultat (težina, učinak, zdravlje).</p>
-<p>10.2. Ne odgovaramo za štetu nastalu zbog toga što primenjujete programe i planove iz Aplikacije, niti za štetu nastalu iz komunikacije i plaćanja van Aplikacije.</p>
-<p>10.3. Ako prouzrokujemo štetu koja proizlazi iz ovih uslova, najviši iznos koji ćemo platiti jednak je iznosu pretplate plaćene nama u dvanaest meseci pre dana nastanka štete; ako plaćanja nije bilo, taj iznos je nula. Posredna šteta, kao što su izmakla korist i gubitak podataka, nije obuhvaćena.</p>
-<p>10.4. Navedena ograničenja ne primenjuju se ako je šteta s naše strane prouzrokovana namerno ili krajnjom nepažnjom, na štetu nanetu životu i zdravlju, niti u drugim slučajevima u kojima zakon ne dozvoljava ograničenje. Vaša zakonska prava potrošača ostaju netaknuta.</p>
+<h2 id="icerik">9. Vaš sadržaj i pravila ponašanja</h2>
+<p>Ono što unesete u aplikaciju pripada vama. Čuvamo ga i obrađujemo samo da bi aplikacija mogla da radi za vas. Korisnici trenutno ne mogu da vide sadržaj drugih korisnika.</p>
+<p>Molimo vas da ne čuvate i ne šaljete ništa što je nezakonito ili uvredljivo, što preti ili širi mržnju, kao ni obmanjujuće tvrdnje o zdravlju, tuđe podatke o ličnosti ili tuđa dela. Ako smatrate da je nešto u vezi sa aplikacijom In1 nezakonito, pišite na <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> i navedite šta je to, gde se nalazi i zašto tako mislite. Svaku prijavu pregleda čovek i odgovara e-poštom.</p>
 
-<h2 id="termination">11. Prestanak</h2>
-<p>11.1. Aplikaciju možete prestati da koristite kad god želite. Nalog možete izbrisati u Aplikaciji (Meni › Profil › Izbriši moj nalog) ili zatražiti njegovo brisanje e-poštom; šta se briše detaljno je opisano u odeljku 11 Politike privatnosti. Ne zaboravite da pretplatu posebno otkažete u prodavnici (6.3).</p>
-<p>11.2. Ako prekršite ove uslove, možemo ograničiti ili zatvoriti vaš nalog. Kod prekršaja koji nisu teški prvo ćemo vas upozoriti.</p>
+<h2 id="fikri">10. Naša prava i izvori podataka</h2>
+<p>Aplikacija, njen softver, dizajn, naziv, logotip, slike i video-snimci vežbi, tekstovi i biblioteka namirnica pripadaju nama ili onima koji su nam dali licencu za njih. Vi dobijate samo pravo korišćenja opisano u odeljku <a href="#kullanim">3</a>.</p>
+<p>Nutritivne vrednosti potiču iz javnih zvaničnih tabela o sastavu namirnica; neke su pretvorene ili preračunate da bi za sve namirnice važilo isto pravilo. Izvori i njihove licence, kada ih izvor navodi, nalaze se pod Meni › Privatnost i pravne informacije › Izvori podataka.</p>
 
-<h2 id="apple">12. Odredbe kompanije Apple za korisnike iPhone-a</h2>
-<p>Ako je Aplikacija preuzeta iz App Store-a, primenjuje se i sledeće:</p>
-<p>12.1. Ovi uslovi važe između vas i Platforme, a ne između vas i kompanije Apple Inc. („Apple“). Za Aplikaciju i njen sadržaj isključivo je odgovorna Platforma, a ne Apple.</p>
-<p>12.2. Vaše pravo korišćenja ograničeno je na korišćenje na proizvodima marke Apple koje posedujete ili kontrolišete, u skladu sa pravilima korišćenja iz Uslova i odredbi Apple medijskih usluga (Apple Media Services Terms and Conditions), s tim što Aplikaciji mogu da pristupaju i da je koriste i drugi nalozi povezani sa kupcem putem Porodičnog deljenja (Family Sharing) ili grupne kupovine (ovo izuzeće važi za samu Aplikaciju; kupovine unutar Aplikacije ne dele se putem Porodičnog deljenja).</p>
-<p>12.3. Održavanje i podrška Aplikacije isključivo su odgovornost Platforme; Apple nema nikakvu obavezu da pruža usluge održavanja i podrške za Aplikaciju.</p>
-<p>12.4. Ako Aplikacija nije u skladu sa bilo kojom važećom garancijom, o tome možete obavestiti Apple, a Apple će vam vratiti iznos plaćen za kupovinu Aplikacije, ako takav iznos postoji. U najširoj meri u kojoj zakon to dozvoljava, Apple nema nikakvu drugu garantnu obavezu u vezi sa Aplikacijom, a svi ostali zahtevi, gubici, obaveze, štete, troškovi i izdaci koji proističu iz neusklađenosti sa bilo kojom garancijom isključivo su odgovornost Platforme.</p>
-<p>12.5. Za postupanje po zahtevima koje vi ili treća lica istaknete u vezi sa Aplikacijom ili s tim što je posedujete i koristite odgovorna je Platforma, a ne Apple; ti zahtevi obuhvataju, bez ograničenja na njih: (i) zahteve po osnovu odgovornosti za proizvod, (ii) tvrdnje da Aplikacija ne ispunjava neki važeći zakonski ili regulatorni zahtev i (iii) zahteve po osnovu propisa o zaštiti potrošača, privatnosti ili sličnih propisa.</p>
-<p>12.6. Ako treće lice tvrdi da Aplikacija ili to što je posedujete i koristite krši njegovo pravo intelektualne svojine, za ispitivanje, odbranu, poravnanje i konačno rešavanje te tvrdnje isključivo je odgovorna Platforma, a ne Apple.</p>
-<p>12.7. Izjavljujete i jemčite da se ne nalazite u zemlji prema kojoj Vlada SAD primenjuje embargo ili koju Vlada SAD smatra „zemljom koja podržava terorizam“ i da se vaše ime ne nalazi ni na jednom spisku zabranjenih ili ograničenih lica Vlade SAD.</p>
-<p>12.8. Prilikom korišćenja Aplikacije morate poštovati uslove svog Apple naloga i drugih usluga trećih strana koje koristite.</p>
-<p>12.9. Kompanija Apple i njena povezana društva su treća lica u čiju korist važe ovi uslovi; kada prihvatite ove uslove, Apple stiče pravo (i smatra se da je to pravo prihvatio) da ih prema vama sprovodi kao treće lice u čiju korist oni važe.</p>
+<h2 id="hizmet">11. Dostupnost i izmene aplikacije</h2>
+<p>Ono što radi na vašem telefonu radi i bez interneta. Funkcije koje koriste naš server mogu povremeno da budu nedostupne zbog održavanja, kvarova ili prekida kod naših pružalaca usluga. Aplikaciju razvijamo i dalje, pa možemo da dodajemo funkcije i da menjamo besplatne.</p>
+<p>Plaćenu funkciju menjamo ili ukidamo samo iz opravdanog razloga: zbog bezbednosti, zakonske obaveze, promene kod Apple-a, Google-a ili našeg pružaoca hostinga ili zbog zloupotrebe. Takva izmena vam ne stvara dodatne troškove i o njoj vas unapred obaveštavamo. Ako se zbog izmene Premijum za vas primetno pogoršava, obaveštavamo vas o tome e-poštom u razumnom roku unapred. Tada možete besplatno da raskinete ugovor u roku od 30 dana od prijema obaveštenja ili od same izmene, zavisno od toga šta nastupi kasnije, i dobijate nazad cenu za neiskorišćeno vreme.</p>
 
-<h2 id="changes">13. Izmene</h2>
-<p>13.1. Ove uslove možemo menjati. Pri svakoj izmeni menjaju se datum i broj verzije na vrhu. O važnoj izmeni koja utiče na vaša prava ili plaćanja obavestićemo vas u Aplikaciji pre njenog stupanja na snagu.</p>
-<p>13.2. Ako nastavite da koristite Aplikaciju posle izmene, to znači da prihvatate novu verziju. Ako je ne prihvatate, možete prestati da koristite Aplikaciju i zatražiti brisanje svog naloga.</p>
+<h2 id="sorumluluk">12. Ako nešto ne radi: vaša prava i naša odgovornost</h2>
+<p><strong>Vaša prava.</strong> Premijum mora da radi onako kako je opisan i kako se od takve usluge razumno očekuje, zajedno sa potrebnim ažuriranjima, sve vreme dok pretplata traje. Ako nije tako, zakon to zove nesaobraznost, i možete da tražite da nedostatak otklonimo besplatno i u primerenom roku. Ako ga ne otklonimo, ako to nije moguće ili ako je nedostatak težak, možete da tražite srazmerno umanjenje cene ili, ako nedostatak nije neznatan, da raskinete ugovor. Pri raskidu dobijate nazad cenu za vreme kada usluga nije bila ispravna i za plaćeno, a neiskorišćeno vreme, najkasnije u roku od 14 dana od vašeg zahteva.</p>
+<p>Prvo nam napišite šta ne radi. Novac za kupovinu u prodavnici Google Play vraćamo mi, preko nje. Za kupovinu u App Store-u vraća ga Apple, pa povraćaj novca zatražite i tamo (odeljak <a href="#cayma">7</a>).</p>
+<p><strong>Naša odgovornost.</strong> Za štetu koju vam prouzrokujemo odgovaramo prema zakonu zemlje u kojoj živite. Ništa u ovim uslovima ne isključuje i ne ograničava našu odgovornost za nameru i krajnju nepažnju, za smrt i telesnu povredu, ni vaša prava kada usluga nije pružena ili nije saobrazna ugovoru.</p>
 
-<h2 id="law">14. Merodavno pravo</h2>
-<p>14.1. Na ove uslove primenjuje se tursko pravo.</p>
-<p>14.2. Za sporove su nadležni sudovi i izvršne kancelarije u mestu prebivališta Platforme. Vaše pravo da se kao potrošač obratite arbitražnim odborima za potrošače i potrošačkim sudovima ostaje netaknuto. Ako živite van Turske, na vas se primenjuju i propisi zemlje u kojoj živite koji štite potrošače i od kojih se ne može odstupiti ugovorom.</p>
-<p>14.3. Ako se neka odredba smatra nevažećom, to ne utiče na ostale odredbe.</p>
+<h2 id="sona-erme">13. Prestanak ugovora</h2>
+<p>Aplikaciju možete da prestanete da koristite u svakom trenutku, a nalog da izbrišete pod Meni › Profil › Izbriši moj nalog ili e-poštom (<a href="./#hesap-silme">Politika privatnosti</a>). Aktivnu pretplatu otkažite i u prodavnici.</p>
+<p>Nalog možemo da ograničimo ili zatvorimo samo zbog teške ili ponovljene povrede ovih uslova. Prethodno vas upozoravamo, osim ako čekanje ne bi bilo razumno, a razloge vam šaljemo e-poštom; prigovor možete da uložite tako što odgovorite na tu poruku. Možete da zatražite i primerak svoje kopije u oblaku. Ako mi ranije prekinemo Premijum, dobijate nazad cenu za neiskorišćeno vreme.</p>
+<p>Možemo i potpuno da prestanemo da nudimo Premijum ili samu aplikaciju, na primer ako više ne možemo da je vodimo. O tome vas obaveštavamo najmanje dva meseca unapred i dobijate nazad cenu za neiskorišćeno vreme, a do tog dana možete da zatražite primerak svoje kopije u oblaku.</p>
 
-<h2 id="contact">15. Kontakt</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (fizičko lice)<br>E-pošta: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Poštanska adresa: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>Na ove adrese možete pisati sa svakim pitanjem, zahtevom za podršku ili pritužbom u vezi sa Aplikacijom.</p>
+<h2 id="apple">14. Dodatni uslovi za korisnike iPhone-a</h2>
+<p>Ako je aplikacija preuzeta iz App Store-a:</p>
+<ol>
+  <li>Ovi uslovi važe između vas i nas, a ne između vas i kompanije Apple Inc. („Apple“). Za aplikaciju i njen sadržaj odgovaramo isključivo mi, a ne Apple.</li>
+  <li>Vaša licenca je ograničena na korišćenje aplikacije na proizvodima marke Apple koje posedujete ili kontrolišete, kako to dozvoljavaju Pravila korišćenja (Usage Rules) iz Uslova i odredbi Apple medijskih usluga (Apple Media Services Terms and Conditions). Aplikaciju mogu da koriste i drugi nalozi povezani sa kupcem, putem Porodičnog deljenja (Family Sharing), grupne kupovine ili kontakata za nasleđivanje (Legacy Contacts). Kupovine unutar aplikacije ne dele se putem Porodičnog deljenja.</li>
+  <li>Za održavanje i podršku aplikacije odgovaramo samo mi. Apple nema obavezu da ih pruža.</li>
+  <li>Ako aplikacija nije u skladu sa garancijom koja se na nju primenjuje, možete o tome da obavestite Apple, a Apple će vam vratiti kupovnu cenu aplikacije, ako je plaćena. U najvećoj meri koju dozvoljava merodavno pravo, Apple nema nikakvu drugu garantnu obavezu u vezi sa aplikacijom. Za sve druge zahteve, gubitke, obaveze, štete, troškove i izdatke zbog neusklađenosti sa garancijom odgovaramo mi.</li>
+  <li>Za rešavanje zahteva koje vi ili treće lice imate u vezi sa aplikacijom ili njenim posedovanjem i korišćenjem odgovaramo mi, a ne Apple. To obuhvata zahteve zbog odgovornosti za proizvod, zahteve zbog toga što aplikacija ne ispunjava zakonske ili regulatorne uslove i zahteve po propisima o zaštiti potrošača, privatnosti ili sličnim propisima.</li>
+  <li>Ako treće lice tvrdi da aplikacija, ili to što je posedujete i koristite, krši njegova prava intelektualne svojine, za istragu, odbranu, poravnanje i okončanje tog zahteva odgovaramo isključivo mi, a ne Apple.</li>
+  <li>Izjavljujete i garantujete da se ne nalazite u zemlji kojoj je Vlada SAD uvela embargo ili koju je označila kao zemlju koja „podržava terorizam“, i da niste ni na jednom spisku zabranjenih ili ograničenih lica Vlade SAD.</li>
+  <li>Pri korišćenju aplikacije morate da poštujete uslove trećih lica koji važe za vas, na primer uslove svog mobilnog operatera.</li>
+  <li>Apple i njegova zavisna društva su treća lica u čiju korist su ovi uslovi zaključeni. Kada ih prihvatite, Apple ima pravo (i smatra se da je to pravo prihvatio) da kao treće lice u čiju korist važe zahteva njihovu primenu prema vama.</li>
+</ol>
+
+<h2 id="degisiklik">15. Izmene ovih uslova</h2>
+<p>Ove uslove menjamo samo iz opravdanog razloga: zbog novog propisa, bezbednosti, tehničke promene kod Apple-a, Google-a ili našeg pružaoca hostinga ili zbog novih, izmenjenih ili ukinutih funkcija. O izmeni vas obaveštavamo u razumnom roku unapred, ažuriranjem aplikacije koje prikazuje izmenu ili e-poštom na adresu vašeg naloga. Tada se menjaju i datum i verzija na vrhu.</p>
+<p>Izmena koja umanjuje vaša prava ili povećava vaše obaveze važi za vas samo ako je izričito prihvatite. Ni ćutanje ni to što nastavite da koristite aplikaciju ne smatra se prihvatanjem. Ako izmenu ne prihvatite, za vas i dalje važi ranija verzija, a možete i da raskinete ugovor. Ako Premijum više ne možemo da nudimo po ranijoj verziji, ugovor možemo da raskinemo i mi, uz primeren otkazni rok. U oba slučaja dobijate nazad cenu za neiskorišćeno vreme.</p>
+
+<h2 id="hukuk">16. Pravo, sudovi i sporovi</h2>
+<p>Na ovaj ugovor primenjuje se pravo zemlje u kojoj živite, uključujući njen zakon o zaštiti potrošača. Možete da nas tužite pred sudom u mestu u kom živite, i mi prihvatamo nadležnost tog suda. Mi vas možemo tužiti samo tamo.</p>
+<p>Reklamaciju ili prigovor pošaljite na <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> i navedite šta nije u redu, datum kupovine i, ako je imate, potvrdu o kupovini. Prijem potvrđujemo bez odlaganja, a odgovaramo u roku koji propisuje zakon vaše zemlje. Kome još možete da se obratite, piše u odeljku <a href="#ulkeler">17</a>.</p>
+<p>Ako je neka odredba ništava, ostale odredbe važe i dalje.</p>
+
+<h2 id="ulkeler">17. Šta posebno važi u vašoj zemlji</h2>
+
+<h3 id="ulke-rs">Srbija</h3>
+<ul>
+  <li><strong>Zakon:</strong> Zakon o zaštiti potrošača („Službeni glasnik RS“, br. 35/2026). Odustanak od ugovora uređuju članovi od 29. do 36, saobraznost digitalne usluge članovi od 74. do 84, a izmenu usluge član 85.</li>
+  <li><strong>Reklamacija</strong> (član 63). Ako je odbijemo, možete da pokušate da spor rešite vansudski. Spisak tela i obrazac nalaze se na platformi Ministarstva unutrašnje i spoljne trgovine, <a href="https://vansudsko.must.gov.rs/">vansudsko.must.gov.rs</a>. Uslov je da prvo izjavite reklamaciju nama. Da li će primiti vaš spor, odlučuje samo to telo. Možete da se obratite i sudu.</li>
+</ul>
+<div class="kutu"><strong>Obrazac za odustanak (Srbija)</strong>, za kupovinu u prodavnici Google Play. Ne morate da ga koristite; dovoljna je i druga jasna izjava.<br>Za: Ali Emre CİNEMRE, Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye, in1destek@gmail.com<br>Ovim obaveštavam da odustajem od ugovora o pretplati In1 Premijum.<br>Datum zaključenja ugovora:<br>Razlozi za odustanak (nije obavezno):<br>Ime i prezime, adresa:<br>Adresa e-pošte In1 naloga:<br>Datum (i potpis, ako se šalje poštom):</div>
+
+<h3 id="ulke-me">Crna Gora</h3>
+<ul>
+  <li><strong>Zakon:</strong> Zakon o zaštiti potrošača („Službeni list CG“, br. 12/2026). Odustanak se u njemu zove jednostrani raskid ugovora (članovi od 110. do 117). Saobraznost digitalne usluge uređuju članovi od 67. do 81, a izmenu usluge član 82.</li>
+  <li><strong>App Store:</strong> u svom Apple nalogu otvorite „Purchase History“, izaberite kupovinu i pritisnite „Withdraw Transaction“, ili pišite na rightofwithdrawal@apple.com. To važi za prvu kupovinu pretplate, ne za obnavljanja, pod uslovima kompanije Apple (<a href="https://www.apple.com/legal/internet-services/itunes/me/terms.html">tekst</a>). Vaša zakonska prava ostaju ista.</li>
+  <li><strong>Prigovor</strong> (članovi od 27. do 29). Prvo pišite nama. Ako ne odgovorimo u zakonskom roku ili prigovor odbijemo, možete da podnesete žalbu Tržišnoj inspekciji (<a href="https://www.potrosac.me/zalbe-i-pitanja/">potrosac.me</a>) ili da se obratite telu „Odbor za vansudsko rješavanje potrošačkih sporova“ pri Privrednoj komori Crne Gore. Možete da podnesete i tužbu sudu.</li>
+</ul>
+
+<h3 id="ulke-mk">Severna Makedonija</h3>
+<ul>
+  <li><strong>Zakon:</strong> Zakon o zaštiti potrošača („Služben vesnik na RSM“, br. 236/22). Odustanak („povlekuvanje od dogovorot“) uređuju članovi od 127. do 133, saobraznost digitalne usluge članovi od 154. do 167, a izmenu usluge član 168.</li>
+  <li><strong>App Store:</strong> u svom Apple nalogu otvorite „Istorija na kupuvanja“ (Purchase History), izaberite kupovinu i pritisnite „Povleči transakcija“ (Withdraw Transaction), ili pišite na rightofwithdrawal@apple.com. To važi za prvu kupovinu pretplate, ne za obnavljanja, pod uslovima kompanije Apple (<a href="https://www.apple.com/legal/internet-services/itunes/mk/terms.html">tekst</a>). Vaša zakonska prava ostaju ista.</li>
+  <li><strong>Prigovor</strong> („potrošuvački prigovor“, članovi od 189. do 192). Možete prvo da pišete nama; odgovaramo u zakonskom roku. Nadzor vrši Državni tržišni inspektorat (Državen pazaren inspektorat), u sastavu Ministarstva za ekonomiju i rad (<a href="https://www.economy.gov.mk/mk-MK/ministerstvo/sektor-za-vnatresen-pazar/zastita-na-potrosuvaci">zaštita potrošača</a>). Možete da se obratite i sudu.</li>
+</ul>
+
+<h2 id="iletisim">18. Kontakt</h2>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (fizičko lice, ne kompanija)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>E-pošta: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
 
 </body>
 </html>
