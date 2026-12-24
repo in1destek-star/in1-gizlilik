@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,140 +57,175 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları'nın İngilizcesi (28 Ekim 2026). Türkçe asıl ../kosullar.html; ikisi
-     birlikte değişir, madde numaraları aynı kalır. 14 December 2026 (Version 10), same day (before publishing): sections 12.1-12.7 and 12.9 (Apple's minimum terms) corrected after the translation review. Same day (before publishing; Ali Emre: "let's add my postal address too"): 4.3 aligned with the device rule in the code (one phone plus one large-screen device, CihazSinifi.kt), 6.7 moved to the past tense like privacy 3.7, and a postal address added to section 15 (the sentence in section 15 now says "these addresses"; the 24-hour review promise in 7.3 stays tied to the e-mail address only, as before). -->
 <h1>In1 – Nutzungsbedingungen</h1>
-<p class="meta">Zuletzt aktualisiert: 14. Dezember 2026 · Version 10 · <a href="../kosullar.html">Türkçe</a></p>
-<p class="en">Dies ist eine Übersetzung des türkischen Originals, die der Einfachheit halber bereitgestellt wird. Weichen die beiden Texte voneinander ab, ist der <a href="../kosullar.html">türkische Text</a> maßgeblich.</p>
+<p class="meta">Gültig ab: 24. Dezember 2026 · Version 11</p>
 <p class="diller"><a href="../kosullar.html" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/terms.html" lang="en" hreflang="en">English</a> · <strong lang="de">Deutsch</strong> · <a href="../fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="../es/terms.html" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/terms.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="../ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/terms.html" lang="ro" hreflang="ro">Română</a> · <a href="../pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/terms.html" lang="bg" hreflang="bg">Български</a> · <a href="../cs/terms.html" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/terms.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/terms.html" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/terms.html" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/terms.html" lang="id" hreflang="id">Bahasa Indonesia</a></p>
+<p class="en">Diese Seite ist für dich geschrieben, wenn du in Deutschland, Österreich, der Schweiz, Liechtenstein oder Luxemburg lebst. Lebst du in einem anderen Land, kannst du oben eine andere Seite wählen; die grundlegenden Zusagen auf dieser Seite gelten für alle.</p>
 
 <nav>
 <strong>Inhalt</strong>
 <ul>
-  <li><a href="#summary">Kurzfassung</a></li>
-  <li><a href="#parties">1. Vertragsparteien und Annahme</a></li>
-  <li><a href="#nature">2. Was die App ist und was nicht</a></li>
-  <li><a href="#licence">3. Nutzungsrecht</a></li>
-  <li><a href="#account">4. Konto und Alter</a></li>
-  <li><a href="#free">5. Kostenlose Funktionen und Premium</a></li>
-  <li><a href="#subscriptions">6. Abonnements und Käufe</a></li>
-  <li><a href="#content">7. Deine Inhalte und dein Verhalten</a></li>
-  <li><a href="#ip">8. Geistiges Eigentum</a></li>
-  <li><a href="#availability">9. Verfügbarkeit des Dienstes</a></li>
-  <li><a href="#liability">10. Haftungsbeschränkung</a></li>
-  <li><a href="#termination">11. Beendigung</a></li>
-  <li><a href="#apple">12. Apple-Bestimmungen für die Nutzung auf dem iPhone</a></li>
-  <li><a href="#changes">13. Änderungen</a></li>
-  <li><a href="#law">14. Anwendbares Recht</a></li>
-  <li><a href="#contact">15. Kontakt</a></li>
+  <li><a href="#ozet">Das Wichtigste in Kürze</a></li>
+  <li><a href="#taraflar">1. Wer wir sind und wann diese Bedingungen gelten</a></li>
+  <li><a href="#saglik">2. In1 ist kein Medizinprodukt</a></li>
+  <li><a href="#kullanim">3. Die App nutzen</a></li>
+  <li><a href="#hesap">4. Dein Konto</a></li>
+  <li><a href="#premium">5. Was kostenlos ist und was Premium zusätzlich bietet</a></li>
+  <li><a href="#abonelik">6. Premium kaufen, verlängern und kündigen</a></li>
+  <li><a href="#cayma">7. Widerruf und Erstattung</a></li>
+  <li><a href="#fiyat">8. Preisänderungen</a></li>
+  <li><a href="#icerik">9. Deine Inhalte und faire Nutzung</a></li>
+  <li><a href="#fikri">10. Unsere Rechte und Datenquellen</a></li>
+  <li><a href="#hizmet">11. Verfügbarkeit und Änderungen der App</a></li>
+  <li><a href="#sorumluluk">12. Wenn etwas schiefgeht: deine Rechte und unsere Haftung</a></li>
+  <li><a href="#sona-erme">13. Ende des Vertrags</a></li>
+  <li><a href="#apple">14. Zusätzliche Bedingungen für die Nutzung auf dem iPhone</a></li>
+  <li><a href="#degisiklik">15. Änderungen dieser Bedingungen</a></li>
+  <li><a href="#hukuk">16. Anwendbares Recht, Gerichte und Streitfälle</a></li>
+  <li><a href="#ulkeler">17. Was in deinem Land gilt</a></li>
+  <li><a href="#iletisim">18. Impressum und Kontakt</a></li>
 </ul>
 </nav>
 
-<h2 id="summary">Kurzfassung</h2>
+<h2 id="ozet">Das Wichtigste in Kürze</h2>
 <ul>
-  <li><strong>Alles, was auf deinem Telefon läuft, ist kostenlos und unbegrenzt.</strong> Kostenpflichtig sind nur die Funktionen, die unseren Server nutzen: das Cloud-Backup und der Wechsel auf ein anderes Telefon.</li>
-  <li><strong>In1 ist kein Medizinprodukt</strong> und gibt keine medizinische Beratung.</li>
-  <li><strong>Abonnements werden über Google Play oder den App Store abgeschlossen</strong>, verlängern sich automatisch und werden auch in diesem Store gekündigt. Das Löschen deines Kontos kündigt dein Abonnement nicht.</li>
-  <li>Für deine personenbezogenen Daten gilt unsere <a href="./">Datenschutzerklärung</a>.</li>
+  <li>Alles, was auf deinem Telefon läuft, ist kostenlos. Nur das Cloud-Backup, das unseren Server nutzt, kostet etwas (Premium).</li>
+  <li>In1 ist kein Medizinprodukt und gibt keine medizinische Beratung.</li>
+  <li>Premium kaufst und kündigst du bei Google Play oder im App Store. Es läuft weiter, bis du kündigst. Wenn du die App oder dein Konto löschst, ist das Abo damit nicht gekündigt.</li>
+  <li>Wie wir mit deinen Daten umgehen, steht in der <a href="./">Datenschutzerklärung</a>.</li>
 </ul>
 
-<h2 id="parties">1. Vertragsparteien und Annahme</h2>
-<p>1.1. Diese Bedingungen regeln das Verhältnis zwischen dir als Person, die die App In1 („App“) nutzt („Nutzerin oder Nutzer“), und Ali Emre CİNEMRE, der die App entwickelt und betreibt („Plattform“, „wir“). Die Kontaktdaten der Plattform stehen in <a href="#contact">Abschnitt 15</a>.</p>
-<p>1.2. Indem du die App herunterlädst oder nutzt, akzeptierst du diese Bedingungen. Wenn du sie nicht akzeptierst, nutze die App nicht.</p>
-<p>1.3. Wie deine personenbezogenen Daten verarbeitet werden, ist in einem gesonderten Text beschrieben: in der <a href="./">Datenschutzerklärung und dem Datenschutzhinweis</a>.</p>
+<h2 id="taraflar">1. Wer wir sind und wann diese Bedingungen gelten</h2>
+<p>In1 (die „App“) wird von Ali Emre CİNEMRE, einer natürlichen Person in der Türkei, entwickelt und betrieben („wir“). Anschrift und E-Mail-Adresse stehen in <a href="#iletisim">Abschnitt 18</a>.</p>
+<p>Diese Nutzungsbedingungen sind unsere Allgemeinen Geschäftsbedingungen. Sie gelten, wenn du ein Konto anlegst oder Premium kaufst. Auf der Anmeldeseite und auf der Premium-Seite verweisen wir auf sie, und du findest sie jederzeit unter Menü › Datenschutz und Rechtliches › Nutzungsbedingungen. Nutzt du die App ohne Konto, gelten davon nur die Gesundheitshinweise (<a href="#saglik">Abschnitt 2</a>), das Nutzungsrecht mit seinen Regeln (<a href="#kullanim">Abschnitt 3</a>), die Regeln zur fairen Nutzung (<a href="#icerik">Abschnitt 9</a>) und, wenn du die App aus dem App Store hast, die zusätzlichen Bedingungen für iPhone-Nutzer (<a href="#apple">Abschnitt 14</a>).</p>
+<p>Vertragssprache ist Deutsch. Du kannst diesen Text speichern oder ausdrucken.</p>
 
-<h2 id="nature">2. Was die App ist und was nicht</h2>
-<p>2.1. In1 ist ein Werkzeug, mit dem du deine Trainings, deine Mahlzeiten und deine Körpermaße planen und nachverfolgen kannst. Du kannst deine eigenen Programme, Rezepte und Pläne erstellen oder, wenn du möchtest, die Programme nutzen, die die App für dich erstellt.</p>
-<p>2.2. <strong>Die App ist kein Medizinprodukt; sie stellt keine Diagnosen, bietet keine Behandlung und gibt keine medizinische Beratung.</strong> Die Kalorien- und Makroziele, die die App berechnet, beruhen auf allgemeinen Formeln und ersetzen keine individuelle gesundheitliche Beurteilung.</p>
-<p>2.3. Wenn du schwanger bist oder stillst, eine chronische Erkrankung hast, in der Vergangenheit eine Essstörung hattest oder regelmäßig Medikamente einnimmst oder wenn du jünger als 18 Jahre bist, frag vor Beginn eines Trainings- oder Ernährungsplans deine Ärztin oder deinen Arzt oder eine Ernährungsfachkraft um Rat. Wenn du beim Training Schmerzen, Schwindel oder Atemnot spürst, hör auf und wende dich bei Bedarf an eine Ärztin oder einen Arzt.</p>
-<p>2.4. Du bist dafür verantwortlich, die Übungen mit korrekter Technik und mit einem Gewicht auszuführen, das deiner eigenen Leistungsfähigkeit entspricht.</p>
-<p>2.5. Wenn du deinen eigenen KI-Assistenten (zum Beispiel Claude oder ChatGPT) mit deinem Konto verbindest, ist dieser Assistent ein Dienst eines Dritten, den du selbst gewählt hast; wir betreiben ihn nicht. Was er dir sagt und die Vorschläge, die er in der App hinterlässt, werden von uns nicht geprüft und sind keine medizinische Beratung; ein Vorschlag wird nur dann Teil deiner Einträge, wenn du ihn annimmst, und für die Vorschläge, die du annimmst, bist du selbst verantwortlich. Deine Nutzung des Assistenten unterliegt den eigenen Bedingungen des Unternehmens, das ihn anbietet. Was der Assistent lesen kann, ist in der Datenschutzerklärung (Abschnitt 3.8) erläutert.</p>
+<h2 id="saglik">2. In1 ist kein Medizinprodukt</h2>
+<p>In1 hilft dir, Trainings, Mahlzeiten und Messwerte zu planen und festzuhalten. Die App ist kein Medizinprodukt. Sie diagnostiziert, behandelt, heilt oder verhindert keine Krankheiten oder gesundheitlichen Beschwerden. Kalorien- und Makroziele beruhen auf allgemeinen Formeln und ersetzen keine persönliche Beratung durch medizinische Fachleute.</p>
+<p>Frag eine Ärztin, einen Arzt oder eine Ernährungsfachkraft, bevor du mit einem Trainings- oder Ernährungsplan beginnst, wenn du schwanger bist oder stillst, eine chronische Krankheit hast, eine Essstörung hattest, regelmäßig Medikamente nimmst oder unter 18 bist. Hör mit dem Training auf und hol dir medizinische Hilfe, wenn du Schmerzen, Schwindel oder Atemnot spürst. Wähle Gewichte und Übungen, die zu dir passen, und lerne die richtige Technik.</p>
+<p>Ein bestimmtes Gewicht, eine bestimmte Leistung oder ein bestimmtes gesundheitliches Ergebnis versprechen wir nicht.</p>
 
-<h2 id="licence">3. Nutzungsrecht</h2>
-<p>3.1. Wir räumen dir ein nicht übertragbares, nicht ausschließliches und widerrufliches Recht ein, die App auf Android- und iPhone-Geräten, die dir gehören oder die du nutzt, für persönliche und nicht kommerzielle Zwecke zu nutzen. Außerdem gelten die Nutzungsregeln des Stores, aus dem du die App heruntergeladen hast (Google Play oder App Store).</p>
-<p>3.2. Du darfst nicht:</p>
+<h2 id="kullanim">3. Die App nutzen</h2>
+<p>Du darfst die App auf Android- und iPhone-Geräten, die dir gehören oder die du nutzt, kostenlos für private, nicht kommerzielle Zwecke verwenden. Dieses Recht gilt nur für dich; du kannst es nicht übertragen. Zusätzlich gelten die Regeln des Stores, aus dem du die App hast.</p>
+<p>Nicht erlaubt ist es,</p>
 <ul>
-  <li>die App kopieren, verändern, versuchen, an ihren Quellcode zu gelangen (Reverse Engineering), sie vermieten, verkaufen oder an andere weitergeben (außer in den Fällen, in denen das Gesetz dies zwingend erlaubt);</li>
-  <li>versuchen, außerhalb der App, mit automatisierten Werkzeugen oder mit dem Ziel, an Daten zu gelangen, die dir nicht freigegeben sind, auf unseren Server zuzugreifen, oder versuchen, Sicherheitsmaßnahmen zu umgehen;</li>
-  <li>den Server übermäßig belasten oder den Betrieb der App stören;</li>
-  <li>das Konto einer anderen Person nutzen oder im Namen einer anderen Person ein Konto eröffnen;</li>
-  <li>die App für einen rechtswidrigen Zweck nutzen.</li>
+  <li>die App zu kopieren, zu verändern, zu vermieten oder zu verkaufen oder zu versuchen, an ihren Quellcode zu gelangen, außer wo das Gesetz es erlaubt;</li>
+  <li>anders als über die App auf unseren Server zuzugreifen, sich Daten anderer zu verschaffen, Schutzmaßnahmen zu umgehen oder den Server zu überlasten;</li>
+  <li>das Konto einer anderen Person zu benutzen oder die App für etwas Rechtswidriges einzusetzen.</li>
 </ul>
 
-<h2 id="account">4. Konto und Alter</h2>
-<p>4.1. Du kannst die App ohne Konto nutzen. Ein Konto ist für das Cloud-Backup und den Wechsel auf ein anderes Telefon erforderlich und kann nur mit deinem Google-Konto oder (auf dem iPhone) mit deinem Apple Account eröffnet werden. Die Eröffnung eines Kontos ist kostenlos.</p>
-<p>4.2. Die Sicherheit deines Kontos hängt von der Sicherheit des Google- oder Apple-Kontos ab, mit dem du dich anmeldest. In der App gibt es kein separates Passwort.</p>
-<p>4.3. Ein Konto bleibt gleichzeitig auf höchstens einem Telefon und einem Gerät mit großem Bildschirm (Tablet oder Computer) angemeldet: Wenn du dich mit demselben Konto auf einem anderen Gerät derselben Art anmeldest, endet die Sitzung auf dem vorherigen Gerät dieser Art. Die Einträge auf deinem Telefon sind davon nicht betroffen.</p>
-<p>4.4. Die App richtet sich nicht an Kinder unter 13 Jahren.</p>
+<h2 id="hesap">4. Dein Konto</h2>
+<p>Um die App zu nutzen, brauchst du kein Konto. Für den Kauf von Premium und für das Cloud-Backup brauchst du eines. Du legst es mit deinem Google-Konto an oder, auf dem iPhone, mit deinem Apple Account; es kostet nichts. Ein eigenes In1-Passwort gibt es nicht. Schütze deshalb das Google- oder Apple-Konto, mit dem du dich anmeldest.</p>
+<p>Ein Konto kann gleichzeitig auf einem Telefon und auf einem Gerät mit großem Bildschirm (zum Beispiel einem Android-Tablet) angemeldet sein. Auf einem iPad läuft die iPhone-Version, deshalb zählt es als Telefon. Meldest du dich auf einem anderen Gerät derselben Art an, wird das bisherige abgemeldet, sobald die App dort das nächste Mal geöffnet wird. Die Einträge darauf bleiben erhalten, aber das automatische Backup ruht dort, bis du dich wieder anmeldest.</p>
+<p>Bist du noch keine 18 Jahre alt, kauf Premium bitte nur mit der Zustimmung deiner Eltern.</p>
 
-<h2 id="free">5. Kostenlose Funktionen und Premium</h2>
-<p>5.1. Alle Funktionen, die auf deinem Telefon laufen (Trainings- und Ernährungseinträge, Vorlagen, Rezepte, Pläne, Zyklen, Messwerte, Verlauf und die Programme, die die App erstellt), sind kostenlos und ohne Mengenbegrenzung.</p>
-<p>5.2. Die kostenpflichtigen Funktionen der App („Premium“) sind diejenigen, die unseren Server nutzen: Cloud-Backup, Wiederherstellung aus der Cloud und Wechsel auf ein anderes Telefon.</p>
+<h2 id="premium">5. Was kostenlos ist und was Premium zusätzlich bietet</h2>
+<p><strong>Kostenlos</strong> ist alles, was auf deinem Telefon läuft: Trainings- und Ernährungseinträge, Vorlagen, Rezepte, Pläne, Zyklen, Messwerte, der Verlauf und die Programme, die die App erstellt. Wie viele davon du anlegst, begrenzen wir nicht; es gibt nur einige technische Grenzen (ein Zyklus kann zum Beispiel höchstens 52 Wochen lang sein).</p>
+<p><strong>Premium</strong> umfasst das Cloud-Backup, die Wiederherstellung aus der Cloud, den Umzug deiner Einträge auf ein anderes Telefon und den Abgleich von zwei Geräten mit demselben Konto. Das Backup fasst bis zu 15.000 Einträge oder 20 MB pro Konto, weit mehr, als bei normaler Nutzung zusammenkommt. Solltest du die Grenze je erreichen, sagt es dir die App.</p>
+<p>Es gibt zwei Tarife, monatlich und jährlich. Beide enthalten dasselbe. Premium gehört zu dem In1-Konto, mit dem du beim Kauf angemeldet warst: Mit diesem Konto funktioniert es auf Android und iPhone, egal in welchem Store du gekauft hast, mit einem anderen In1-Konto nicht.</p>
+<p><strong>Was nicht im Backup ist:</strong> Fortschrittsfotos und die Übungen, die du selbst anlegst, mit ihren Fotos und Videos. Geht dein Telefon verloren oder wird die App gelöscht, kannst du deine übrigen Einträge nur wiederherstellen, wenn du vorher ein Backup gemacht hast, dich mit demselben Konto anmeldest und zu diesem Zeitpunkt Premium hast. Bewahre Fotos, die dir wichtig sind, zusätzlich selbst auf.</p>
 
-<h2 id="subscriptions">6. Abonnements und Käufe</h2>
-<p>6.1. <strong>Kauf.</strong> Das Premium-Abonnement wird auf Android über Google Play und auf dem iPhone über den App Store gekauft. Preis, Laufzeit und Verlängerungsbedingungen werden vor dem Kauf auf dem Zahlungsbildschirm des Stores angezeigt. Die Zahlung nimmt der Store entgegen; deine Karten- und Zahlungsdaten gelangen nicht zu uns.</p>
-<p>6.2. <strong>Automatische Verlängerung.</strong> Sofern du nicht kündigst, verlängern sich Abonnements am Ende jedes Zeitraums automatisch um denselben Zeitraum, und der Betrag wird über dein Store-Konto abgebucht. Im App Store musst du mindestens 24 Stunden vor Ablauf des Zeitraums kündigen, damit sich das Abonnement nicht verlängert.</p>
-<p>6.3. <strong>Kündigung.</strong> Du kündigst dein Abonnement in dem Store, in dem du es gekauft hast: auf Android unter Google Play › Zahlungen &amp; Abos › Abos, auf dem iPhone unter Einstellungen › dein Name › Abonnements. Nach der Kündigung kannst du Premium bis zum Ende des bezahlten Zeitraums weiter nutzen. <strong>Das Löschen der App oder deines Kontos kündigt das Abonnement nicht.</strong></p>
-<p>6.4. <strong>Wenn Premium endet.</strong> Die Einträge auf deinem Telefon bleiben erhalten und die kostenlosen Funktionen funktionieren weiter; nur die serverbasierten Funktionen sind nicht mehr nutzbar.</p>
-<p>6.5. <strong>Erstattung.</strong> Da der Store die Zahlung entgegennimmt, laufen auch Erstattungsanträge über den Store, in dem du gekauft hast, und richten sich nach dessen Erstattungsrichtlinien: auf Android Google Play, auf dem iPhone Apple. Deine gesetzlichen Verbraucherrechte (einschließlich des gesetzlichen Widerrufsrechts für Nutzende in der Europäischen Union) bleiben unberührt.</p>
-<p>6.6. <strong>Preisänderungen.</strong> Wir können die Abonnementpreise ändern. Der neue Preis wird dir nach den Regeln des Stores vorab mitgeteilt und gilt ab der nächsten Verlängerung; verlangt der Store deine Zustimmung und erteilst du sie nicht, verlängert sich das Abonnement nicht.</p>
-<p>6.7. <strong>Geschlossene Testphase.</strong> Während der geschlossenen Testphase vor der Veröffentlichung der App wurde Premium kostenlos angeboten. Die Testphase endete mit der Veröffentlichung der App, und mit ihr endete auch diese kostenlose Nutzung automatisch; ohne dein Wissen begann keine Zahlung.</p>
-
-<h2 id="content">7. Deine Inhalte und dein Verhalten</h2>
-<p>7.1. Die Inhalte, die du in die App eingibst (deine Einträge, Rezepte, Fortschrittsfotos, deine eigenen Übungen sowie deren Fotos und Videos), gehören dir. Du erteilst uns nur die Erlaubnis, diese Inhalte in dem Umfang zu speichern, zu verarbeiten und innerhalb der App anzuzeigen, der für das Funktionieren der App erforderlich ist.</p>
-<p>7.2. Für die Inhalte, die du schreibst, bist du verantwortlich. Unangemessene Inhalte und Missbrauch dulden wir nicht. Du darfst keine Inhalte schreiben oder teilen, die Folgendes enthalten:</p>
+<h2 id="abonelik">6. Premium kaufen, verlängern und kündigen</h2>
+<p><strong>Verkäufer und Zahlung.</strong> Den Dienst selbst erbringen immer wir. Bei wem du das Abo kaufst, hängt vom Store und von deinem Land ab:</p>
 <ul>
-  <li>Beleidigungen, Belästigung, Drohungen, Hassrede oder Diskriminierung;</li>
-  <li>obszöne oder gewalthaltige Inhalte;</li>
-  <li>irreführende gesundheitsbezogene Behauptungen, Versprechen, Krankheiten zu heilen, oder Empfehlungen für Arzneimittel oder medizinische Produkte;</li>
-  <li>personenbezogene Daten anderer Personen oder geistiges Eigentum, das anderen gehört;</li>
-  <li>Werbung, unerwünschte Nachrichten oder sonstige rechtswidrige Inhalte.</li>
+  <li>App Store: Du kaufst bei der Apple Distribution International Ltd., Irland.</li>
+  <li>Google Play in Deutschland, Österreich, Luxemburg und Liechtenstein: Bis zum 28. Februar 2027 kaufst du bei der Google Commerce Limited, Irland. Für Käufe ab dem 1. März 2027 sind wir der Verkäufer.</li>
+  <li>Google Play in der Schweiz: Wir sind schon heute der Verkäufer, und Google zieht die Zahlung für uns ein.</li>
 </ul>
-<p>7.3. Inhalte, die gegen diese Regeln verstoßen, können wir ohne vorherige Ankündigung entfernen und das Konto, das gegen sie verstößt, einschränken oder schließen. Beschwerden kannst du an die E-Mail-Adresse in <a href="#contact">Abschnitt 15</a> senden; wir prüfen sie spätestens innerhalb von 24 Stunden.</p>
+<p>Der Store zeigt dir Preis, Laufzeit und Verlängerung, bevor du bestätigst, nimmt die Zahlung entgegen und schickt dir die Bestätigung. Deine Kartendaten erreichen uns nie.</p>
+<p><strong>Verlängerung.</strong> Nach dem ersten Monat oder dem ersten Jahr läuft Premium weiter, bis du kündigst. Der Store bucht dafür jeden Monat oder jedes Jahr den Preis deines Tarifs ab. Eine Kündigungsfrist verlangen wir nicht.</p>
+<p><strong>Kündigung.</strong> Du kannst jederzeit in dem Store kündigen, in dem du Premium gekauft hast:</p>
+<ul>
+  <li>Android: Google Play › Zahlungen &amp; Abos › Abos (<a href="https://support.google.com/googleplay/answer/7018481">Hilfe</a>)</li>
+  <li>iPhone: Einstellungen › dein Name › Abonnements (<a href="https://support.apple.com/118428">Hilfe</a>)</li>
+</ul>
+<p>Damit nicht noch einmal abgebucht wird, kündige in beiden Stores mindestens einen Tag vor dem Verlängerungstag: Apple und Google Play können schon bis zu 24 Stunden vor Beginn des neuen Zeitraums abbuchen. Nach der Kündigung behältst du Premium bis zum Ende des bezahlten Zeitraums. In Deutschland kannst du in bestimmten Fällen auch sofort kündigen (<a href="#ulkeler">Abschnitt 17</a>). <strong>Wenn du die App oder dein In1-Konto löschst, ist das Abo damit nicht gekündigt.</strong></p>
+<p><strong>Tarifwechsel.</strong> Zwischen monatlich und jährlich kannst du in der App wechseln, und zwar auf einem Telefon mit dem Store, in dem du gekauft hast. Ab wann der Wechsel gilt, bestimmt der Store.</p>
+<p><strong>Wenn Premium endet</strong> oder eine Verlängerung nicht bezahlt werden kann und die zusätzliche Frist des Stores abgelaufen ist, bleiben die Einträge auf deinem Telefon, und alles Kostenlose funktioniert weiter. Das automatische Backup stoppt, und du kannst das Backup in der App nicht mehr herunterladen. Gelöscht wird es dadurch nicht: Du kannst es jederzeit selbst löschen, Premium wieder abonnieren oder uns um eine kostenlose Kopie bitten.</p>
 
-<h2 id="ip">8. Geistiges Eigentum</h2>
-<p>8.1. Die App, einschließlich ihrer Software, ihres Designs, des Namens und Logos In1, der Übungsbilder und -videos, der Texte und der Zusammenstellung der Lebensmittelbibliothek, gehört der Plattform oder ihren Lizenzgebern. Diese Bedingungen gewähren dir außer dem Nutzungsrecht nach 3.1 keine weiteren Rechte.</p>
-<p>8.2. Die Nährwerte wurden aus öffentlich zugänglichen amtlichen Datenquellen zusammengestellt; die Quellen und ihre Lizenzen sind in der App auf der Seite „Datenquellen“ aufgeführt.</p>
+<h2 id="cayma">7. Widerruf und Erstattung</h2>
+<p>Lebst du in Deutschland, Österreich, Luxemburg oder Liechtenstein, kannst du den Kauf von Premium innerhalb von 14 Tagen ab Vertragsschluss ohne Angabe von Gründen widerrufen. In Österreich und Liechtenstein heißt dieses Recht Rücktrittsrecht. Für die Schweiz gilt <a href="#ulkeler">Abschnitt 17</a>.</p>
+<p>Den Widerruf erklärst du gegenüber dem Verkäufer. Eine bestimmte Form ist nicht vorgeschrieben, die Erklärung muss nur eindeutig sein. Es genügt, wenn du sie innerhalb der 14 Tage abschickst:</p>
+<ul>
+  <li><strong>App Store:</strong> Wähle in deinem Apple Account unter „Kaufhistorie“ (in Österreich: „Einkaufsverlauf“) die Bestellung aus und dann „Transaktion widerrufen“, oder schreib an rightofwithdrawal@apple.com. Den Ablauf beschreibt Apple in den Bedingungen der Apple Mediendienste für <a href="https://www.apple.com/legal/internet-services/itunes/de/terms.html">Deutschland</a> und <a href="https://www.apple.com/legal/internet-services/itunes/at/terms.html">Österreich</a>.</li>
+  <li><strong>Google Play, Kauf bis zum 28. Februar 2027:</strong> Nutze das <a href="https://support.google.com/googleplay/contact/withdrawal_form">Widerrufsformular von Google</a> oder schreib an Google Commerce Limited, c/o Customer Support, 70 Sir John Rogerson's Quay, Dublin 2, D02R296, Irland.</li>
+  <li><strong>Google Play, Kauf ab dem 1. März 2027:</strong> Schreib uns an <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> oder an die Postanschrift in <a href="#iletisim">Abschnitt 18</a>. Du kannst diesen Text verwenden, vorgeschrieben ist er nicht: „Ich widerrufe meinen Vertrag über In1 Premium. Gekauft am (Datum). Name, E-Mail-Adresse des In1-Kontos, Datum.“</li>
+</ul>
+<p>Nach einem Widerruf bekommst du dein Geld innerhalb von 14 Tagen zurück. Hast du ausdrücklich verlangt, dass Premium schon vor Ablauf der Widerrufsfrist beginnt, und wurdest du richtig über dein Widerrufsrecht informiert, kann der Verkäufer für die Tage bis zum Widerruf einen anteiligen Betrag behalten.</p>
+<p>Auch unabhängig vom Widerruf kannst du eine Erstattung beantragen: für Google Play auf der <a href="https://support.google.com/googleplay/answer/15575720">Hilfeseite von Google</a>, für den App Store auf <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Wenn etwas nicht klappt, schreib uns.</p>
+<p>Erstattet der Store eine Zahlung und beendet er das Abo, endet Premium sofort. Die Einträge auf deinem Telefon und dein Backup werden dabei nicht gelöscht.</p>
 
-<h2 id="availability">9. Verfügbarkeit des Dienstes</h2>
-<p>9.1. Wir entwickeln die App weiter und können Funktionen hinzufügen, ändern oder entfernen. Wenn wir eine kostenpflichtige Funktion entfernen, kündigen wir das vorab in der App an.</p>
-<p>9.2. Serverbasierte Funktionen können wegen Wartung, Störungen oder Ausfällen bei unseren Infrastrukturanbietern vorübergehend nicht verfügbar sein. Die Funktionen, die auf deinem Telefon laufen, funktionieren auch ohne Internetverbindung.</p>
-<p>9.3. Die Einträge auf deinem Telefon werden nur auf diesem Telefon gespeichert. Geht dein Telefon verloren, wird es beschädigt oder wird die App gelöscht, kannst du diese Einträge nur wiederherstellen, wenn du ein Cloud-Backup erstellt hast. Fortschrittsfotos sind nicht im Cloud-Backup enthalten; sie gehen mit deinem Telefon verloren.</p>
+<h2 id="fiyat">8. Preisänderungen</h2>
+<p>Den Preis ändern wir nur aus diesen Gründen: höhere oder niedrigere Kosten für Server und Hosting, Gebühren der Stores, Steuern, Wechselkurse, neue gesetzliche Pflichten oder ein größerer Umfang von Premium. Ein Zeitraum, den du schon bezahlt hast, wird nie teurer.</p>
+<p>Der Store sagt dir mindestens 30 Tage vorher Bescheid, und bis der neue Preis gilt, kannst du kostenlos kündigen. In Deutschland und Österreich gilt ein höherer Preis nur, wenn du ihm ausdrücklich zustimmst. In den anderen Ländern ist deine Zustimmung nötig, wenn das Gesetz oder der Store sie verlangt. Fehlt eine nötige Zustimmung, endet das Abo mit dem bezahlten Zeitraum.</p>
 
-<h2 id="liability">10. Haftungsbeschränkung</h2>
-<p>10.1. Die App wird „so, wie sie ist“ bereitgestellt. Wir sichern weder zu, dass sie ohne Unterbrechung oder fehlerfrei funktioniert, noch dass du ein bestimmtes Ergebnis (Gewicht, Leistung, Gesundheit) erreichst.</p>
-<p>10.2. Wir haften nicht für Schäden, die daraus entstehen, dass du die Programme und Pläne in der App umsetzt, oder die aus Kommunikation und Zahlungen außerhalb der App entstehen.</p>
-<p>10.3. Verursachen wir einen Schaden, der sich aus diesen Bedingungen ergibt, ist der Höchstbetrag, den wir zahlen, die Summe der Abonnementgebühren, die du uns in den zwölf Monaten vor Eintritt des Schadens gezahlt hast; hast du nichts gezahlt, beträgt dieser Betrag null. Mittelbare Schäden wie entgangener Gewinn und Datenverlust sind davon nicht umfasst.</p>
-<p>10.4. Die obigen Beschränkungen gelten nicht, wenn wir den Schaden vorsätzlich oder grob fahrlässig verursacht haben, bei Schäden an Leben und Gesundheit sowie in anderen Fällen, in denen das Gesetz keine Beschränkung zulässt. Deine gesetzlichen Verbraucherrechte bleiben unberührt.</p>
+<h2 id="icerik">9. Deine Inhalte und faire Nutzung</h2>
+<p>Was du in die App einträgst, gehört dir. Wir speichern und verarbeiten es nur, damit die App für dich funktioniert. Zurzeit können Nutzer die Inhalte anderer nicht sehen.</p>
+<p>Bitte speichere oder sende nichts Rechtswidriges, Beleidigendes, Bedrohendes oder Hasserfülltes, keine irreführenden Gesundheitsversprechen, keine personenbezogenen Daten anderer und keine Werke, die anderen gehören. Wenn du im Zusammenhang mit In1 etwas für rechtswidrig hältst, schreib an <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> und sag uns, was es ist, wo es ist und warum. Ein Mensch sieht sich jede Meldung an und antwortet per E-Mail. Entfernen wir Inhalte oder schränken wir ein Konto wegen seiner Inhalte ein, nennen wir dir die Gründe per E-Mail.</p>
+<p>Diese E-Mail-Adresse ist auch unsere zentrale Kontaktstelle für Nutzer und Behörden nach dem Gesetz über digitale Dienste der EU (Verordnung (EU) 2022/2065, Art. 11 und 12). Behörden bitten wir, auf Englisch zu schreiben.</p>
 
-<h2 id="termination">11. Beendigung</h2>
-<p>11.1. Du kannst jederzeit aufhören, die App zu nutzen. Dein Konto kannst du in der App (Menü › Profil › Mein Konto löschen) oder per E-Mail löschen lassen; welche Daten gelöscht werden, steht im Einzelnen in Abschnitt 11 der Datenschutzerklärung. Vergiss nicht, dein Abonnement zusätzlich im Store zu kündigen (6.3).</p>
-<p>11.2. Wenn du gegen diese Bedingungen verstößt, können wir dein Konto einschränken oder schließen. Bei nicht schwerwiegenden Verstößen warnen wir dich zuerst.</p>
+<h2 id="fikri">10. Unsere Rechte und Datenquellen</h2>
+<p>Die App mit Software, Gestaltung, Name und Logo, die Übungsbilder und -videos, die Texte und die Lebensmittelbibliothek gehören uns oder denen, die uns eine Lizenz dafür gegeben haben. Du erhältst daran nur das Nutzungsrecht aus <a href="#kullanim">Abschnitt 3</a>.</p>
+<p>Die Nährwerte stammen aus öffentlichen amtlichen Lebensmitteltabellen; einige sind umgerechnet oder neu berechnet, damit für alle Lebensmittel dieselbe Regel gilt. Die Quellen und, wo sie eine nennen, ihre Lizenzen stehen unter Menü › Datenschutz und Rechtliches › Datenquellen.</p>
 
-<h2 id="apple">12. Apple-Bestimmungen für die Nutzung auf dem iPhone</h2>
-<p>Wenn du die App aus dem App Store heruntergeladen hast, gilt außerdem Folgendes:</p>
-<p>12.1. Diese Bedingungen bestehen zwischen dir und der Plattform, nicht zwischen dir und Apple Inc. („Apple“). Für die App und ihre Inhalte ist allein die Plattform verantwortlich, nicht Apple.</p>
-<p>12.2. Dein Nutzungsrecht beschränkt sich auf die Nutzung auf Produkten der Marke Apple, die dir gehören oder die du kontrollierst, im Einklang mit den Nutzungsregeln in den Bedingungen der Apple Mediendienste (Apple Media Services Terms and Conditions); die App kann jedoch auch von anderen Accounts genutzt werden, die über die Familienfreigabe oder einen Volumenkauf mit der Person verbunden sind, die sie gekauft hat (diese Ausnahme gilt für die App selbst; In-App-Käufe werden nicht über die Familienfreigabe geteilt).</p>
-<p>12.3. Für Wartung und Support der App ist allein die Plattform verantwortlich; Apple ist in keiner Weise verpflichtet, Wartungs- oder Supportleistungen für die App zu erbringen.</p>
-<p>12.4. Erfüllt die App eine anwendbare Gewährleistung nicht, kannst du dies Apple mitteilen; Apple erstattet dir dann den für die App gezahlten Kaufpreis, sofern vorhanden. Im gesetzlich größtmöglichen Umfang hat Apple in Bezug auf die App keinerlei weitere Gewährleistungspflicht; alle anderen Ansprüche, Verluste, Haftungen, Schäden, Kosten und Aufwendungen, die auf die Nichteinhaltung einer Gewährleistung zurückgehen, liegen allein in der Verantwortung der Plattform.</p>
-<p>12.5. Für die Behandlung von Ansprüchen, die du oder Dritte in Bezug auf die App oder deinen Besitz und deine Nutzung der App geltend machen, ist die Plattform verantwortlich, nicht Apple; dazu gehören unter anderem (i) Ansprüche aus Produkthaftung, (ii) Behauptungen, die App erfülle eine anwendbare gesetzliche oder regulatorische Anforderung nicht, und (iii) Ansprüche aus Verbraucherschutz-, Datenschutz- oder ähnlichen Gesetzen.</p>
-<p>12.6. Behauptet eine dritte Person, die App oder dein Besitz und deine Nutzung der App verletze ihre Rechte des geistigen Eigentums, ist für die Prüfung, die Abwehr, die Beilegung und die Erledigung dieser Behauptung allein die Plattform verantwortlich, nicht Apple.</p>
-<p>12.7. Du erklärst und sicherst zu, dass du dich nicht in einem Land befindest, gegen das die Regierung der USA ein Embargo verhängt hat oder das sie als „Terrorismus unterstützendes Land“ eingestuft hat, und dass du nicht auf einer Liste verbotener oder eingeschränkter Personen der Regierung der USA stehst.</p>
-<p>12.8. Bei der Nutzung der App musst du die Bedingungen deines Apple Account und der anderen Dienste Dritter einhalten, die du nutzt.</p>
-<p>12.9. Apple und die mit Apple verbundenen Unternehmen sind begünstigte Dritte dieser Bedingungen; wenn du diese Bedingungen akzeptierst, erhält Apple das Recht (und es gilt als von Apple angenommen), sie dir gegenüber als begünstigter Dritter durchzusetzen.</p>
+<h2 id="hizmet">11. Verfügbarkeit und Änderungen der App</h2>
+<p>Was auf deinem Telefon läuft, funktioniert ohne Internet. Funktionen, die unseren Server brauchen, können wegen Wartung, Störungen oder Ausfällen bei unseren Anbietern zeitweise nicht verfügbar sein.</p>
+<p>Wir entwickeln die App weiter und können Funktionen hinzufügen oder ändern. Eine bezahlte Funktion ändern oder entfernen wir nur aus einem triftigen Grund: wegen der Sicherheit, einer gesetzlichen Pflicht, einer Änderung bei Apple, Google oder unserem Hosting-Anbieter oder wegen Missbrauchs. Für dich entstehen dadurch keine zusätzlichen Kosten, und wir sagen dir vorher Bescheid. Wird Premium für dich dadurch mehr als nur unerheblich schlechter, informieren wir dich rechtzeitig vorher per E-Mail. Du kannst den Vertrag dann innerhalb von 30 Tagen kostenlos beenden und bekommst zurück, was du für die restliche Zeit bezahlt hast. Die 30 Tage beginnen frühestens mit der Änderung.</p>
 
-<h2 id="changes">13. Änderungen</h2>
-<p>13.1. Wir können diese Bedingungen ändern. Bei jeder Änderung ändern sich das Datum und die Versionsnummer oben. Eine wesentliche Änderung, die deine Rechte oder Zahlungen betrifft, kündigen wir vor ihrem Inkrafttreten in der App an.</p>
-<p>13.2. Wenn du die App nach einer Änderung weiter nutzt, bedeutet das, dass du die neue Version akzeptierst. Wenn du sie nicht akzeptierst, kannst du die Nutzung der App beenden und dein Konto löschen lassen.</p>
+<h2 id="sorumluluk">12. Wenn etwas schiefgeht: deine Rechte und unsere Haftung</h2>
+<p><strong>Deine Rechte bei Mängeln.</strong> In der EU und in Liechtenstein gelten für Premium gesetzliche Gewährleistungsrechte für digitale Produkte, in Deutschland nach den §§ 327 ff. BGB, in Österreich nach dem Verbrauchergewährleistungsgesetz (VGG). Funktioniert Premium nicht so, wie es beschrieben ist oder wie du es erwarten darfst, kannst du verlangen, dass der Mangel behoben wird. Unter den gesetzlichen Voraussetzungen kannst du den Preis mindern, den Vertrag beenden oder Schadenersatz verlangen. Aktualisierungen, auch Sicherheitsaktualisierungen, stellen wir mindestens so lange bereit, wie dein Abo läuft. Am einfachsten schreibst du uns zuerst, was nicht funktioniert.</p>
+<p><strong>Unsere Haftung.</strong> Wir haften unbeschränkt,</p>
+<ul>
+  <li>wenn wir einen Schaden vorsätzlich oder grob fahrlässig verursachen;</li>
+  <li>wenn wir schuldhaft, auch nur leicht fahrlässig, Leben, Körper oder Gesundheit verletzen;</li>
+  <li>soweit wir eine Garantie übernommen haben.</li>
+</ul>
+<p>Bei einfacher Fahrlässigkeit haften wir für andere Schäden nur, wenn wir eine wesentliche Vertragspflicht verletzen. Das ist eine Pflicht, die den Vertrag prägt und auf deren Erfüllung du vertrauen darfst. In diesem Fall ist unsere Haftung auf den Schaden begrenzt, der bei Vertragsschluss vorhersehbar und für einen solchen Vertrag typisch war.</p>
+<p>Dieselben Regeln gelten, wenn nicht wir selbst den Schaden verursachen, sondern jemand, den wir zur Erfüllung unserer Pflichten einsetzen.</p>
+<p>Ansprüche nach dem Produkthaftungsgesetz und nach Art. 82 DSGVO sowie deine Rechte bei Mängeln schränkt das nicht ein.</p>
 
-<h2 id="law">14. Anwendbares Recht</h2>
-<p>14.1. Für diese Bedingungen gilt türkisches Recht.</p>
-<p>14.2. Für Streitigkeiten sind die Gerichte und Vollstreckungsbehörden am Wohnsitz der Plattform zuständig. Dein Recht, dich als Verbraucherin oder Verbraucher an Verbraucherschiedsstellen und Verbrauchergerichte zu wenden, bleibt unberührt. Wenn du außerhalb der Türkei lebst, gelten für dich außerdem die verbraucherschützenden Bestimmungen deines Wohnsitzlandes, von denen vertraglich nicht abgewichen werden kann.</p>
-<p>14.3. Ist eine Bestimmung unwirksam, bleiben die übrigen Bestimmungen davon unberührt.</p>
+<h2 id="sona-erme">13. Ende des Vertrags</h2>
+<p>Du kannst jederzeit aufhören, die App zu nutzen. Dein Konto löschst du in der App unter Menü › Profil › Mein Konto löschen oder per E-Mail; Näheres steht in der <a href="./#hesap-silme">Datenschutzerklärung</a>. Ein laufendes Abo kündige bitte zusätzlich im Store.</p>
+<p>Wir dürfen ein Konto nur einschränken oder schließen, wenn du schwerwiegend oder wiederholt gegen diese Bedingungen verstößt. Vorher warnen wir dich, außer wenn uns das Abwarten nicht zuzumuten ist, und nennen dir die Gründe per E-Mail. Du kannst widersprechen, indem du auf diese E-Mail antwortest. Du kannst eine Kopie deines Backups verlangen. Beenden wir Premium vorzeitig, bekommst du zurück, was du für die ungenutzte Zeit bezahlt hast.</p>
+<p>Wir können Premium oder die App auch ganz einstellen, zum Beispiel wenn wir sie nicht mehr betreiben können. Dann sagen wir dir mindestens zwei Monate vorher Bescheid, und du bekommst zurück, was du für die ungenutzte Zeit bezahlt hast. Bis zum Tag der Einstellung kannst du eine Kopie deines Backups verlangen.</p>
 
-<h2 id="contact">15. Kontakt</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (natürliche Person)<br>E-Mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Postanschrift: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>Mit allen Fragen, Supportanfragen und Beschwerden zur App kannst du dich an diese Adressen wenden.</p>
+<h2 id="apple">14. Zusätzliche Bedingungen für die Nutzung auf dem iPhone</h2>
+<p>Wenn du die App aus dem App Store geladen hast, gilt außerdem:</p>
+<ol>
+  <li>Diese Bedingungen gelten zwischen dir und uns, nicht zwischen dir und Apple Inc. („Apple“). Für die App und ihren Inhalt sind allein wir verantwortlich, nicht Apple.</li>
+  <li>Deine Lizenz beschränkt sich darauf, die App auf Produkten der Marke Apple zu nutzen, die dir gehören oder über die du verfügst, so wie es die Nutzungsregeln in den Bedingungen der Apple Mediendienste erlauben. Andere Accounts, die mit dem Käufer verbunden sind, dürfen die App über die Familienfreigabe, über Volumenkäufe oder als Nachlasskontakte ebenfalls nutzen. In-App-Käufe werden nicht über die Familienfreigabe geteilt.</li>
+  <li>Für Wartung und Support der App sind allein wir verantwortlich. Apple ist nicht verpflichtet, Wartung oder Support zu leisten.</li>
+  <li>Entspricht die App einer geltenden Gewährleistung nicht, kannst du das Apple mitteilen; Apple erstattet dir dann den Kaufpreis der App, falls es einen gab. Darüber hinaus trifft Apple, soweit das anwendbare Recht es zulässt, keine Gewährleistungspflicht für die App. Für alle anderen Ansprüche, Verluste, Haftungen, Schäden, Kosten oder Ausgaben, die darauf beruhen, dass eine Gewährleistung nicht eingehalten wurde, sind wir verantwortlich.</li>
+  <li>Für die Bearbeitung von Ansprüchen, die du oder Dritte wegen der App oder wegen deines Besitzes und deiner Nutzung der App erheben, sind wir verantwortlich, nicht Apple. Dazu gehören Ansprüche aus Produkthaftung, Ansprüche, weil die App gesetzliche oder behördliche Anforderungen nicht erfüllt, und Ansprüche aus Verbraucherschutz-, Datenschutz- oder ähnlichen Gesetzen.</li>
+  <li>Macht jemand geltend, dass die App oder dein Besitz und deine Nutzung der App seine Rechte am geistigen Eigentum verletzen, sind allein wir, nicht Apple, für Prüfung, Verteidigung, Einigung und Erledigung dieses Anspruchs verantwortlich.</li>
+  <li>Du erklärst und sicherst zu, dass du dich nicht in einem Land befindest, das einem Embargo der US-Regierung unterliegt oder das die US-Regierung als „Terrorismus unterstützendes“ Land eingestuft hat, und dass du auf keiner Liste der US-Regierung mit gesperrten oder eingeschränkten Personen stehst.</li>
+  <li>Bei der Nutzung der App musst du die Bedingungen Dritter einhalten, die für dich gelten, zum Beispiel die deines Mobilfunkanbieters.</li>
+  <li>Apple und seine Tochtergesellschaften sind Drittbegünstigte dieser Bedingungen. Sobald du sie annimmst, hat Apple das Recht (und es gilt als von Apple angenommen), sie dir gegenüber als Drittbegünstigter durchzusetzen.</li>
+</ol>
+
+<h2 id="degisiklik">15. Änderungen dieser Bedingungen</h2>
+<p>Ändern wir diese Bedingungen, sagen wir dir vorher Bescheid: mit einem App-Update, das die Änderung zeigt, oder per E-Mail an die Adresse deines Kontos. Datum und Version oben ändern sich dann ebenfalls.</p>
+<p>Eine Änderung zu deinem Nachteil gilt nur, wenn du ihr ausdrücklich zustimmst. Die App einfach weiter zu nutzen oder nicht zu antworten, ist keine Zustimmung. Stimmst du nicht zu, gilt für dich die bisherige Fassung weiter. Du kannst den Vertrag dann auch beenden. Können wir Premium nach der bisherigen Fassung nicht weiter anbieten, dürfen auch wir den Vertrag mit angemessener Frist beenden. In beiden Fällen bekommst du zurück, was du für die ungenutzte Zeit bezahlt hast.</p>
+
+<h2 id="hukuk">16. Anwendbares Recht, Gerichte und Streitfälle</h2>
+<p>Es gilt das Recht des Landes, in dem du deinen gewöhnlichen Aufenthalt hast. Lebst du in Deutschland, Österreich, Luxemburg oder der Schweiz, kannst du uns vor dem Gericht an deinem Wohnsitz verklagen. Wir klagen nur dort, wo du wohnst.</p>
+<p>Schreib uns bei einem Problem gern zuerst; vieles lässt sich ohne Gericht lösen. Dein Recht zu klagen hängt davon nicht ab.</p>
+<p>Ist eine einzelne Bestimmung unwirksam, bleiben die übrigen gültig.</p>
+
+<h2 id="ulkeler">17. Was in deinem Land gilt</h2>
+<h3 id="ulke-de">Deutschland</h3>
+<p><strong>Sofort kündigen.</strong> Nach den Bedingungen der Stores kannst du dein Abo in diesen Fällen auch mit sofortiger Wirkung beenden und bekommst den ungenutzten Teil anteilig erstattet: im App Store jederzeit über den Apple Support, bei Google Play mit dem Jahrestarif, sobald das erste Jahr vorbei ist. Bei Google Play wählst du dafür beim Kündigen die sofortige Kündigung mit teilweiser Erstattung.</p>
+<p><strong>Verbraucherschlichtung.</strong> Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+<h3 id="ulke-at">Österreich</h3>
+<p>Dein Rücktrittsrecht steht in § 11 des Fern- und Auswärtsgeschäfte-Gesetzes (FAGG). Eine Kündigung wirkt nach den Bedingungen beider Stores zum Ende des bezahlten Zeitraums.</p>
+<h3 id="ulke-ch">Schweiz</h3>
+<p>Das Schweizer Recht gibt dir bei Käufen im Internet kein allgemeines Widerrufsrecht. Eine Rückerstattung kannst du nach den Regeln des Stores beantragen, bei <a href="https://support.google.com/googleplay/answer/15574897">Google Play</a> oder auf <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Hast du über Google Play gekauft, kannst du dich auch direkt an uns wenden. Deine gesetzlichen Ansprüche, wenn wir Premium nicht oder nicht richtig erbringen, bleiben daneben bestehen. Für die Produktehaftung gilt das Schweizer Produktehaftpflichtgesetz.</p>
+<h3 id="ulke-li">Liechtenstein</h3>
+<p>Der zwingende Verbraucherschutz deines Landes bleibt dir immer erhalten, und du kannst dich an die Gerichte wenden, die nach dem Recht deines Landes zuständig sind.</p>
+
+<h2 id="iletisim">18. Impressum und Kontakt</h2>
+<p>Angaben nach § 5 DDG (Deutschland) und § 5 ECG (Österreich):</p>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (natürliche Person, keine Gesellschaft)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>E-Mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
 
 </body>
 </html>
