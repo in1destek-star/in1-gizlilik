@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,140 +57,172 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları'nın İngilizcesi (28 Ekim 2026). Türkçe asıl ../kosullar.html; ikisi
-     birlikte değişir, madde numaraları aynı kalır. Same day (before publishing): sections 12.1-12.7 and 12.9 (Apple's minimum terms) corrected after the translation review. Same day (before publishing; Ali Emre: "let's add my postal address too"): 4.3 aligned with the device rule in the code (one phone plus one large-screen device, CihazSinifi.kt), 6.7 moved to the past tense like privacy 3.7, and a postal address added to section 15 (the sentence in section 15 now says "these addresses"; the 24-hour review promise in 7.3 stays tied to the e-mail address only, as before). -->
 <h1>In1 – Podmínky použití</h1>
-<p class="meta">Naposledy aktualizováno: 14. prosince 2026 · Verze 10 · <a href="../kosullar.html">Türkçe</a></p>
-<p class="en">Tento text je překladem tureckého originálu a slouží pro snazší orientaci. Pokud se oba texty liší, rozhoduje <a href="../kosullar.html">turecké znění</a>.</p>
+<p class="meta">Účinné od: 24. prosince 2026 · Verze 11</p>
 <p class="diller"><a href="../kosullar.html" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/terms.html" lang="en" hreflang="en">English</a> · <a href="../de/terms.html" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="../es/terms.html" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/terms.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="../ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/terms.html" lang="ro" hreflang="ro">Română</a> · <a href="../pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/terms.html" lang="bg" hreflang="bg">Български</a> · <strong lang="cs">Čeština</strong> · <a href="../hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/terms.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/terms.html" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/terms.html" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/terms.html" lang="id" hreflang="id">Bahasa Indonesia</a></p>
+<p class="en">Tato stránka je napsaná pro čtenáře v Česku a na Slovensku. Pokud žijete jinde, můžete si nahoře vybrat jinou stránku; základní závazky na této stránce platí pro všechny. Stránka je v češtine; najdôležitejšie informácie pre Slovensko nájdete po slovensky v časti „Slovensko“.</p>
 
 <nav>
 <strong>Obsah</strong>
 <ul>
-  <li><a href="#summary">Stručné shrnutí</a></li>
-  <li><a href="#parties">1. Smluvní strany a přijetí podmínek</a></li>
-  <li><a href="#nature">2. Co Aplikace je a co není</a></li>
-  <li><a href="#licence">3. Právo užívání</a></li>
-  <li><a href="#account">4. Účet a věk</a></li>
-  <li><a href="#free">5. Bezplatné funkce a Premium</a></li>
-  <li><a href="#subscriptions">6. Předplatné a nákupy</a></li>
-  <li><a href="#content">7. Uživatelský obsah a chování</a></li>
-  <li><a href="#ip">8. Duševní vlastnictví</a></li>
-  <li><a href="#availability">9. Dostupnost služby</a></li>
-  <li><a href="#liability">10. Omezení odpovědnosti</a></li>
-  <li><a href="#termination">11. Ukončení</a></li>
-  <li><a href="#apple">12. Ustanovení společnosti Apple pro uživatele iPhonu</a></li>
-  <li><a href="#changes">13. Změny</a></li>
-  <li><a href="#law">14. Rozhodné právo</a></li>
-  <li><a href="#contact">15. Kontakt</a></li>
+  <li><a href="#ozet">Stručně</a></li>
+  <li><a href="#taraflar">1. Kdo jsme a kdy tyto podmínky platí</a></li>
+  <li><a href="#saglik">2. In1 není zdravotnický prostředek</a></li>
+  <li><a href="#kullanim">3. Používání aplikace</a></li>
+  <li><a href="#hesap">4. Váš účet</a></li>
+  <li><a href="#premium">5. Co je zdarma a co přidává Premium</a></li>
+  <li><a href="#abonelik">6. Nákup, obnovování a zrušení Premium</a></li>
+  <li><a href="#cayma">7. Odstoupení od smlouvy a vrácení peněz</a></li>
+  <li><a href="#fiyat">8. Změny ceny</a></li>
+  <li><a href="#icerik">9. Váš obsah a férové používání</a></li>
+  <li><a href="#fikri">10. Naše práva a zdroje dat</a></li>
+  <li><a href="#hizmet">11. Dostupnost a změny aplikace</a></li>
+  <li><a href="#sorumluluk">12. Když něco nefunguje: vaše práva a naše odpovědnost</a></li>
+  <li><a href="#sona-erme">13. Ukončení smlouvy</a></li>
+  <li><a href="#apple">14. Doplňující podmínky pro uživatele iPhonu</a></li>
+  <li><a href="#degisiklik">15. Změny těchto podmínek</a></li>
+  <li><a href="#hukuk">16. Rozhodné právo, soudy a spory</a></li>
+  <li><a href="#ulkeler">17. Co platí v Česku a na Slovensku</a></li>
+  <li><a href="#iletisim">18. Kontakt a údaje o poskytovateli</a></li>
 </ul>
 </nav>
 
-<h2 id="summary">Stručné shrnutí</h2>
+<h2 id="ozet">Stručně</h2>
 <ul>
-  <li><strong>Vše, co běží ve vašem telefonu, je zdarma a bez omezení.</strong> Placené jsou pouze funkce, které využívají náš server: záloha v cloudu a přechod na jiný telefon.</li>
-  <li><strong>In1 není zdravotnický prostředek</strong> a neposkytuje lékařské rady.</li>
-  <li><strong>Předplatné se kupuje přes Google Play nebo App Store</strong>, automaticky se obnovuje a ruší se rovněž v tomto obchodě. Smazání vašeho účtu předplatné nezruší.</li>
-  <li>Pro vaše osobní údaje platí <a href="./">Zásady ochrany osobních údajů</a>.</li>
+  <li>Všechno, co běží ve vašem telefonu, je zdarma. Placená je jen záloha v cloudu, která využívá náš server (Premium).</li>
+  <li>In1 není zdravotnický prostředek a neposkytuje lékařské rady.</li>
+  <li>Premium kupujete a rušíte v Google Play nebo v App Storu. Obnovuje se, dokud ho nezrušíte. Smazáním aplikace ani účtu se předplatné nezruší.</li>
+  <li>Jak zacházíme s vašimi údaji, popisují <a href="./">Zásady ochrany soukromí</a>.</li>
 </ul>
 
-<h2 id="parties">1. Smluvní strany a přijetí podmínek</h2>
-<p>1.1. Tyto podmínky upravují vztah mezi vámi („Uživatel“) jako osobou, která používá aplikaci In1 („Aplikace“), a Ali Emre CİNEMRE, který Aplikaci vyvíjí a provozuje („Platforma“, „my“). Kontaktní údaje Platformy jsou uvedeny v <a href="#contact">oddílu 15</a>.</p>
-<p>1.2. Stažením nebo používáním Aplikace přijímáte tyto podmínky. Pokud je nepřijímáte, Aplikaci nepoužívejte.</p>
-<p>1.3. Způsob zpracování vašich osobních údajů popisuje samostatný dokument: <a href="./">Zásady ochrany osobních údajů a informace o zpracování osobních údajů</a>.</p>
+<h2 id="taraflar">1. Kdo jsme a kdy tyto podmínky platí</h2>
+<p>Aplikaci In1 (dále „aplikace“) vyvíjí a provozuje Ali Emre CİNEMRE, fyzická osoba v Turecku (dále „my“). Adresu a e-mail najdete v <a href="#iletisim">oddílu 18</a>.</p>
+<p>Toto jsou naše obchodní podmínky. Platí mezi vámi a námi, když si založíte účet nebo koupíte Premium. Odkaz na ně najdete na přihlašovací stránce, na stránce Premium a v sekci Nabídka › Soukromí a právní informace › Podmínky použití. Pokud aplikaci používáte bez účtu, platí z nich jen upozornění ke zdraví (<a href="#saglik">oddíl 2</a>), právo aplikaci používat a jeho pravidla (<a href="#kullanim">oddíl 3</a>), pravidla férového používání (<a href="#icerik">oddíl 9</a>) a u aplikace z App Storu také doplňující podmínky pro uživatele iPhonu (<a href="#apple">oddíl 14</a>).</p>
+<p>Smlouva se uzavírá v češtině. Tento text si můžete uložit nebo vytisknout.</p>
 
-<h2 id="nature">2. Co Aplikace je a co není</h2>
-<p>2.1. In1 je nástroj, se kterým můžete plánovat a sledovat své tréninky, jídla a tělesné míry. Můžete si sestavit vlastní programy, recepty a plány, nebo pokud chcete, používat programy, které připraví Aplikace.</p>
-<p>2.2. <strong>Aplikace není zdravotnický prostředek a neposkytuje diagnostiku, léčbu ani lékařské rady.</strong> Cíle příjmu kalorií a makroživin, které Aplikace vypočítává, vycházejí z obecných vzorců a nenahrazují individuální posouzení zdravotního stavu.</p>
-<p>2.3. V případě těhotenství nebo kojení, chronického onemocnění, poruchy příjmu potravy v anamnéze nebo pravidelného užívání léků, nebo pokud je vám méně než 18 let, se před zahájením tréninkového nebo výživového plánu poraďte se svým lékařem nebo s nutričním terapeutem. Pokud během cvičení pocítíte bolest, závrať nebo dušnost, přestaňte a v případě potřeby vyhledejte lékaře.</p>
-<p>2.4. Za provádění cviků správnou technikou a se zátěží odpovídající vašim vlastním možnostem odpovídáte vy.</p>
-<p>2.5. Pokud ke svému účtu propojíte vlastního asistenta umělé inteligence (například Claude nebo ChatGPT), je tento asistent službou třetí strany podle vaší volby; neprovozujeme ho my. To, co vám sděluje, a návrhy, které zanechá v Aplikaci, nekontrolujeme a nejsou lékařskou radou; návrh se do vašich záznamů dostane, pouze pokud ho přijmete vy, a za návrhy, které přijmete, odpovídáte vy. Používání asistenta se řídí vlastními podmínkami společnosti, která ho poskytuje. Co může asistent číst, vysvětlují Zásady ochrany osobních údajů (oddíl 3.8).</p>
+<h2 id="saglik">2. In1 není zdravotnický prostředek</h2>
+<p>In1 vám pomáhá plánovat a zaznamenávat tréninky, jídla a míry. Není zdravotnickým prostředkem a žádné onemocnění ani zdravotní potíže nediagnostikuje, neléčí, nevyléčí ani jim nepředchází. Kalorické cíle a cíle makroživin vycházejí z obecných vzorců a nenahrazují individuální radu zdravotníka.</p>
+<p>Než začnete s tréninkovým nebo výživovým plánem, poraďte se s lékařem nebo nutričním terapeutem, pokud čekáte dítě nebo kojíte, máte chronické onemocnění, někdy se u vás objevila porucha příjmu potravy, pravidelně užíváte léky nebo vám ještě není 18 let. Když při cvičení ucítíte bolest, závrať nebo dušnost, přestaňte a vyhledejte lékařskou pomoc. Volte zátěž a cviky, které vám odpovídají, a naučte se správnou techniku.</p>
+<p>Neslibujeme, že dosáhnete určité hmotnosti, kondice nebo zdravotního výsledku.</p>
 
-<h2 id="licence">3. Právo užívání</h2>
-<p>3.1. Udělujeme vám nepřevoditelné, nevýhradní a odvolatelné právo užívat Aplikaci pro osobní a nekomerční účely na zařízeních s Androidem a na iPhonech, která vlastníte nebo používáte. Platí také pravidla používání obchodu, ze kterého byla Aplikace stažena (Google Play nebo App Store).</p>
-<p>3.2. Nesmíte:</p>
+<h2 id="kullanim">3. Používání aplikace</h2>
+<p>Aplikaci smíte zdarma používat na zařízeních s Androidem a na iPhonech, které vlastníte nebo používáte, a to pro soukromé, nekomerční účely. Toto právo je osobní a nelze ho převést. Platí také pravidla obchodu, ze kterého aplikaci máte.</p>
+<p>Prosíme:</p>
 <ul>
-  <li>Aplikaci kopírovat, upravovat, pokoušet se získat přístup k jejímu zdrojovému kódu (zpětné inženýrství), pronajímat, prodávat ani šířit dalším osobám (s výjimkou případů, kdy to kogentně dovoluje zákon);</li>
-  <li>pokoušet se o přístup k našemu serveru mimo Aplikaci, pomocí automatizovaných nástrojů nebo s cílem dostat se k údajům, které vám nebyly zpřístupněny, ani se pokoušet obejít bezpečnostní opatření;</li>
-  <li>nadměrně zatěžovat server nebo narušovat fungování Aplikace;</li>
-  <li>používat účet jiné osoby nebo zakládat účet jménem jiné osoby;</li>
-  <li>používat Aplikaci k jakémukoli protiprávnímu účelu.</li>
+  <li>aplikaci nekopírujte, neupravujte, nepronajímejte a neprodávejte ani se nesnažte získat její zdrojový kód, kromě případů, kdy to dovoluje zákon;</li>
+  <li>nepřistupujte k našemu serveru jinak než přes aplikaci, nesnažte se dostat k údajům jiných lidí, neobcházejte zabezpečení a server nepřetěžujte;</li>
+  <li>nepoužívejte účet někoho jiného a nepoužívejte aplikaci k ničemu protiprávnímu.</li>
 </ul>
 
-<h2 id="account">4. Účet a věk</h2>
-<p>4.1. Aplikaci můžete používat bez účtu. Účet je nutný pro zálohu v cloudu a přechod na jiný telefon a lze ho založit pouze pomocí vašeho účtu Google nebo (na iPhonu) vašeho účtu Apple. Založení účtu je zdarma.</p>
-<p>4.2. Zabezpečení vašeho účtu závisí na zabezpečení účtu Google nebo Apple, kterým se přihlašujete. Aplikace nemá samostatné heslo.</p>
-<p>4.3. Účet zůstává přihlášený současně nejvýše na jednom telefonu a jednom zařízení s velkou obrazovkou (tablet nebo počítač): když se stejným účtem přihlásíte na jiném zařízení stejného typu, relace na předchozím zařízení tohoto typu skončí. Záznamy ve vašem telefonu tím nejsou dotčeny.</p>
-<p>4.4. Aplikace není určena dětem mladším 13 let.</p>
+<h2 id="hesap">4. Váš účet</h2>
+<p>K používání aplikace účet nepotřebujete. Potřebujete ho k nákupu Premium a k záloze v cloudu. Založíte si ho pomocí svého účtu Google nebo na iPhonu účtu Apple a je zdarma. Zvláštní heslo k In1 neexistuje, a proto dobře chraňte účet Google nebo Apple, kterým se přihlašujete.</p>
+<p>Účet může být současně přihlášený na jednom telefonu a na jednom zařízení s velkou obrazovkou (například na tabletu s Androidem). Na iPadu běží verze pro iPhone, a proto se iPad počítá jako telefon. Když se přihlásíte na jiném zařízení stejného druhu, dřívější zařízení se odhlásí, jakmile na něm aplikaci příště otevřete. Záznamy v něm zůstanou, ale automatické zálohování se na něm zastaví, dokud se znovu nepřihlásíte.</p>
+<p>Pokud vám ještě není 18 let, kupujte prosím Premium jen se souhlasem rodiče nebo jiného zákonného zástupce.</p>
 
-<h2 id="free">5. Bezplatné funkce a Premium</h2>
-<p>5.1. Všechny funkce, které běží ve vašem telefonu (záznamy o tréninku a výživě, šablony, recepty, plány, cykly, míry, historie a programy, které připravuje Aplikace), jsou zdarma a bez omezení počtu.</p>
-<p>5.2. Placené funkce Aplikace („Premium“) jsou ty, které využívají náš server: záloha v cloudu, obnovení z cloudu a přechod na jiný telefon.</p>
+<h2 id="premium">5. Co je zdarma a co přidává Premium</h2>
+<p><strong>Zdarma</strong> je všechno, co běží ve vašem telefonu, včetně záznamů o tréninku a výživě, šablon, receptů, plánů, cyklů, měr, historie a programů, které aplikace připraví. Jejich počet neomezujeme; platí jen několik technických limitů (například cyklus může trvat nejvýše 52 týdnů).</p>
+<p><strong>Premium</strong> přidává zálohu v cloudu, obnovení z cloudu, přenos záznamů do jiného telefonu a synchronizaci dvou zařízení se stejným účtem. Do zálohy se vejde až 15 000 záznamů nebo 20 MB na účet, tedy mnohem víc, než je při běžném používání potřeba. Pokud limit někdy naplníte, aplikace vás na to upozorní.</p>
+<p>Na výběr jsou dva tarify, měsíční a roční. Oba nabízejí stejné funkce. Premium je spojené s účtem In1, který byl při nákupu přihlášený: s tímto účtem funguje na Androidu i iPhonu bez ohledu na to, ve kterém obchodě bylo koupeno, s jiným účtem In1 ne.</p>
+<p><strong>Co záloha neobsahuje:</strong> fotky pokroku a cviky, které vytvoříte, s jejich fotkami a videi. Když telefon ztratíte nebo aplikaci smažete, obnovíte ostatní záznamy jen tehdy, když už existuje jejich záloha, přihlásíte se ke stejnému účtu a máte v tu chvíli Premium. Fotky, na kterých vám záleží, si ukládejte i jinam.</p>
 
-<h2 id="subscriptions">6. Předplatné a nákupy</h2>
-<p>6.1. <strong>Nákup.</strong> Předplatné Premium se kupuje na Androidu přes Google Play a na iPhonu přes App Store. Cena, doba trvání a podmínky obnovení se zobrazí na platební obrazovce obchodu ještě před nákupem. Platbu přijímá obchod; údaje o vaší kartě a platbě se k nám nedostanou.</p>
-<p>6.2. <strong>Automatické obnovení.</strong> Pokud předplatné nezrušíte, automaticky se na konci každého období obnoví na stejně dlouhé období a jeho cena se strhne z vašeho účtu v obchodě. Chcete-li obnovení v App Storu zastavit, musíte předplatné zrušit nejméně 24 hodin před koncem období.</p>
-<p>6.3. <strong>Zrušení.</strong> Předplatné zrušíte v obchodě, ve kterém byl nákup proveden: na Androidu Google Play › Platby a předplatné › Předplatné; na iPhonu Nastavení › vaše jméno › Předplatná. Po zrušení můžete Premium používat až do konce zaplaceného období. <strong>Smazání Aplikace ani smazání vašeho účtu předplatné nezruší.</strong></p>
-<p>6.4. <strong>Po skončení Premium.</strong> Záznamy ve vašem telefonu zůstanou na svém místě a bezplatné funkce budou dál fungovat; nedostupné budou pouze funkce založené na serveru.</p>
-<p>6.5. <strong>Vrácení peněz.</strong> Protože platbu přijímá obchod, vyřizují se i žádosti o vrácení peněz přes obchod, ve kterém byl nákup proveden, podle jeho zásad vracení peněz: na Androidu Google Play, na iPhonu Apple. Vaše zákonná práva spotřebitele (včetně zákonného práva na odstoupení od smlouvy pro uživatele v Evropské unii) zůstávají nedotčena.</p>
-<p>6.6. <strong>Změna ceny.</strong> Ceny předplatného můžeme měnit. Nová cena vám bude oznámena předem podle pravidel obchodu a uplatní se od následujícího obnovení; pokud obchod vyžaduje váš souhlas a vy ho neudělíte, předplatné se neobnoví.</p>
-<p>6.7. <strong>Uzavřené testovací období.</strong> Během uzavřeného testování před veřejným vydáním Aplikace bylo Premium nabízeno zdarma. Testovací období skončilo veřejným vydáním Aplikace a s ním automaticky skončilo i toto bezplatné používání; žádná platba nezačala bez vašeho vědomí.</p>
-
-<h2 id="content">7. Uživatelský obsah a chování</h2>
-<p>7.1. Obsah, který do Aplikace zadáte (vaše záznamy, recepty, fotky pokroku, vaše vlastní cviky a jejich fotky a videa), patří vám. Udělujete nám pouze oprávnění tento obsah uchovávat, zpracovávat a zobrazovat v Aplikaci v rozsahu nezbytném pro fungování Aplikace.</p>
-<p>7.2. Za obsah, který napíšete, odpovídáte vy. Nevhodný obsah a zneužívání netolerujeme. Nesmíte psát ani sdílet obsah zahrnující:</p>
+<h2 id="abonelik">6. Nákup, obnovování a zrušení Premium</h2>
+<p><strong>Prodávající a platba.</strong> Samotnou službu vám vždy poskytujeme my. Od koho předplatné kupujete, záleží na obchodě:</p>
 <ul>
-  <li>urážky, obtěžování, výhrůžky, nenávistné projevy nebo diskriminaci;</li>
-  <li>obscénní nebo násilný obsah;</li>
-  <li>zavádějící tvrzení o zdraví, sliby vyléčení nemocí, doporučování léků nebo zdravotnických produktů;</li>
-  <li>osobní údaje jiných osob nebo duševní vlastnictví, které patří jiným osobám;</li>
-  <li>reklamu, nevyžádaná sdělení nebo jakýkoli protiprávní obsah.</li>
+  <li>App Store: kupujete od společnosti Apple Distribution International Ltd. (Irsko).</li>
+  <li>Google Play: do 28. února 2027 kupujete od společnosti Google Commerce Limited (Irsko). U nákupů od 1. března 2027 jsme prodávajícím my.</li>
 </ul>
-<p>7.3. Obsah, který tato pravidla porušuje, můžeme bez předchozího upozornění odstranit a účet, který se porušení dopouští, omezit nebo zrušit. Stížnosti můžete zasílat na e-mailovou adresu uvedenou v <a href="#contact">oddílu 15</a>; prověříme je nejpozději do 24 hodin.</p>
+<p>Obchod vám před potvrzením ukáže cenu, délku období a údaje o obnovování, přijme platbu a pošle vám potvrzení. Údaje o vaší kartě se k nám nikdy nedostanou.</p>
+<p><strong>Jak se smlouva uzavírá.</strong> Na stránce Premium vyberete tarif, na platební obrazovce obchodu zkontrolujete, co kupujete, a nákup tam potvrdíte. Dokud ho nepotvrdíte, můžete výběr změnit nebo od nákupu upustit; závazně objednáváte až potvrzením.</p>
+<p><strong>Obnovování.</strong> Premium se obnovuje vždy na další měsíc nebo další rok a obchod za něj strhává platbu, dokud předplatné nezrušíte. Žádnou výpovědní dobu nepožadujeme.</p>
+<p><strong>Zrušení.</strong> Předplatné můžete kdykoli zrušit v obchodě, ve kterém bylo koupeno:</p>
+<ul>
+  <li>Android: Google Play › Platby a předplatné › Předplatné (<a href="https://support.google.com/googleplay/answer/7018481">nápověda</a>)</li>
+  <li>iPhone: Nastavení › vaše jméno › Předplatná (<a href="https://support.apple.com/118428">nápověda</a>)</li>
+</ul>
+<p>Aby se nestrhla další platba, zrušte předplatné nejpozději den před datem obnovení: Apple i Google Play mohou platbu strhnout až 24 hodin před začátkem nového období. Po zrušení vám Premium zůstane do konce zaplaceného období. <strong>Smazáním aplikace ani účtu In1 se předplatné nezruší.</strong></p>
+<p><strong>Změna tarifu.</strong> Mezi měsíčním a ročním tarifem můžete přejít v aplikaci, a to na telefonu s obchodem, ve kterém bylo předplatné koupeno. Od kdy změna platí, určuje obchod.</p>
+<p><strong>Když Premium skončí</strong> nebo se platba za obnovení nepodaří a uplyne i dodatečná lhůta obchodu, záznamy ve vašem telefonu zůstanou a všechno bezplatné funguje dál. Automatické zálohování se zastaví a zálohu už v aplikaci nelze stáhnout. Záloha se ale nesmaže: můžete ji kdykoli smazat, předplatit si Premium znovu nebo nás požádat o bezplatnou kopii.</p>
 
-<h2 id="ip">8. Duševní vlastnictví</h2>
-<p>8.1. Aplikace, včetně softwaru, designu, názvu a loga In1, obrázků a videí cviků, textů a sestavení knihovny potravin, náleží Platformě nebo jejím poskytovatelům licencí. Tyto podmínky vám nedávají žádná jiná práva než právo užívání podle bodu 3.1.</p>
-<p>8.2. Nutriční hodnoty jsou sestaveny z veřejně dostupných oficiálních zdrojů dat; zdroje a jejich licence jsou uvedeny na stránce „Zdroje dat“ v Aplikaci.</p>
+<h2 id="cayma">7. Odstoupení od smlouvy a vrácení peněz</h2>
+<p>Do 14 dnů máte právo odstoupit od smlouvy o Premium bez udání důvodu. Lhůta běží ode dne uzavření smlouvy a stačí, když odstoupení odešlete před jejím uplynutím. Oznamte ho prodávajícímu jakýmkoli jednoznačným prohlášením:</p>
+<ul>
+  <li><strong>App Store:</strong> ve svém účtu Apple otevřete „Historie nákupů“, vyberte objednávku a zvolte „Odstoupit od transakce“, nebo napište na rightofwithdrawal@apple.com. Postup i vzorový formulář jsou ve <a href="https://www.apple.com/legal/internet-services/itunes/cz/terms.html">Smluvních podmínkách služeb Apple Media</a>.</li>
+  <li><strong>Google Play, nákup do 28. února 2027:</strong> použijte <a href="https://support.google.com/googleplay/contact/withdrawal_form">formulář Googlu pro odstoupení od smlouvy</a>, nebo napište na adresu Google Commerce Limited, c/o Customer Support, 70 Sir John Rogerson's Quay, Dublin 2, D02R296, Irsko.</li>
+  <li><strong>Google Play, nákup od 1. března 2027:</strong> napište nám na <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> nebo na poštovní adresu v <a href="#iletisim">oddílu 18</a>. Můžete použít tento text, není to ale povinné: „Oznamuji, že tímto odstupuji od smlouvy o poskytování služby In1 Premium. Datum objednání, jméno a příjmení, adresa, e-mail účtu In1, datum.“</li>
+</ul>
+<p>Prodávající vám vrátí peníze bez zbytečného odkladu, nejpozději do 14 dnů ode dne, kdy vaše odstoupení dostane. Poměrnou část ceny za dobu do odstoupení si může ponechat, jen pokud služba začala ve čtrnáctidenní lhůtě na vaši výslovnou žádost a prodávající vás o právu odstoupit řádně poučil.</p>
+<p>O vrácení peněz můžete obchod požádat i bez odstoupení: u Google Play na <a href="https://support.google.com/googleplay/answer/15575720">stránce nápovědy Googlu</a>, u App Storu na <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Kde tyto podmínky mluví o vrácení peněz za nevyužitou dobu, vrací je zpravidla obchod, který platbu přijal. Požádejte o ně tam a napište i nám, ať vám můžeme pomoci. Když jsme prodávajícím my, obraťte se přímo na nás.</p>
+<p>Když obchod platbu vrátí a předplatné ukončí, Premium skončí okamžitě; záznamy ve vašem telefonu ani záloha se nesmažou.</p>
 
-<h2 id="availability">9. Dostupnost služby</h2>
-<p>9.1. Aplikaci nadále vyvíjíme; funkce můžeme přidávat, měnit nebo odstraňovat. Pokud odstraníme placenou funkci, předem to oznámíme v Aplikaci.</p>
-<p>9.2. Funkce založené na serveru mohou být dočasně nedostupné z důvodu údržby, poruch nebo výpadků u našich poskytovatelů infrastruktury. Funkce, které běží ve vašem telefonu, fungují i bez připojení k internetu.</p>
-<p>9.3. Záznamy ve vašem telefonu se uchovávají pouze v tomto telefonu. Při ztrátě nebo poškození telefonu nebo po smazání Aplikace lze tyto záznamy obnovit, pouze pokud byla vytvořena záloha v cloudu. Fotky pokroku nejsou součástí zálohy v cloudu; ztratí se spolu s telefonem.</p>
+<h2 id="fiyat">8. Změny ceny</h2>
+<p>Cenu můžeme změnit jen z těchto důvodů: vyšší nebo nižší náklady na servery a hosting, poplatky obchodů, daně, směnné kurzy, nové zákonné povinnosti nebo širší nabídka funkcí Premium. Cena období, které už máte zaplacené, se nikdy nezvýší.</p>
+<p>Obchod vám novou cenu oznámí nejméně 30 dní předem a do té doby, než začne platit, můžete předplatné bezplatně zrušit. Pokud zákon nebo obchod vyžaduje váš souhlas, platí nová cena, jen když ho dáte; jinak předplatné skončí s koncem zaplaceného období.</p>
 
-<h2 id="liability">10. Omezení odpovědnosti</h2>
-<p>10.1. Aplikace je poskytována „tak, jak je“. Nezaručujeme, že bude fungovat bez přerušení nebo bez chyb, ani že dosáhnete určitého výsledku (hmotnost, výkon, zdraví).</p>
-<p>10.2. Neodpovídáme za škody vzniklé tím, že se řídíte programy a plány v Aplikaci, ani za škody vzniklé z komunikace a plateb mimo Aplikaci.</p>
-<p>10.3. Pokud vám způsobíme škodu vyplývající z těchto podmínek, nejvyšší částka, kterou zaplatíme, se rovná poplatkům za předplatné, které nám byly z vaší strany uhrazeny během dvanácti měsíců před datem vzniku škody; pokud žádná platba neproběhla, je tato částka nulová. Nepřímé škody, jako je ušlý zisk a ztráta dat, se do tohoto rozsahu nezahrnují.</p>
-<p>10.4. Výše uvedená omezení se neuplatní, pokud jsme škodu způsobili úmyslně nebo z hrubé nedbalosti, u škod na životě a zdraví a v dalších případech, kdy zákon omezení nepřipouští. Vaše zákonná práva spotřebitele zůstávají nedotčena.</p>
+<h2 id="icerik">9. Váš obsah a férové používání</h2>
+<p>Co do aplikace zadáte, patří vám. Ukládáme a zpracováváme to jen proto, aby vám aplikace mohla sloužit. V současné době uživatelé nevidí obsah ostatních.</p>
+<p>Neukládejte a neposílejte prosím nic protiprávního, urážlivého, výhružného nebo nenávistného, zavádějící tvrzení o zdraví, osobní údaje jiných lidí ani díla, která patří někomu jinému. Pokud si myslíte, že je něco v souvislosti s In1 protiprávní, napište nám na <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>, o co jde, kde to je a proč to považujete za protiprávní. Každé oznámení posoudí člověk a odpoví e-mailem. Když odstraníme obsah nebo kvůli obsahu omezíme účet, sdělíme vám důvody e-mailem.</p>
+<p>Tato e-mailová adresa je také naším kontaktním místem pro uživatele i úřady podle nařízení EU o digitálních službách (nařízení (EU) 2022/2065, čl. 11 a 12). Úřady prosíme, aby psaly anglicky.</p>
 
-<h2 id="termination">11. Ukončení</h2>
-<p>11.1. Aplikaci můžete kdykoli přestat používat. Svůj účet můžete smazat v Aplikaci (Nabídka › Profil › Smazat můj účet) nebo ho nechat smazat e-mailem; podrobnosti o tom, které údaje se smažou, najdete v oddílu 11 Zásad ochrany osobních údajů. Nezapomeňte předplatné zrušit také samostatně v obchodě (6.3).</p>
-<p>11.2. Pokud tyto podmínky porušíte, můžeme váš účet omezit nebo zrušit. U porušení, která nejsou závažná, vás nejprve upozorníme.</p>
+<h2 id="fikri">10. Naše práva a zdroje dat</h2>
+<p>Aplikace, její software, design, název, logo, obrázky a videa cviků, texty a knihovna potravin patří nám nebo těm, kdo nám k nim dali licenci. Vy získáváte jen právo je používat v rozsahu, který popisuje <a href="#kullanim">oddíl 3</a>.</p>
+<p>Nutriční hodnoty pocházejí z veřejných úředních tabulek složení potravin; některé jsou převedené nebo přepočítané, aby pro všechny potraviny platilo stejné pravidlo. Zdroje (a jejich licence, pokud je zdroj uvádí) najdete v sekci Nabídka › Soukromí a právní informace › Zdroje dat.</p>
 
-<h2 id="apple">12. Ustanovení společnosti Apple pro uživatele iPhonu</h2>
-<p>Pokud byla Aplikace stažena z App Storu, platí navíc následující:</p>
-<p>12.1. Tyto podmínky jsou uzavřeny mezi vámi a Platformou, nikoli se společností Apple Inc. („Apple“). Za Aplikaci a její obsah odpovídá výhradně Platforma, nikoli Apple.</p>
-<p>12.2. Vaše právo užívat Aplikaci je omezeno na užívání na produktech značky Apple, které vlastníte nebo máte pod svou kontrolou, v souladu s pravidly používání uvedenými ve Smluvních podmínkách služeb Apple Media; Aplikaci však mohou používat i další účty spojené s kupujícím prostřednictvím Rodinného sdílení nebo hromadného nákupu (tato výjimka se týká samotné Aplikace; nákupy v Aplikaci se prostřednictvím Rodinného sdílení nesdílejí).</p>
-<p>12.3. Za údržbu a podporu Aplikace odpovídá výhradně Platforma; Apple nemá žádnou povinnost poskytovat k Aplikaci jakékoli služby údržby a podpory.</p>
-<p>12.4. Pokud Aplikace nesplňuje některou z platných záruk, můžete to oznámit společnosti Apple; Apple vám vrátí kupní cenu, kterou jste za Aplikaci případně zaplatili. V nejširším rozsahu, v jakém to zákon dovoluje, nemá Apple ve vztahu k Aplikaci žádnou další záruční povinnost a všechny ostatní nároky, ztráty, závazky, škody, náklady a výdaje vzniklé v důsledku nesplnění jakékoli záruky jdou výhradně k tíži Platformy.</p>
-<p>12.5. Za vyřizování veškerých nároků, které vy nebo třetí osoby uplatňujete v souvislosti s Aplikací nebo s tím, že ji vlastníte a používáte, odpovídá Platforma, nikoli Apple; tyto nároky zahrnují mimo jiné (i) nároky z odpovědnosti za výrobek, (ii) tvrzení, že Aplikace nesplňuje platné zákonné nebo regulatorní požadavky, a (iii) nároky vyplývající z právních předpisů na ochranu spotřebitele, ochranu soukromí nebo z obdobných předpisů.</p>
-<p>12.6. Pokud třetí osoba tvrdí, že Aplikace nebo to, že ji vlastníte a používáte, porušuje její práva duševního vlastnictví, odpovídá za prošetření, obhajobu, smírné vyřešení a vypořádání takového nároku výhradně Platforma, nikoli Apple.</p>
-<p>12.7. Prohlašujete a zaručujete, že se nenacházíte v zemi, na kterou vláda USA uvalila embargo nebo kterou vláda USA označila za zemi „podporující terorismus“, a že nefigurujete na žádném seznamu zakázaných nebo omezených osob vedeném vládou USA.</p>
-<p>12.8. Při používání Aplikace musíte dodržovat podmínky svého účtu Apple a dalších služeb třetích stran, které používáte.</p>
-<p>12.9. Společnost Apple a její dceřiné společnosti jsou oprávněnými třetími osobami z těchto podmínek; přijetím těchto podmínek získává Apple právo vymáhat je vůči vám jako oprávněná třetí osoba (a má se za to, že toto právo přijal).</p>
+<h2 id="hizmet">11. Dostupnost a změny aplikace</h2>
+<p>Co běží ve vašem telefonu, funguje bez internetu. Funkce, které používají náš server, mohou být po určitou dobu nedostupné kvůli údržbě, poruchám nebo výpadkům u našich poskytovatelů.</p>
+<p>Aplikaci dál vyvíjíme a můžeme funkce přidávat nebo měnit. Placenou funkci změníme nebo odstraníme jen ze závažného důvodu: kvůli bezpečnosti, zákonné povinnosti, změně u Applu, Googlu nebo našeho poskytovatele hostingu nebo kvůli zneužívání. Nevzniknou vám tím žádné další náklady a dáme vám vědět předem.</p>
+<p>Pokud taková změna Premium zhorší víc než jen nepatrně, upozorníme vás s přiměřeným předstihem e-mailem na to, co a kdy se změní. Smlouvu pak můžete bezplatně ukončit do 30 dnů ode dne, kdy naše oznámení dostanete, nebo ode dne změny, podle toho, co nastane později. Dostanete zpět částku zaplacenou za zbývající dobu.</p>
 
-<h2 id="changes">13. Změny</h2>
-<p>13.1. Tyto podmínky můžeme měnit. Při každé změně se změní datum a číslo verze uvedené nahoře. Důležitou změnu, která ovlivňuje vaše práva nebo platby, oznámíme v Aplikaci předtím, než nabude účinnosti.</p>
-<p>13.2. Pokud budete Aplikaci po změně dál používat, znamená to, že novou verzi přijímáte. Pokud ji nepřijímáte, můžete Aplikaci přestat používat a nechat svůj účet smazat.</p>
+<h2 id="sorumluluk">12. Když něco nefunguje: vaše práva a naše odpovědnost</h2>
+<p><strong>Práva z vadného plnění.</strong> Premium musí být bez vad po celou dobu předplatného, tedy fungovat tak, jak je popsané a jak lze u takové služby rozumně očekávat. Pokud tomu tak není, máte právo na odstranění vady, ledaže je to nemožné nebo nepřiměřeně nákladné. Když vadu v přiměřené době neodstraníme, když se objeví znovu nebo když jde o podstatné porušení smlouvy, můžete žádat přiměřenou slevu, nebo od smlouvy odstoupit; kvůli nevýznamné vadě odstoupit nelze. V Česku to upravují § 2389a a následující občanského zákoníku, pro Slovensko platí <a href="#ulkeler">oddíl 17</a>. Bezplatné aktualizace včetně bezpečnostních poskytujeme po celou dobu trvání předplatného.</p>
+<p><strong>Jak vadu reklamovat.</strong> Napište na <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> nebo na poštovní adresu v <a href="#iletisim">oddílu 18</a>, co nefunguje a jaké řešení chcete. Přijetí reklamace vám písemně potvrdíme, vyřídíme ji v přiměřené době podle povahy služby a výsledek vám oznámíme. Pokud ji zamítneme, napíšeme vám proč. Svá práva můžete uplatnit i u obchodu, který vám Premium prodal.</p>
+<p><strong>Naše odpovědnost.</strong> Za újmu odpovídáme podle zákona. Vaše právo na náhradu újmy ani práva z vadného plnění nijak neomezujeme. Rady v <a href="#saglik">oddílu 2</a> slouží vaší bezpečnosti a na těchto právech nic nemění.</p>
+<p>Po odstoupení od smlouvy vám na požádání zdarma vydáme obsah uložený v záloze v běžném strojově čitelném formátu.</p>
 
-<h2 id="law">14. Rozhodné právo</h2>
-<p>14.1. Tyto podmínky se řídí tureckým právem.</p>
-<p>14.2. K řešení sporů jsou příslušné soudy a exekuční úřady v místě bydliště Platformy. Vaše právo jako spotřebitele obrátit se na rozhodčí komise pro spotřebitelské spory a na spotřebitelské soudy zůstává nedotčeno. Pokud žijete mimo Turecko, vztahují se na vás také ustanovení na ochranu spotřebitele platná v zemi vašeho bydliště, od kterých se nelze smluvně odchýlit.</p>
-<p>14.3. Pokud bude některé ustanovení prohlášeno za neplatné, ostatní ustanovení tím nejsou dotčena.</p>
+<h2 id="sona-erme">13. Ukončení smlouvy</h2>
+<p>Aplikaci můžete kdykoli přestat používat. Účet smažete v aplikaci (Nabídka › Profil › Smazat můj účet) nebo nás o to požádáte e-mailem (viz <a href="./#hesap-silme">Zásady ochrany soukromí</a>). Běžící předplatné zrušte zvlášť v obchodě.</p>
+<p>Účet smíme omezit nebo zrušit jen při závažném nebo opakovaném porušení těchto podmínek. Nejdřív vás upozorníme, ledaže by nebylo rozumné čekat, a důvody vám sdělíme e-mailem; odpovědí na něj můžete vznést námitky. Můžete si vyžádat kopii své zálohy. Pokud Premium ukončíme předčasně, dostanete zpět částku zaplacenou za nevyužitou dobu.</p>
+<p>Můžeme také úplně přestat nabízet Premium nebo celou aplikaci, například když je už nebudeme moci provozovat. Oznámíme vám to nejméně dva měsíce předem a dostanete zpět částku zaplacenou za nevyužitou dobu. Do dne ukončení si můžete vyžádat kopii své zálohy.</p>
 
-<h2 id="contact">15. Kontakt</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (fyzická osoba)<br>E-mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Poštovní adresa: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>Na tyto adresy můžete psát s jakýmkoli dotazem, žádostí o podporu nebo stížností týkající se Aplikace.</p>
+<h2 id="apple">14. Doplňující podmínky pro uživatele iPhonu</h2>
+<p>Pokud máte aplikaci z App Storu, platí navíc:</p>
+<ol>
+  <li>Tyto podmínky platí mezi vámi a námi, nikoli mezi vámi a společností Apple Inc. („Apple“). Za aplikaci a její obsah odpovídáme výhradně my, nikoli Apple.</li>
+  <li>Vaše licence je omezená na používání aplikace na produktech značky Apple, které vlastníte nebo ovládáte, tak jak to dovolují pravidla používání ve Smluvních podmínkách služeb Apple Media. Aplikaci mohou používat i další účty spojené s kupujícím, a to přes Rodinné sdílení, hromadné nákupy nebo kontakty pro pozůstalost. Nákupy v aplikaci se přes Rodinné sdílení nesdílejí.</li>
+  <li>Za údržbu a podporu aplikace odpovídáme výhradně my. Apple nemá povinnost žádnou údržbu ani podporu poskytovat.</li>
+  <li>Pokud aplikace nesplňuje některou platnou záruku, můžete to oznámit společnosti Apple a ta vám vrátí kupní cenu aplikace, pokud nějaká byla. V maximálním rozsahu, který připouštějí platné právní předpisy, nemá Apple k aplikaci žádnou další záruční povinnost. Za všechny ostatní nároky, ztráty, závazky, škody, náklady a výdaje způsobené nesplněním záruky odpovídáme my.</li>
+  <li>Za vyřízení nároků, které vy nebo třetí osoba vznesete kvůli aplikaci nebo jejímu držení a používání, odpovídáme my, nikoli Apple. Patří sem nároky z odpovědnosti za vadu výrobku, nároky z toho, že aplikace nesplňuje zákonný nebo úřední požadavek, a nároky podle předpisů na ochranu spotřebitele, soukromí a podobných předpisů.</li>
+  <li>Pokud třetí osoba tvrdí, že aplikace nebo to, že ji máte a používáte, porušuje práva duševního vlastnictví této osoby, odpovídáme za prošetření, obhajobu, smírné vyřešení a vypořádání takového nároku výhradně my, nikoli Apple.</li>
+  <li>Prohlašujete a zaručujete, že se nenacházíte v zemi, na kterou vláda USA uvalila embargo nebo kterou označila za zemi „podporující terorismus“, a že nejste na žádném seznamu zakázaných nebo omezených osob vedeném vládou USA.</li>
+  <li>Při používání aplikace musíte dodržovat podmínky třetích stran, které se na vás vztahují, například podmínky svého mobilního operátora.</li>
+  <li>Apple a jeho dceřiné společnosti jsou oprávněnými třetími osobami z těchto podmínek. Jakmile podmínky přijmete, má Apple právo (a má se za to, že toto právo přijal) vymáhat je vůči vám jako oprávněná třetí osoba.</li>
+</ol>
+
+<h2 id="degisiklik">15. Změny těchto podmínek</h2>
+<p>Tyto podmínky měníme jen z těchto důvodů: nový zákon, bezpečnost, změna u Applu, Googlu nebo našeho poskytovatele hostingu, nové, změněné nebo ukončené funkce a oprava nebo zpřesnění textu. O změně a jejím důvodu vám dáme vědět předem, a to aktualizací aplikace, která změnu ukáže, nebo e-mailem na adresu vašeho účtu. Pokud se změna dotýká vašich práv nebo povinností, oznámíme ji nejméně 30 dní předem; kratší dobu použijeme jen tehdy, když rychlejší změnu vyžaduje zákon nebo bezpečnost. Změní se také datum a verze nahoře.</p>
+<p>Změna ve váš neprospěch pro vás platí, jen když s ní výslovně souhlasíte. Další používání aplikace ani mlčení souhlasem není. Pokud nesouhlasíte, platí pro vás dál dosavadní znění a smlouvu můžete také bez jakékoli sankce ukončit. Pokud nedokážeme Premium podle dosavadního znění dál nabízet, můžeme smlouvu s přiměřeným předstihem ukončit i my. V obou případech dostanete zpět částku zaplacenou za nevyužitou dobu.</p>
+
+<h2 id="hukuk">16. Rozhodné právo, soudy a spory</h2>
+<p>Smlouva se řídí právem státu, ve kterém máte obvyklé bydliště. Žalovat nás můžete u soudu v místě svého bydliště; my vás můžeme žalovat jen u soudů státu, kde máte bydliště.</p>
+<p>Když nastane problém, napište nám prosím nejdřív; mnoho věcí se dá vyřešit bez soudu. Vaše právo obrátit se na soud na tom ale nezávisí. Spor se spotřebitelem lze řešit i mimosoudně; kdo je k tomu příslušný v Česku a na Slovensku, uvádí <a href="#ulkeler">oddíl 17</a>.</p>
+<p>Pokud je některé ustanovení neplatné, ostatní platí dál.</p>
+
+<h2 id="ulkeler">17. Co platí v Česku a na Slovensku</h2>
+<h3 id="ulke-cz">Česko</h3>
+<p>Pokud se nám nepodaří vyřešit spor ze smlouvy o Premium přímo s vámi, můžete se obrátit na subjekt mimosoudního řešení spotřebitelských sporů. Je jím Česká obchodní inspekce, Gorazdova 1969/24, 120 00 Praha 2, <a href="https://coi.gov.cz/informace-o-adr/">coi.gov.cz/informace-o-adr</a>. Návrh můžete podat nejpozději do 1 roku ode dne, kdy svůj nárok u nás poprvé uplatníte. Inspekce také dohlíží na dodržování předpisů na ochranu spotřebitele a přijímá podněty.</p>
+<h3 id="ulke-sk">Slovensko</h3>
+<p>Táto časť je po slovensky. Ostatné časti týchto podmienok platia aj pre vás; ak sa od nich líši, platí táto časť.</p>
+<ul>
+  <li><strong>Ako sa zmluva uzatvára:</strong> na stránke Premium si vyberiete tarifu, na platobnej obrazovke obchodu skontrolujete, čo kupujete, a nákup tam potvrdíte. Dovtedy môžete výber zmeniť alebo od nákupu upustiť; objednávka s povinnosťou platby vzniká až potvrdením. Obchod vám pošle potvrdenie. Zmluva sa uzatvára v češtine a jej podmienky zostávajú dostupné na tejto stránke, kde si ich môžete uložiť.</li>
+  <li><strong>Predávajúci:</strong> v App Store kupujete od spoločnosti Apple Distribution International Ltd. (Írsko), v Google Play do 28. februára 2027 od spoločnosti Google Commerce Limited (Írsko) a od 1. marca 2027 od nás.</li>
+  <li><strong>Odstúpenie od zmluvy:</strong> máte právo odstúpiť od zmluvy bez uvedenia dôvodu v lehote 14 dní odo dňa jej uzavretia. Stačí, ak odstúpenie odošlete pred jej uplynutím. V App Store otvorte vo svojom Apple účte „História nákupov“, vyberte objednávku a zvoľte „Odstúpiť od transakcie“ (<a href="https://www.apple.com/legal/internet-services/itunes/sk/terms.html">podmienky spoločnosti Apple</a>). Pri nákupe v Google Play do 28. februára 2027 použite <a href="https://support.google.com/googleplay/contact/withdrawal_form">formulár spoločnosti Google</a> alebo napíšte na jej adresu uvedenú v <a href="#cayma">oddiele 7</a>; pri nákupe od 1. marca 2027 napíšte nám na in1destek@gmail.com. Môžete použiť aj <a href="https://static.slov-lex.sk/pdf/prilohy/SK/ZZ/2024/108/20260927_5620057-2.pdf">vzorový formulár</a>, nie je to však povinné. Predávajúci vám vráti peniaze najneskôr do 14 dní od doručenia vášho odstúpenia. Pomernú časť ceny za čas do odstúpenia si môže nechať, len ak sa služba začala poskytovať v tejto lehote s vaším výslovným súhlasom a po riadnom poučení.</li>
+  <li><strong>Vady:</strong> ak Premium nefunguje, ako má, oznámte nám vadu e-mailom. Prijatie vám bezodkladne písomne potvrdíme a uvedieme lehotu, v ktorej vadu bezplatne odstránime. Bude primeraná a najviac 30 dní, ak si dlhšiu lehotu nevyžaduje objektívny dôvod, ktorý nemôžeme ovplyvniť. Ak odstránenie nie je možné alebo by bolo neprimerane nákladné, ak vadu neodstránime, ak sa objaví znova alebo ak je závažná, môžete žiadať primeranú zľavu z ceny alebo od zmluvy odstúpiť; pre zanedbateľnú vadu odstúpiť nemožno. Ak zodpovednosť za vadu odmietneme, písomne vám oznámime dôvody.</li>
+  <li><strong>Zodpovednosť:</strong> za škodu zodpovedáme podľa zákona; vaše práva neobmedzujeme.</li>
+  <li><strong>Riešenie sporov:</strong> ak medzi nami vznikne spor o vadu alebo si myslíte, že sme porušili iné vaše práva spotrebiteľa, pošlite nám na in1destek@gmail.com žiadosť o nápravu. Ak ju zamietneme alebo na ňu neodpovieme do 30 dní od jej odoslania, môžete sa obrátiť na subjekt alternatívneho riešenia sporov: Slovenská obchodná inšpekcia, Odbor pre medzinárodné vzťahy a alternatívne riešenie spotrebiteľských sporov, Bajkalská 21/A, p. p. 29, 827 99 Bratislava 27, ars@soi.sk, <a href="https://www.soi.sk/alternativne-riesenie-spotrebitelskych-sporov">soi.sk</a>.</li>
+</ul>
+
+<h2 id="iletisim">18. Kontakt a údaje o poskytovateli</h2>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (fyzická osoba, nikoli společnost)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>E-mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
+<p>Pre Slovensko: orgánom dohľadu je Slovenská obchodná inšpekcia, Bajkalská 21/A, 827 99 Bratislava 27.</p>
 
 </body>
 </html>
