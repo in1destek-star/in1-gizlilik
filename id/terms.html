@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,140 +57,155 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları'nın İngilizcesi (28 Ekim 2026). Türkçe asıl ../kosullar.html; ikisi
-     birlikte değişir, madde numaraları aynı kalır. Same day (14 December 2026, before publishing): sections 12.1-12.7 and 12.9 (Apple's minimum terms) corrected after the translation review. Same day (before publishing; Ali Emre: "let's add my postal address too"): 4.3 aligned with the device rule in the code (one phone plus one large-screen device, CihazSinifi.kt), 6.7 moved to the past tense like privacy 3.7, and a postal address added to section 15 (the sentence in section 15 now says "these addresses"; the 24-hour review promise in 7.3 stays tied to the e-mail address only, as before). -->
 <h1>In1 - Ketentuan Penggunaan</h1>
-<p class="meta">Terakhir diperbarui: 14 Desember 2026 · Versi 10 · <a href="../kosullar.html">Türkçe</a></p>
-<p class="en">Ini adalah terjemahan dari teks asli berbahasa Turki, disediakan untuk kemudahan. Jika kedua teks berbeda, <a href="../kosullar.html">teks berbahasa Turki</a> yang berlaku.</p>
+<p class="meta">Berlaku sejak: 24 Desember 2026 · Versi 11</p>
 <p class="diller"><a href="../kosullar.html" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/terms.html" lang="en" hreflang="en">English</a> · <a href="../de/terms.html" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="../es/terms.html" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/terms.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="../ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/terms.html" lang="ro" hreflang="ro">Română</a> · <a href="../pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/terms.html" lang="bg" hreflang="bg">Български</a> · <a href="../cs/terms.html" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/terms.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/terms.html" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/terms.html" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <strong lang="id">Bahasa Indonesia</strong></p>
+<p class="en">Halaman ini ditulis untuk pembaca di Indonesia. Jika kamu tinggal di negara lain, kamu dapat memilih halaman lain di atas; janji-janji pokok di halaman ini berlaku untuk semua orang.</p>
 
 <nav>
 <strong>Daftar isi</strong>
 <ul>
-  <li><a href="#summary">Ringkasan singkat</a></li>
-  <li><a href="#parties">1. Para pihak dan penerimaan</a></li>
-  <li><a href="#nature">2. Apa itu Aplikasi dan apa yang bukan</a></li>
-  <li><a href="#licence">3. Hak penggunaan</a></li>
-  <li><a href="#account">4. Akun dan usia</a></li>
-  <li><a href="#free">5. Yang gratis dan Premium</a></li>
-  <li><a href="#subscriptions">6. Langganan dan pembelian</a></li>
-  <li><a href="#content">7. Konten pengguna dan perilaku</a></li>
-  <li><a href="#ip">8. Kekayaan intelektual</a></li>
-  <li><a href="#availability">9. Kelangsungan layanan</a></li>
-  <li><a href="#liability">10. Batasan tanggung jawab</a></li>
-  <li><a href="#termination">11. Pengakhiran</a></li>
-  <li><a href="#apple">12. Ketentuan Apple untuk pengguna iPhone</a></li>
-  <li><a href="#changes">13. Perubahan</a></li>
-  <li><a href="#law">14. Hukum yang berlaku</a></li>
-  <li><a href="#contact">15. Kontak</a></li>
+  <li><a href="#ozet">Ringkasan</a></li>
+  <li><a href="#taraflar">1. Siapa kami dan kapan ketentuan ini berlaku</a></li>
+  <li><a href="#saglik">2. In1 bukan alat kesehatan</a></li>
+  <li><a href="#kullanim">3. Memakai aplikasi</a></li>
+  <li><a href="#hesap">4. Akunmu</a></li>
+  <li><a href="#premium">5. Yang gratis dan tambahan dari Premium</a></li>
+  <li><a href="#abonelik">6. Membeli, memperpanjang, dan membatalkan Premium</a></li>
+  <li><a href="#cayma">7. Pembatalan pembelian dan pengembalian dana</a></li>
+  <li><a href="#fiyat">8. Perubahan harga</a></li>
+  <li><a href="#icerik">9. Kontenmu dan penggunaan yang wajar</a></li>
+  <li><a href="#fikri">10. Hak kami dan sumber data</a></li>
+  <li><a href="#hizmet">11. Ketersediaan dan perubahan aplikasi</a></li>
+  <li><a href="#sorumluluk">12. Jika terjadi masalah: hakmu dan tanggung jawab kami</a></li>
+  <li><a href="#sona-erme">13. Mengakhiri perjanjian</a></li>
+  <li><a href="#apple">14. Ketentuan tambahan untuk pengguna iPhone</a></li>
+  <li><a href="#degisiklik">15. Perubahan ketentuan ini</a></li>
+  <li><a href="#hukuk">16. Hukum, pengaduan, dan sengketa</a></li>
+  <li><a href="#iletisim">17. Kontak</a></li>
 </ul>
 </nav>
 
-<h2 id="summary">Ringkasan singkat</h2>
+<h2 id="ozet">Ringkasan</h2>
 <ul>
-  <li><strong>Semua yang berjalan di ponselmu gratis dan tanpa batas.</strong> Yang berbayar hanya fitur yang menggunakan server kami: cadangan cloud dan pindah ke ponsel lain.</li>
-  <li><strong>In1 bukan perangkat medis</strong> dan tidak memberikan saran medis.</li>
-  <li><strong>Langganan dibeli melalui Google Play atau App Store</strong>, diperpanjang secara otomatis, dan dibatalkan juga melalui toko yang sama. Menghapus akunmu tidak membatalkan langgananmu.</li>
-  <li>Untuk data pribadimu, yang berlaku adalah <a href="./">Kebijakan Privasi</a>.</li>
+  <li>Semua yang berjalan di ponselmu gratis. Yang berbayar hanya cadangan cloud (Premium), karena menggunakan server kami.</li>
+  <li>In1 bukan alat kesehatan dan tidak memberikan saran medis.</li>
+  <li>Kamu membeli dan membatalkan Premium di Google Play atau App Store. Langganannya diperpanjang otomatis setiap bulan atau setiap tahun sampai kamu membatalkannya. Menghapus aplikasi atau akunmu tidak membatalkan langganan.</li>
+  <li>Cara kami menangani datamu dijelaskan dalam <a href="./">Kebijakan Privasi</a>.</li>
 </ul>
 
-<h2 id="parties">1. Para pihak dan penerimaan</h2>
-<p>1.1. Ketentuan ini mengatur hubungan antara kamu (“Pengguna”), yang menggunakan aplikasi In1 (“Aplikasi”), dan Ali Emre CİNEMRE, yang mengembangkan dan mengelola Aplikasi (“Platform”, “kami”). Informasi kontak Platform ada di <a href="#contact">bagian 15</a>.</p>
-<p>1.2. Dengan mengunduh atau menggunakan Aplikasi, kamu menerima ketentuan ini. Jika kamu tidak menerimanya, jangan gunakan Aplikasi.</p>
-<p>1.3. Cara data pribadimu diproses dijelaskan dalam dokumen terpisah, yaitu <a href="./">Kebijakan Privasi dan Pemberitahuan Privasi</a>.</p>
+<h2 id="taraflar">1. Siapa kami dan kapan ketentuan ini berlaku</h2>
+<p>In1 (“aplikasi”) dikembangkan dan dijalankan oleh Ali Emre CİNEMRE, orang perseorangan di Turki (“kami”). Alamat dan email kami ada di bagian <a href="#iletisim">17</a>.</p>
+<p>Ketentuan ini mulai berlaku antara kamu dan kami saat kamu membuat akun atau membeli Premium. Tautannya ada di halaman masuk, di halaman Premium, dan di Menu › Privasi dan informasi hukum › Ketentuan penggunaan, sehingga kamu dapat membacanya lebih dulu, lalu menyimpan atau mencetaknya. Jika kamu memakai aplikasi tanpa akun, yang berlaku hanya penjelasan tentang kesehatan (bagian <a href="#saglik">2</a>), hak memakai aplikasi (bagian <a href="#kullanim">3</a>), aturan penggunaan yang wajar (bagian <a href="#icerik">9</a>), dan, jika kamu mengunduh aplikasi dari App Store, ketentuan tambahan untuk pengguna iPhone (bagian <a href="#apple">14</a>). Hakmu sebagai konsumen menurut undang-undang selalu berlaku, dengan atau tanpa akun.</p>
+<p>Perjanjian ini dibuat dalam bahasa Indonesia.</p>
 
-<h2 id="nature">2. Apa itu Aplikasi dan apa yang bukan</h2>
-<p>2.1. In1 adalah alat untuk merencanakan dan memantau latihan, waktu makan, dan ukuran tubuhmu. Kamu dapat menyusun program, resep, dan rencanamu sendiri, dan jika mau, kamu juga dapat menggunakan program yang disiapkan oleh Aplikasi.</p>
-<p>2.2. <strong>Aplikasi bukan perangkat medis; Aplikasi tidak memberikan diagnosis, pengobatan, atau saran medis.</strong> Target kalori dan makro yang dihitung Aplikasi didasarkan pada rumus umum dan tidak menggantikan penilaian kesehatan secara individual.</p>
-<p>2.3. Jika kamu sedang hamil atau menyusui, memiliki penyakit kronis, riwayat gangguan makan, atau rutin mengonsumsi obat, atau jika usiamu di bawah 18 tahun, konsultasikan dengan doktermu atau ahli gizi sebelum memulai rencana latihan atau nutrisi. Jika kamu merasakan nyeri, pusing, atau sesak napas saat berolahraga, berhentilah dan, jika perlu, temui dokter.</p>
-<p>2.4. Melakukan gerakan dengan teknik yang benar dan dengan beban yang sesuai dengan kemampuanmu sendiri adalah tanggung jawabmu.</p>
-<p>2.5. Jika kamu menghubungkan asisten AI milikmu sendiri (misalnya Claude atau ChatGPT) ke akunmu, asisten itu adalah layanan pihak ketiga yang kamu pilih sendiri; kami tidak mengelolanya. Apa yang dikatakannya kepadamu dan saran yang ditinggalkannya di Aplikasi tidak kami tinjau dan bukan merupakan saran medis; sebuah saran baru masuk ke catatanmu jika kamu sendiri menerimanya, dan tanggung jawab atas saran yang kamu terima ada padamu. Penggunaanmu atas asisten tunduk pada ketentuan milik perusahaan yang menyediakannya. Apa yang dapat dibaca asisten dijelaskan dalam Kebijakan Privasi (bagian 3.8).</p>
+<h2 id="saglik">2. In1 bukan alat kesehatan</h2>
+<p>In1 membantumu merencanakan dan mencatat latihan, waktu makan, dan ukuran tubuh. In1 bukan alat kesehatan dan tidak mendiagnosis, mengobati, menyembuhkan, atau mencegah kondisi medis apa pun. Target kalori dan makro berasal dari rumus umum dan tidak menggantikan saran pribadi dari tenaga kesehatan.</p>
+<p>Konsultasikan dulu dengan dokter atau ahli gizi sebelum memulai program latihan atau rencana makan jika kamu sedang hamil atau menyusui, memiliki penyakit kronis atau pernah mengalami gangguan makan, rutin minum obat, atau berusia di bawah 18 tahun. Hentikan latihan dan cari pertolongan medis jika kamu merasakan nyeri, pusing, atau sesak napas. Pilih beban dan gerakan yang sesuai dengan kemampuanmu, dan pelajari teknik yang benar.</p>
+<p>Kami tidak menjanjikan hasil tertentu untuk berat badan, kebugaran, atau kesehatan.</p>
 
-<h2 id="licence">3. Hak penggunaan</h2>
-<p>3.1. Kami memberimu hak yang tidak dapat dialihkan, noneksklusif, dan dapat dicabut untuk menggunakan Aplikasi di perangkat Android dan iPhone yang kamu miliki atau gunakan, untuk tujuan pribadi dan nonkomersial. Aturan penggunaan toko tempat kamu mengunduh Aplikasi (Google Play atau App Store) juga berlaku.</p>
-<p>3.2. Kamu tidak boleh:</p>
+<h2 id="kullanim">3. Memakai aplikasi</h2>
+<p>Kamu boleh memakai aplikasi tanpa biaya di perangkat Android dan iPhone yang kamu miliki atau gunakan, untuk keperluan pribadi dan nonkomersial. Hak ini hanya untukmu dan tidak dapat dialihkan. Aturan toko tempat kamu mendapatkan aplikasi juga berlaku.</p>
+<p>Mohon jangan:</p>
 <ul>
-  <li>menyalin atau mengubah Aplikasi, mencoba mengakses kode sumbernya (rekayasa balik), menyewakan, menjual, atau mendistribusikannya kepada orang lain (kecuali dalam hal yang diizinkan oleh ketentuan undang-undang yang bersifat memaksa);</li>
-  <li>mencoba mengakses server kami dari luar Aplikasi, dengan alat otomatis, atau dengan tujuan menjangkau data yang tidak disediakan untukmu, atau mencoba menembus langkah-langkah keamanan;</li>
-  <li>membebani server secara berlebihan atau mengganggu berjalannya Aplikasi;</li>
-  <li>menggunakan akun orang lain atau membuat akun atas nama orang lain;</li>
-  <li>menggunakan Aplikasi untuk tujuan yang melanggar hukum.</li>
+  <li>menyalin, mengubah, menyewakan, atau menjual aplikasi, atau mencoba memperoleh kode sumbernya, kecuali jika undang-undang mengizinkannya;</li>
+  <li>mengakses server kami dengan cara selain melalui aplikasi, mencoba mengakses data orang lain, melewati sistem pengamanan, atau membebani server secara berlebihan;</li>
+  <li>memakai akun orang lain, atau memakai aplikasi untuk hal yang melanggar hukum.</li>
 </ul>
 
-<h2 id="account">4. Akun dan usia</h2>
-<p>4.1. Kamu dapat menggunakan Aplikasi tanpa membuat akun. Akun diperlukan untuk cadangan cloud dan pindah ke ponsel lain, dan hanya dapat dibuat dengan akun Google-mu atau (di iPhone) akun Apple-mu. Membuat akun gratis.</p>
-<p>4.2. Keamanan akunmu bergantung pada keamanan akun Google atau Apple yang kamu gunakan untuk masuk. Aplikasi tidak memiliki kata sandi terpisah.</p>
-<p>4.3. Satu akun dapat tetap masuk paling banyak di satu ponsel dan satu perangkat berlayar lebar (tablet atau komputer) pada satu waktu: saat kamu masuk dengan akun yang sama di perangkat lain dari jenis yang sama, sesi di perangkat sebelumnya dari jenis itu berakhir. Catatan di ponselmu tidak terpengaruh oleh hal ini.</p>
-<p>4.4. Aplikasi tidak ditujukan untuk anak-anak di bawah 13 tahun.</p>
-
-<h2 id="free">5. Yang gratis dan Premium</h2>
-<p>5.1. Semua fitur yang berjalan di ponselmu (catatan latihan dan nutrisi, templat, resep, rencana, siklus, ukuran tubuh, riwayat, dan program yang disiapkan Aplikasi) gratis dan tidak memiliki batas jumlah.</p>
-<p>5.2. Fitur berbayar Aplikasi (“Premium”) adalah fitur yang menggunakan server kami: cadangan cloud, pemulihan dari cloud, dan pindah ke ponsel lain.</p>
-
-<h2 id="subscriptions">6. Langganan dan pembelian</h2>
-<p>6.1. <strong>Pembelian.</strong> Langganan Premium dibeli melalui Google Play di Android dan melalui App Store di iPhone. Harga, durasi, dan ketentuan perpanjangan ditampilkan di layar pembayaran toko sebelum kamu membeli. Pembayaran diterima oleh toko; informasi kartu dan pembayaranmu tidak sampai ke kami.</p>
-<p>6.2. <strong>Perpanjangan otomatis.</strong> Kecuali kamu membatalkannya, langganan diperpanjang secara otomatis untuk durasi yang sama di akhir setiap periode, dan biayanya ditagihkan ke akun tokomu. Di App Store, untuk menghentikan perpanjangan, kamu harus membatalkan langganan paling lambat 24 jam sebelum periode berakhir.</p>
-<p>6.3. <strong>Pembatalan.</strong> Kamu membatalkan langganan di toko tempat kamu membelinya: di Android, Google Play › Pembayaran &amp; langganan › Langganan; di iPhone, Pengaturan › namamu › Langganan. Setelah membatalkan, kamu tetap dapat menggunakan Premium sampai akhir periode yang sudah kamu bayar. <strong>Menghapus Aplikasi atau menghapus akunmu tidak membatalkan langganan.</strong></p>
-<p>6.4. <strong>Saat Premium berakhir.</strong> Catatan di ponselmu tetap ada dan fitur gratis tetap berfungsi; hanya fitur yang bergantung pada server yang tidak dapat digunakan.</p>
-<p>6.5. <strong>Pengembalian dana.</strong> Karena pembayaran diterima oleh toko, permintaan pengembalian dana juga diproses melalui toko tempat kamu membeli, sesuai kebijakan pengembalian dana toko tersebut: Google Play di Android, Apple di iPhone. Hak-hakmu sebagai konsumen menurut undang-undang (termasuk hak pembatalan yang dijamin undang-undang bagi pengguna di Uni Eropa) tetap dilindungi.</p>
-<p>6.6. <strong>Perubahan harga.</strong> Kami dapat mengubah harga langganan. Harga baru diberitahukan kepadamu terlebih dahulu sesuai aturan toko dan berlaku mulai perpanjangan berikutnya; jika toko meminta persetujuanmu dan kamu tidak memberikannya, langganan tidak diperpanjang.</p>
-<p>6.7. <strong>Masa uji coba tertutup.</strong> Selama masa uji coba tertutup sebelum Aplikasi dirilis untuk umum, Premium ditawarkan secara gratis. Masa uji coba telah berakhir dengan dirilisnya Aplikasi untuk umum, dan penggunaan gratis ini pun berakhir dengan sendirinya bersamanya; tidak ada pembayaran yang dimulai tanpa sepengetahuanmu.</p>
-
-<h2 id="content">7. Konten pengguna dan perilaku</h2>
-<p>7.1. Konten yang kamu masukkan ke Aplikasi (catatanmu, resepmu, foto progresmu, serta gerakanmu sendiri beserta foto dan videonya) adalah milikmu. Kamu hanya memberi kami izin untuk menyimpan, memproses, dan menampilkan konten ini di dalam Aplikasi sejauh yang diperlukan agar Aplikasi dapat berfungsi.</p>
-<p>7.2. Kamu bertanggung jawab atas konten yang kamu tulis. Kami tidak menoleransi konten yang tidak pantas maupun penyalahgunaan. Kamu tidak boleh menulis atau membagikan konten yang memuat:</p>
+<h2 id="hesap">4. Akunmu</h2>
+<p>Kamu tidak memerlukan akun untuk memakai aplikasi. Akun diperlukan untuk membeli Premium dan untuk cadangan cloud. Kamu membuatnya dengan akun Google-mu atau, di iPhone, dengan Akun Apple-mu, tanpa biaya. Tidak ada kata sandi In1, jadi jagalah akun Google atau Apple yang kamu pakai untuk masuk.</p>
+<p>Satu akun dapat dibuka di satu ponsel dan satu perangkat layar besar (misalnya tablet Android) pada saat yang sama. iPad menjalankan versi iPhone dan dihitung sebagai ponsel. Jika kamu masuk di perangkat lain yang sejenis, kamu akan dikeluarkan dari perangkat sebelumnya ketika aplikasi dibuka lagi di sana. Catatan di perangkat itu tetap ada, tetapi pencadangan otomatisnya berhenti sampai kamu masuk lagi.</p>
+<p>Jika usiamu di bawah 18 tahun, mohon pakai aplikasi, buat akun, dan beli Premium hanya dengan izin orang tua atau walimu.</p>
+<p><strong>Data pribadi dalam perjanjian ini.</strong> Agar perjanjian ini dapat dijalankan, kami memproses data pribadimu sebagai berikut:</p>
 <ul>
-  <li>penghinaan, pelecehan, ancaman, ujaran kebencian, atau diskriminasi;</li>
-  <li>konten cabul atau mengandung kekerasan;</li>
-  <li>klaim kesehatan yang menyesatkan, janji menyembuhkan penyakit, atau rekomendasi obat maupun produk medis;</li>
-  <li>data pribadi orang lain atau kekayaan intelektual milik orang lain;</li>
-  <li>iklan, pesan yang tidak diinginkan, atau konten apa pun yang melanggar hukum.</li>
+  <li>Tujuan: membuat dan menjalankan akunmu, menjaga agar kamu tetap masuk, membuat notifikasi berfungsi, memeriksa versi aplikasi, memeriksa pembelianmu, mengaktifkan Premium, dan menjawab pertanyaanmu tentang semua itu. Datanya adalah alamat email dan ID pengguna, riwayat masuk, data teknis dan token notifikasi, serta catatan pembelian.</li>
+  <li>Hubungannya dengan perjanjian: data ini diperlukan untuk menyediakan akun dan Premium yang dijelaskan di bagian <a href="#premium">5</a>. Tanpa data ini, akun tidak dapat dibuat dan Premium tidak dapat diaktifkan; semua yang ada di ponselmu tetap berfungsi.</li>
+  <li>Pihak yang terlibat: kamu, kami, dan perusahaan yang disebutkan dalam <a href="./#paylasim">Kebijakan Privasi</a>. Data ini disimpan dan diproses di luar Indonesia; risikonya bagi pelindungan hakmu dan cara kami menguranginya <a href="./#yurt-disi">dijelaskan di sana</a>.</li>
+  <li>Kewajiban dan jaminan kami: kami wajib memproses data ini menurut peraturan Pelindungan Data Pribadi yang berlaku dan memenuhi <a href="./#haklar">hak-hakmu sebagai Subjek Data Pribadi</a>.</li>
 </ul>
-<p>7.3. Kami dapat menghapus konten yang melanggar aturan ini tanpa pemberitahuan sebelumnya, serta membatasi atau menutup akun yang melanggar. Kamu dapat mengirim aduanmu ke alamat email di <a href="#contact">bagian 15</a>; kami meninjaunya paling lambat dalam 24 jam.</p>
+<p>Menerima ketentuan ini tidak berarti kamu menyetujui pemrosesan data kesehatan. Untuk cadangan cloud, aplikasi selalu meminta persetujuan eksplisit tersendiri.</p>
 
-<h2 id="ip">8. Kekayaan intelektual</h2>
-<p>8.1. Aplikasi, termasuk perangkat lunaknya, desainnya, nama dan logo In1, gambar dan video gerakan, teks, serta kompilasi pustaka makanan, adalah milik Platform atau pemberi lisensinya. Ketentuan ini tidak memberimu hak apa pun selain hak penggunaan di 3.1.</p>
-<p>8.2. Nilai gizi dihimpun dari sumber data resmi yang terbuka untuk umum; sumber dan lisensinya tercantum di halaman “Sumber data” di Aplikasi.</p>
+<h2 id="premium">5. Yang gratis dan tambahan dari Premium</h2>
+<p><strong>Gratis:</strong> semua yang berjalan di ponselmu, termasuk catatan latihan dan nutrisi, templat, resep, rencana makan, siklus, ukuran tubuh, riwayat, dan program yang disiapkan aplikasi. Kami tidak membatasi jumlah yang kamu simpan; hanya ada beberapa batas teknis (misalnya, satu siklus paling lama 52 minggu).</p>
+<p><strong>Premium:</strong> cadangan cloud, pemulihan dari cloud, pemindahan catatan ke ponsel lain, dan sinkronisasi catatan di dua perangkat dengan akun yang sama. Cadangan dapat menampung hingga 15.000 catatan atau 20 MB per akun, jauh melebihi kebutuhan pemakaian biasa; aplikasi memberitahumu jika batas ini tercapai.</p>
+<p>Ada dua paket, bulanan dan tahunan. Keduanya membuka fitur yang sama. Premium tertaut ke akun In1 yang kamu pakai saat membelinya: dengan akun itu, Premium berfungsi di Android dan iPhone, dari toko mana pun kamu membelinya, tetapi tidak dengan akun In1 lain.</p>
+<p><strong>Yang tidak ada di dalam cadangan:</strong> foto perkembangan dan gerakan yang kamu buat sendiri beserta foto dan videonya. Jika ponselmu hilang atau aplikasi terhapus, catatanmu yang lain hanya dapat dipulihkan jika kamu sudah membuat cadangan, masuk dengan akun yang sama, dan memiliki Premium pada saat itu. Simpan sendiri salinan foto yang penting bagimu.</p>
 
-<h2 id="availability">9. Kelangsungan layanan</h2>
-<p>9.1. Kami terus mengembangkan Aplikasi; kami dapat menambah, mengubah, atau menghapus fitur. Jika kami menghapus fitur berbayar, kami akan mengumumkannya terlebih dahulu di dalam Aplikasi.</p>
-<p>9.2. Fitur yang bergantung pada server dapat untuk sementara tidak tersedia karena pemeliharaan, kerusakan, atau gangguan pada penyedia infrastruktur kami. Fitur yang berjalan di ponselmu tetap berfungsi tanpa internet.</p>
-<p>9.3. Catatan di ponselmu hanya disimpan di ponsel itu. Jika ponselmu hilang atau rusak, atau Aplikasi dihapus, kamu hanya dapat memulihkan catatan tersebut jika kamu telah membuat cadangan cloud. Foto progres tidak masuk ke cadangan cloud; foto itu hilang bersama ponselmu.</p>
+<h2 id="abonelik">6. Membeli, memperpanjang, dan membatalkan Premium</h2>
+<p><strong>Penjual dan pembayaran.</strong> Di Google Play, kamu membeli Premium dari kami, dan Google menerima pembayarannya untuk kami. Di App Store, kamu membelinya dari Apple Distribution International Ltd. (Irlandia). Siapa pun penjualnya, kamilah yang menyediakan layanannya, dan hakmu terhadap kami menurut ketentuan ini tetap berlaku. Sebelum kamu mengonfirmasi, toko menampilkan harga, periode, dan perpanjangannya. Toko kemudian menerima pembayaran dan mengirimkan konfirmasinya kepadamu. Data kartumu tidak pernah sampai kepada kami.</p>
+<p><strong>Perpanjangan.</strong> Premium diperpanjang otomatis untuk satu bulan atau satu tahun berikutnya, sesuai paketmu, dan ditagih oleh toko sampai kamu membatalkannya.</p>
+<p><strong>Pembatalan.</strong> Kamu dapat membatalkan kapan saja di toko tempat kamu membeli Premium:</p>
+<ul>
+  <li>Android: Google Play › Pembayaran &amp; langganan › Langganan (<a href="https://support.google.com/googleplay/answer/7018481">bantuan</a>)</li>
+  <li>iPhone: Pengaturan › namamu › Langganan (<a href="https://support.apple.com/118428">bantuan</a>)</li>
+</ul>
+<p>Agar tidak ditagih lagi, batalkan sebelum tanggal perpanjangan. Di App Store, lakukan setidaknya satu hari sebelumnya, karena Apple dapat menagih hingga 24 jam sebelum periode baru dimulai. Di Google Play, lakukan setidaknya dua hari sebelumnya, karena Google dapat menagih hingga 48 jam sebelum periode baru dimulai. Setelah membatalkan, kamu tetap memiliki Premium sampai akhir periode yang sudah kamu bayar. <strong>Menghapus aplikasi atau akun In1-mu tidak membatalkan langganan.</strong></p>
+<p><strong>Mengganti paket.</strong> Kamu dapat beralih antara paket bulanan dan tahunan di aplikasi, pada ponsel yang memakai toko tempat kamu membelinya. Toko menentukan kapan perubahan itu berlaku.</p>
+<p><strong>Saat Premium berakhir,</strong> atau saat pembayaran perpanjangan gagal dan masa tenggang dari toko sudah habis, catatan di ponselmu tetap ada dan semua yang gratis tetap berfungsi. Pencadangan otomatis berhenti, dan cadangan tidak dapat diunduh lagi di aplikasi. Cadangan itu tidak dihapus: kamu dapat menghapusnya kapan saja, berlangganan lagi, atau meminta salinannya kepada kami tanpa biaya.</p>
 
-<h2 id="liability">10. Batasan tanggung jawab</h2>
-<p>10.1. Aplikasi disediakan “sebagaimana adanya”. Kami tidak menjamin bahwa Aplikasi akan berjalan tanpa gangguan atau tanpa kesalahan, atau bahwa kamu akan mencapai hasil tertentu (berat badan, performa, kesehatan).</p>
-<p>10.2. Kami tidak bertanggung jawab atas kerugian yang timbul karena kamu menjalankan program dan rencana di Aplikasi, maupun karena komunikasi dan pembayaran di luar Aplikasi.</p>
-<p>10.3. Jika kami menyebabkan kerugian yang timbul dari ketentuan ini, jumlah tertinggi yang akan kami bayar adalah biaya langganan yang kamu bayarkan kepada kami dalam dua belas bulan sebelum tanggal terjadinya kerugian; jika kamu tidak pernah melakukan pembayaran, jumlah ini nol. Kerugian tidak langsung, seperti kehilangan keuntungan dan kehilangan data, tidak termasuk dalam cakupan ini.</p>
-<p>10.4. Batasan di atas tidak berlaku jika kami menimbulkan kerugian dengan sengaja atau karena kelalaian berat, untuk kerugian terhadap nyawa dan kesehatan, dan dalam hal-hal lain yang pembatasannya tidak diizinkan oleh undang-undang. Hak-hakmu sebagai konsumen menurut undang-undang tetap dilindungi.</p>
+<h2 id="cayma">7. Pembatalan pembelian dan pengembalian dana</h2>
+<p>Jika Premium tidak sesuai dengan yang dijanjikan, tidak berfungsi, atau memiliki cacat tersembunyi, kamu dapat membatalkan pembelian dan meminta dananya dikembalikan. Untuk itu, Pasal 69 Peraturan Pemerintah (PP) Nomor 80 Tahun 2019 memberimu waktu sekurang-kurangnya 2 hari kerja sejak layanan diterima. Hakmu yang lain menurut Undang-Undang Perlindungan Konsumen tetap berlaku setelah waktu itu.</p>
+<p>Ajukan permintaan ke toko tempat kamu membeli Premium:</p>
+<ul>
+  <li>Google Play: melalui <a href="https://support.google.com/googleplay/answer/15574897">halaman pengembalian dana</a> dalam 48 jam pertama. Setelah itu, tulislah langsung kepada kami, karena di Google Play kamilah penjualnya.</li>
+  <li>App Store: melalui <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, karena Apple yang menjual dan menerima pembayarannya.</li>
+</ul>
+<p>Kamu juga dapat menulis kepada kami kapan saja, terutama jika toko menolak permintaanmu. Kebijakan pengembalian dana toko tidak mengurangi hak yang diberikan undang-undang kepadamu. Jika kamu mengakhiri langganan dengan menulis kepada kami, batalkan juga langganannya di toko agar tidak ditagih lagi.</p>
+<p>Jika toko mengembalikan pembayaran dan mengakhiri langganan, Premium langsung berhenti; catatan di ponselmu dan cadanganmu tidak dihapus.</p>
 
-<h2 id="termination">11. Pengakhiran</h2>
-<p>11.1. Kamu dapat berhenti menggunakan Aplikasi kapan saja. Kamu dapat menghapus akunmu dari dalam Aplikasi (Menu › Profil › Hapus akun saya) atau memintanya dihapus melalui email; rincian data yang dihapus ada di bagian 11 Kebijakan Privasi. Jangan lupa membatalkan langgananmu secara terpisah di toko (6.3).</p>
-<p>11.2. Jika kamu melanggar ketentuan ini, kami dapat membatasi atau menutup akunmu. Untuk pelanggaran yang tidak berat, kami akan memperingatkanmu terlebih dahulu.</p>
+<h2 id="fiyat">8. Perubahan harga</h2>
+<p>Kami dapat mengubah harga hanya karena alasan berikut: biaya server dan hosting yang naik atau turun, biaya toko, pajak, nilai tukar, kewajiban hukum baru, atau fitur Premium yang bertambah. Periode yang sudah kamu bayar tidak pernah menjadi lebih mahal. Toko memberitahumu sebelum harga baru berlaku, dan kamu dapat membatalkan tanpa biaya sebelum harga itu berlaku.</p>
+<p>Google Play memberitahumu paling lambat 30 hari sebelum perpanjangan pertama dengan harga baru. App Store memberitahumu paling lambat 27 hari sebelumnya untuk paket bulanan dan 30 hari sebelumnya untuk paket tahunan. Jika undang-undang atau aturan toko memerlukan persetujuanmu, harga baru hanya berlaku jika kamu setuju. Jika kamu tidak setuju, langganan berakhir pada akhir periode yang sudah kamu bayar.</p>
 
-<h2 id="apple">12. Ketentuan Apple untuk pengguna iPhone</h2>
-<p>Jika kamu mengunduh Aplikasi dari App Store, hal-hal berikut juga berlaku:</p>
-<p>12.1. Ketentuan ini dibuat antara kamu dan Platform, bukan dengan Apple Inc. (“Apple”). Yang bertanggung jawab atas Aplikasi dan kontennya hanyalah Platform, bukan Apple.</p>
-<p>12.2. Hak penggunaanmu terbatas pada penggunaan di produk bermerek Apple yang kamu miliki atau kendalikan, sesuai dengan Aturan Penggunaan dalam Syarat dan Ketentuan Layanan Media Apple (Apple Media Services Terms and Conditions); namun, Aplikasi juga dapat diakses dan digunakan oleh akun lain yang terkait dengan pembeli melalui Keluarga Berbagi atau pembelian dalam jumlah besar (pengecualian ini berlaku untuk Aplikasi itu sendiri; pembelian dalam Aplikasi tidak dibagikan melalui Keluarga Berbagi).</p>
-<p>12.3. Pemeliharaan dan dukungan Aplikasi merupakan tanggung jawab Platform semata; Apple sama sekali tidak berkewajiban menyediakan layanan pemeliharaan dan dukungan apa pun untuk Aplikasi.</p>
-<p>12.4. Jika Aplikasi tidak memenuhi jaminan apa pun yang berlaku, kamu dapat memberi tahu Apple, dan Apple akan mengembalikan harga pembelian yang telah kamu bayar untuk Aplikasi, jika ada. Sejauh diizinkan seluas-luasnya oleh undang-undang, Apple sama sekali tidak memiliki kewajiban jaminan lain terkait Aplikasi; semua klaim, kerugian, kewajiban, ganti rugi, biaya, dan pengeluaran lain yang timbul karena tidak dipenuhinya jaminan apa pun merupakan tanggung jawab Platform semata.</p>
-<p>12.5. Yang bertanggung jawab untuk menangani klaim apa pun dari kamu atau pihak ketiga yang berkaitan dengan Aplikasi atau kepemilikan dan penggunaanmu atas Aplikasi adalah Platform, bukan Apple; klaim tersebut mencakup, tetapi tidak terbatas pada: (i) klaim tanggung jawab produk; (ii) klaim bahwa Aplikasi tidak memenuhi persyaratan hukum atau peraturan yang berlaku; dan (iii) klaim yang timbul dari peraturan perundang-undangan perlindungan konsumen, privasi, atau sejenisnya.</p>
-<p>12.6. Jika pihak ketiga mengklaim bahwa Aplikasi atau kepemilikan dan penggunaanmu atas Aplikasi melanggar hak kekayaan intelektualnya, penyelidikan, pembelaan, penyelesaian damai, dan penuntasan klaim tersebut merupakan tanggung jawab Platform semata, bukan Apple.</p>
-<p>12.7. Kamu menyatakan dan menjamin bahwa kamu tidak berada di negara yang dikenai embargo oleh pemerintah AS atau yang ditetapkan pemerintah AS sebagai “negara pendukung terorisme”, dan bahwa kamu tidak tercantum dalam daftar pihak yang dilarang atau dibatasi milik pemerintah AS.</p>
-<p>12.8. Saat menggunakan Aplikasi, kamu harus mematuhi ketentuan akun Apple-mu dan ketentuan layanan pihak ketiga lain yang kamu gunakan.</p>
-<p>12.9. Apple dan anak perusahaan Apple adalah pihak ketiga penerima manfaat dari ketentuan ini; saat kamu menerima ketentuan ini, Apple memperoleh hak (dan dianggap telah menerima hak tersebut) untuk menegakkannya terhadapmu sebagai pihak ketiga penerima manfaat.</p>
+<h2 id="icerik">9. Kontenmu dan penggunaan yang wajar</h2>
+<p>Apa yang kamu masukkan ke aplikasi adalah milikmu. Kami menyimpan dan memprosesnya hanya agar aplikasi dapat bekerja untukmu. Saat ini, pengguna tidak dapat melihat konten pengguna lain.</p>
+<p>Mohon jangan menyimpan atau mengirim konten yang melanggar hukum, menghina, mengancam, atau menyebarkan kebencian. Jangan pula menyimpan atau mengirim klaim kesehatan yang menyesatkan, data pribadi orang lain, atau karya milik orang lain. Jika menurutmu ada sesuatu yang berkaitan dengan In1 yang melanggar hukum, tulislah ke <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> dan jelaskan apa yang kamu temukan, di mana, dan mengapa menurutmu itu melanggar hukum. Setiap laporan diperiksa oleh manusia dan dijawab lewat email.</p>
 
-<h2 id="changes">13. Perubahan</h2>
-<p>13.1. Kami dapat mengubah ketentuan ini. Setiap kali ada perubahan, tanggal dan nomor versi di bagian atas ikut berubah. Perubahan penting yang memengaruhi hak atau pembayaranmu akan kami umumkan di dalam Aplikasi sebelum mulai berlaku.</p>
-<p>13.2. Jika kamu tetap menggunakan Aplikasi setelah perubahan, berarti kamu menerima versi baru. Jika kamu tidak menerimanya, kamu dapat berhenti menggunakan Aplikasi dan meminta penghapusan akunmu.</p>
+<h2 id="fikri">10. Hak kami dan sumber data</h2>
+<p>Aplikasi, perangkat lunaknya, desain, nama, logo, gambar dan video gerakan, teks, serta pustaka makanan adalah milik kami atau milik pihak yang memberikan lisensinya kepada kami. Kamu hanya menerima hak pakai yang dijelaskan di bagian <a href="#kullanim">3</a>.</p>
+<p>Nilai gizi berasal dari tabel komposisi pangan resmi yang terbuka untuk umum; sebagian dikonversi atau dihitung ulang agar semua makanan mengikuti aturan yang sama. Sumbernya, dan lisensinya jika sumber itu menyebutkannya, tercantum di Menu › Privasi dan informasi hukum › Sumber data.</p>
 
-<h2 id="law">14. Hukum yang berlaku</h2>
-<p>14.1. Ketentuan ini tunduk pada hukum Turki.</p>
-<p>14.2. Untuk sengketa, yang berwenang adalah pengadilan dan kantor eksekusi di tempat domisili Platform. Hakmu sebagai konsumen untuk mengajukan permohonan kepada komite arbitrase konsumen dan pengadilan konsumen tetap dilindungi. Jika kamu tinggal di luar Turki, ketentuan perlindungan konsumen di negara tempat tinggalmu yang tidak dapat dikesampingkan melalui perjanjian juga berlaku bagimu.</p>
-<p>14.3. Jika salah satu ketentuan dinyatakan tidak sah, hal itu tidak memengaruhi ketentuan lainnya.</p>
+<h2 id="hizmet">11. Ketersediaan dan perubahan aplikasi</h2>
+<p>Yang berjalan di ponselmu berfungsi tanpa internet. Fitur yang menggunakan server kami dapat tidak tersedia untuk sementara karena pemeliharaan, kerusakan, atau gangguan pada penyedia layanan kami. Kami terus mengembangkan aplikasi dan dapat menambah atau mengubah fitur.</p>
+<p>Fitur berbayar hanya kami ubah atau hapus karena alasan yang kuat (keamanan, penyalahgunaan, kewajiban hukum, atau perubahan di Apple, Google, atau penyedia hosting kami), dan kami memberitahumu lebih dulu. Perubahan yang mengurangi manfaat Premium baru berlaku setelah periode yang sudah kamu bayar berakhir, kecuali jika alasan itu tidak memungkinkan kami menunggu. Dalam hal itu, kamu dapat mengakhiri langganan tanpa biaya dan mendapatkan kembali pembayaran untuk bagian yang tidak dapat kamu gunakan, melalui toko atau langsung dari kami. Hakmu yang lain menurut Undang-Undang Perlindungan Konsumen tetap berlaku.</p>
 
-<h2 id="contact">15. Kontak</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (orang perseorangan)<br>Email: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Alamat pos: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>Kamu dapat menulis ke alamat-alamat ini untuk setiap pertanyaan, permintaan dukungan, dan aduan terkait Aplikasi.</p>
+<h2 id="sorumluluk">12. Jika terjadi masalah: hakmu dan tanggung jawab kami</h2>
+<p><strong>Hakmu.</strong> Premium harus berfungsi seperti yang dijelaskan dalam ketentuan ini. Jika tidak, kamu berhak atas kompensasi, ganti rugi, atau penggantian menurut Pasal 4 huruf h Undang-Undang Nomor 8 Tahun 1999 tentang Perlindungan Konsumen (UU Perlindungan Konsumen). Ganti rugi dapat berupa pengembalian uang atau penggantian dengan layanan yang sejenis atau setara nilainya (Pasal 19). Tulislah kepada kami apa yang tidak berfungsi agar kami dapat memperbaikinya.</p>
+<p><strong>Tanggung jawab kami.</strong> Kami bertanggung jawab atas kerugian yang kamu alami akibat aplikasi atau Premium, sesuai dengan Pasal 19 UU Perlindungan Konsumen dan Pasal 68 PP Nomor 80 Tahun 2019. Ini juga berlaku untuk bagian aplikasi yang gratis. Pengecualiannya adalah jika kami dapat membuktikan bahwa kerugian itu terjadi karena kesalahanmu sendiri. Kewajiban untuk membuktikannya ada pada kami, bukan padamu.</p>
+
+<h2 id="sona-erme">13. Mengakhiri perjanjian</h2>
+<p>Kamu dapat berhenti memakai aplikasi kapan saja dan menghapus akunmu di Menu › Profil › Hapus akun saya atau lewat email (<a href="./#hesap-silme">Kebijakan Privasi</a>). Jika langgananmu masih berjalan, batalkan juga di toko.</p>
+<p>Kami dapat membatasi atau menutup akun hanya jika terjadi pelanggaran berat atau berulang terhadap ketentuan ini. Kami memperingatkanmu lebih dulu, kecuali jika tidak wajar bagi kami untuk menunggu, dan menjelaskan alasannya lewat email; kamu dapat mengajukan keberatan dengan membalas email itu. Kamu boleh meminta salinan cadanganmu. Jika kami mengakhiri Premium lebih awal, kamu mendapatkan kembali pembayaran untuk waktu yang belum terpakai.</p>
+<p>Kami juga dapat berhenti menawarkan Premium atau seluruh aplikasi, misalnya jika kami tidak dapat lagi menjalankannya. Dalam hal itu, kami memberitahumu paling lambat dua bulan sebelumnya, dan kamu mendapatkan kembali pembayaran untuk waktu yang belum terpakai, melalui toko atau langsung dari kami. Sampai hari penghentian itu, kamu dapat meminta salinan cadanganmu.</p>
+
+<h2 id="apple">14. Ketentuan tambahan untuk pengguna iPhone</h2>
+<p>Jika kamu mengunduh aplikasi dari App Store:</p>
+<ol>
+  <li>Ketentuan ini dibuat antara kamu dan kami, bukan dengan Apple Inc. (“Apple”). Kami, bukan Apple, bertanggung jawab sepenuhnya atas aplikasi dan kontennya.</li>
+  <li>Lisensimu terbatas pada penggunaan aplikasi di produk bermerek Apple yang kamu miliki atau kendalikan, sebagaimana diizinkan oleh Aturan Penggunaan dalam Syarat dan Ketentuan Layanan Media Apple. Akun lain yang terkait dengan pembeli juga dapat memakai aplikasi melalui Keluarga Berbagi, pembelian volume, atau Kontak Pewaris (Legacy Contacts). Pembelian di dalam aplikasi tidak dibagikan melalui Keluarga Berbagi.</li>
+  <li>Hanya kami yang bertanggung jawab atas pemeliharaan dan dukungan aplikasi. Apple tidak berkewajiban menyediakannya.</li>
+  <li>Jika aplikasi tidak memenuhi jaminan yang berlaku, kamu dapat memberi tahu Apple, dan Apple akan mengembalikan harga pembelian aplikasi, jika ada. Sejauh maksimum yang diizinkan oleh hukum yang berlaku, Apple tidak memiliki kewajiban jaminan lain atas aplikasi. Klaim, kerugian, tanggung jawab, ganti rugi, biaya, atau pengeluaran lain yang timbul karena jaminan tidak dipenuhi merupakan tanggung jawab kami.</li>
+  <li>Kami, bukan Apple, bertanggung jawab menangani klaim darimu atau dari pihak ketiga yang berkaitan dengan aplikasi atau dengan kepemilikan dan penggunaanmu atas aplikasi, termasuk klaim tanggung jawab produk, klaim bahwa aplikasi tidak memenuhi persyaratan hukum atau peraturan, dan klaim berdasarkan peraturan perlindungan konsumen, privasi, atau peraturan serupa.</li>
+  <li>Jika pihak ketiga menyatakan bahwa aplikasi atau kepemilikan dan penggunaanmu atas aplikasi melanggar hak kekayaan intelektualnya, kami, bukan Apple, bertanggung jawab sepenuhnya atas penyelidikan, pembelaan, penyelesaian, dan penuntasan klaim itu.</li>
+  <li>Kamu menyatakan dan menjamin bahwa kamu tidak berada di negara yang dikenai embargo oleh Pemerintah Amerika Serikat atau yang ditetapkan Pemerintah Amerika Serikat sebagai negara “pendukung terorisme”, dan bahwa kamu tidak tercantum dalam daftar pihak yang dilarang atau dibatasi oleh Pemerintah Amerika Serikat.</li>
+  <li>Saat memakai aplikasi, kamu harus mematuhi ketentuan pihak ketiga yang berlaku bagimu, misalnya ketentuan operator selulermu.</li>
+  <li>Apple dan anak perusahaannya adalah pihak ketiga penerima manfaat dari ketentuan ini. Setelah kamu menerima ketentuan ini, Apple berhak (dan dianggap telah menerima hak itu) untuk menegakkannya terhadapmu sebagai pihak ketiga penerima manfaat.</li>
+</ol>
+
+<h2 id="degisiklik">15. Perubahan ketentuan ini</h2>
+<p>Jika kami mengubah ketentuan ini, kami memberitahumu sebelum perubahan berlaku, melalui pembaruan aplikasi yang menampilkan perubahan itu atau lewat email ke alamat akunmu. Tanggal dan versi di bagian atas halaman ini juga berubah.</p>
+<p>Perubahan tidak berlaku untuk periode Premium yang sudah kamu bayar. Perubahan yang mengurangi hakmu atau menambah kewajibanmu hanya mengikatmu jika kamu menyetujuinya secara tegas; tetap memakai aplikasi tidak dianggap sebagai persetujuan. Jika kamu tidak setuju, versi sebelumnya tetap berlaku bagimu, dan kamu juga dapat mengakhiri perjanjian. Jika kami tidak dapat terus menyediakan Premium menurut versi sebelumnya, kami juga dapat mengakhiri perjanjian dengan pemberitahuan dalam waktu yang wajar. Dalam kedua keadaan itu, kamu mendapatkan kembali pembayaran untuk waktu yang belum terpakai, melalui toko atau langsung dari kami.</p>
+
+<h2 id="hukuk">16. Hukum, pengaduan, dan sengketa</h2>
+<p><strong>Hukum yang berlaku.</strong> Bagi pengguna di Indonesia, ketentuan ini tunduk pada hukum Indonesia (Pasal 18A Undang-Undang Informasi dan Transaksi Elektronik, sebagaimana diubah dengan UU Nomor 1 Tahun 2024). Jika kamu tinggal di negara lain, yang berlaku adalah hukum negara tempat tinggalmu, dan kamu dapat mengajukan perkara ke pengadilan di sana.</p>
+<p><strong>Pengaduan kepada kami.</strong> Kirim email ke <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> dan jelaskan apa yang terjadi, kapan, serta di perangkat dan toko mana. Ali Emre CİNEMRE memeriksa sendiri setiap pengaduan, bertanya kepadamu jika ada yang belum jelas, dan memberitahumu hasilnya lewat email paling lambat 30 hari setelah pengaduanmu kami terima. Batas ini tidak menunda atau mengurangi hakmu atas ganti rugi menurut Pasal 19 UU Perlindungan Konsumen.</p>
+<p><strong>Pengaduan ke instansi pemerintah.</strong> Kamu tidak harus menulis kepada kami lebih dulu. Kamu dapat mengadu kepada <a href="https://simpktn.kemendag.go.id/">Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga</a>, Kementerian Perdagangan.</p>
+<p><strong>Sengketa.</strong> Ketentuan ini tidak menetapkan pengadilan tertentu. Ketentuan ini juga tidak membatasi hakmu menurut undang-undang untuk mengajukan sengketa ke Badan Penyelesaian Sengketa Konsumen (BPSK) atau ke peradilan umum, termasuk di tempat kedudukanmu (Pasal 23 dan Pasal 45 UU Perlindungan Konsumen, Pasal 75 PP Nomor 80 Tahun 2019). Penyelesaian di luar pengadilan bersifat sukarela bagi kedua pihak.</p>
+<p>Jika salah satu ketentuan tidak sah, ketentuan lainnya tetap berlaku.</p>
+
+<h2 id="iletisim">17. Kontak</h2>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (orang perseorangan, bukan perusahaan)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>Email: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
 
 </body>
 </html>
