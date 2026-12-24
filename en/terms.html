@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,140 +57,244 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları'nın İngilizcesi (28 Ekim 2026). Türkçe asıl ../kosullar.html; ikisi
-     birlikte değişir, madde numaraları aynı kalır. 14 December 2026 (Version 10): wording aligned with the Turkish text where the translation review found differences (the Turkish text prevails). Same day (before publishing): sections 12.2, 12.4, 12.5 and 12.7 (Apple's minimum terms) corrected after the translation review. Same day (before publishing; Ali Emre: "let's add my postal address too"): 4.3 aligned with the device rule in the code (one phone plus one large-screen device, CihazSinifi.kt), 6.7 moved to the past tense like privacy 3.7, and a postal address added to section 15 (the sentence in section 15 now says "these addresses"; the 24-hour review promise in 7.3 stays tied to the e-mail address only, as before). -->
 <h1>In1 - Terms of Use</h1>
-<p class="meta">Last updated: 14 December 2026 · Version 10 · <a href="../kosullar.html">Türkçe</a></p>
-<p class="en">This is a translation of the Turkish original, provided for convenience. If the two texts differ, the <a href="../kosullar.html">Turkish text</a> prevails.</p>
+<p class="meta">Effective date: 24 December 2026 · Version 11</p>
 <p class="diller"><a href="../kosullar.html" lang="tr" hreflang="tr">Türkçe</a> · <strong lang="en">English</strong> · <a href="../de/terms.html" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="../es/terms.html" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/terms.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="../ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/terms.html" lang="ro" hreflang="ro">Română</a> · <a href="../pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/terms.html" lang="bg" hreflang="bg">Български</a> · <a href="../cs/terms.html" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/terms.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/terms.html" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/terms.html" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/terms.html" lang="id" hreflang="id">Bahasa Indonesia</a></p>
+<p class="en">This page is written for readers in the United Kingdom, Ireland, the United States, Canada, Australia, New Zealand and every other country whose language has no page of its own here; if your language has one, you can choose it above, and the core promises on this page apply to everyone.</p>
 
 <nav>
 <strong>Contents</strong>
 <ul>
-  <li><a href="#summary">Summary</a></li>
-  <li><a href="#parties">1. Parties and acceptance</a></li>
-  <li><a href="#nature">2. What the App is and is not</a></li>
-  <li><a href="#licence">3. Right to use</a></li>
-  <li><a href="#account">4. Account and age</a></li>
-  <li><a href="#free">5. What is free, and Premium</a></li>
-  <li><a href="#subscriptions">6. Subscriptions and purchases</a></li>
-  <li><a href="#content">7. User content and conduct</a></li>
-  <li><a href="#ip">8. Intellectual property</a></li>
-  <li><a href="#availability">9. Availability of the service</a></li>
-  <li><a href="#liability">10. Limitation of liability</a></li>
-  <li><a href="#termination">11. Termination</a></li>
-  <li><a href="#apple">12. Apple terms for iPhone users</a></li>
-  <li><a href="#changes">13. Changes</a></li>
-  <li><a href="#law">14. Governing law</a></li>
-  <li><a href="#contact">15. Contact</a></li>
+  <li><a href="#ozet">In short</a></li>
+  <li><a href="#taraflar">1. Who we are and when these terms apply</a></li>
+  <li><a href="#saglik">2. In1 is not a medical device</a></li>
+  <li><a href="#kullanim">3. Using the app</a></li>
+  <li><a href="#hesap">4. Your account</a></li>
+  <li><a href="#premium">5. What is free and what Premium adds</a></li>
+  <li><a href="#abonelik">6. Buying, renewing and cancelling Premium</a></li>
+  <li><a href="#cayma">7. Withdrawal and refunds</a></li>
+  <li><a href="#fiyat">8. Price changes</a></li>
+  <li><a href="#icerik">9. Your content and fair use</a></li>
+  <li><a href="#fikri">10. Our rights and data sources</a></li>
+  <li><a href="#hizmet">11. Availability and changes to the app</a></li>
+  <li><a href="#sorumluluk">12. If something goes wrong: your rights and our liability</a></li>
+  <li><a href="#sona-erme">13. Ending the agreement</a></li>
+  <li><a href="#apple">14. Additional terms for iPhone users</a></li>
+  <li><a href="#degisiklik">15. Changes to these terms</a></li>
+  <li><a href="#hukuk">16. Law, courts and disputes</a></li>
+  <li><a href="#ulkeler">17. What is different in your country</a></li>
+  <li><a href="#iletisim">18. Contact</a></li>
 </ul>
 </nav>
 
-<h2 id="summary">Summary</h2>
+<h2 id="ozet">In short</h2>
 <ul>
-  <li><strong>Everything that runs on your phone is free and unlimited.</strong> Only features that use our server are paid: cloud backup and moving to another phone.</li>
-  <li><strong>In1 is not a medical device</strong> and does not give medical advice.</li>
-  <li><strong>Subscriptions are bought through Google Play or the App Store</strong>, renew automatically and are cancelled in that same store. Deleting your account does not cancel your subscription.</li>
-  <li>Your personal data is governed by our <a href="./">Privacy Policy</a>.</li>
+  <li>Everything that runs on your phone is free. Only cloud backup, which uses our server, is paid (Premium).</li>
+  <li>In1 is not a medical device and gives no medical advice.</li>
+  <li>You buy and cancel Premium in Google Play or the App Store. It renews until you cancel. Deleting the app or your account does not cancel it.</li>
+  <li>The <a href="./">Privacy Policy</a> explains how we handle your data.</li>
 </ul>
 
-<h2 id="parties">1. Parties and acceptance</h2>
-<p>1.1. These terms govern the relationship between you ("User"), who use the In1 app ("App"), and Ali Emre CİNEMRE, who develops and operates the App ("Platform", "we", "us"). The Platform's contact details are in <a href="#contact">section 15</a>.</p>
-<p>1.2. By downloading or using the App you accept these terms. If you do not accept them, do not use the App.</p>
-<p>1.3. How your personal data is processed is described in a separate document, the <a href="./">Privacy Policy and Privacy Notice</a>.</p>
+<h2 id="taraflar">1. Who we are and when these terms apply</h2>
+<p>In1 (the “app”) is developed and run by Ali Emre CİNEMRE, an individual in Türkiye (“we”). Our postal and email addresses are in section <a href="#iletisim">18</a>.</p>
+<p>These terms apply between you and us when you open an account or buy Premium. You can find them on the sign-in page, on the Premium page and under Menu › Privacy and legal › Terms of use, so you can read them first and save or print them. If you use the app without an account, only the notes on health (section <a href="#saglik">2</a>), the right to use the app (section <a href="#kullanim">3</a>) and the rules on fair use (section <a href="#icerik">9</a>) apply. If you got the app from the App Store, the additional terms for iPhone users (section <a href="#apple">14</a>) apply too.</p>
+<p>The language of the agreement is English. Some rules differ from country to country; section <a href="#ulkeler">17</a> lists them. Where they differ from the main text, the part for your country applies.</p>
+<p>Québec: these terms are also available <a href="https://legal.in1app.net/fr/terms.html">in French</a>. You may read and rely on the French version. If the two versions differ, the one more favourable to you applies.</p>
 
-<h2 id="nature">2. What the App is and is not</h2>
-<p>2.1. In1 is a tool for planning and tracking your workouts, meals and body measurements. You can build your own programs, recipes and plans and, if you wish, use the programs prepared by the App.</p>
-<p>2.2. <strong>The App is not a medical device and does not provide diagnosis, treatment or medical advice.</strong> The calorie and macro targets the App calculates are based on general formulas and do not replace an individual health assessment.</p>
-<p>2.3. If you are pregnant or breastfeeding, have a chronic illness, a history of eating disorders or take medication regularly, or are under 18, consult your doctor or a dietitian before starting a training or nutrition plan. If you feel pain, dizziness or shortness of breath while exercising, stop and seek medical help if needed.</p>
-<p>2.4. You are responsible for performing exercises with correct technique and with loads suited to your own capacity.</p>
-<p>2.5. If you connect your own AI assistant (for example Claude or ChatGPT) to your account, that assistant is a third-party service chosen by you and is not operated by us. What it tells you and the suggestions it leaves in the App are not reviewed by us and are not medical advice; a suggestion enters your records only if you accept it yourself, and you are responsible for the suggestions you accept. Your use of the assistant is subject to its provider's own terms. What the assistant can read is explained in the Privacy Policy (section 3.8).</p>
+<h2 id="saglik">2. In1 is not a medical device</h2>
+<p>In1 helps you plan and record workouts, meals and measurements. It is not a medical device and does not diagnose, treat, cure or prevent any medical condition. Calorie and macro targets come from general formulas and do not replace individual advice from a health professional.</p>
+<p>Ask a doctor or dietitian before you start a training or nutrition plan if you are pregnant or breastfeeding, have a chronic illness or have had an eating disorder, take medicine regularly or are under 18. Stop exercising and get medical help if you feel pain, dizziness or shortness of breath. Choose weights and exercises that suit you and learn the correct technique.</p>
+<p>We do not promise a particular weight, fitness or health result.</p>
 
-<h2 id="licence">3. Right to use</h2>
-<p>3.1. We grant you a non-transferable, non-exclusive, revocable right to use the App on Android and iPhone devices that you own or use, for personal and non-commercial purposes. The usage rules of the store you downloaded the App from (Google Play or the App Store) also apply.</p>
-<p>3.2. You may not:</p>
+<h2 id="kullanim">3. Using the app</h2>
+<p>You may use the app free of charge on Android and iPhone devices that you own or use, for private, non-commercial purposes. This right is personal and cannot be transferred. The rules of the store you got the app from also apply.</p>
+<p>Please do not:</p>
 <ul>
-  <li>copy or modify the App, attempt to access its source code (reverse engineering), or rent, sell or distribute it to others (except where the law mandatorily permits it);</li>
-  <li>attempt to access our server outside the App, with automated tools or in order to reach data not made available to you, or attempt to circumvent security measures;</li>
-  <li>overload the server or disrupt the operation of the App;</li>
-  <li>use another person's account or open an account on someone else's behalf;</li>
-  <li>use the App for any unlawful purpose.</li>
+  <li>copy, change, rent or sell the app or try to obtain its source code, except where the law allows it;</li>
+  <li>reach our server in ways other than through the app, try to access other people's data, get around security measures or overload the server;</li>
+  <li>use someone else's account, or use the app for something unlawful.</li>
 </ul>
 
-<h2 id="account">4. Account and age</h2>
-<p>4.1. You can use the App without an account. An account is required for cloud backup and moving to another phone, and can only be created with your Google account or (on iPhone) your Apple account. Creating an account is free.</p>
-<p>4.2. The security of your account depends on the security of the Google or Apple account you sign in with. The App has no separate password.</p>
-<p>4.3. An account stays signed in on at most one phone and one large-screen device (tablet or computer) at a time: when you sign in with the same account on another device of the same type, the session on the previous device of that type ends. The records on your phone are not affected.</p>
-<p>4.4. The App is not directed at children under 13.</p>
+<h2 id="hesap">4. Your account</h2>
+<p>You do not need an account to use the app. You need one to buy Premium and for cloud backup. You open it with your Google account or, on iPhone, your Apple Account; it is free. There is no In1 password, so look after the Google or Apple account you sign in with.</p>
+<p>An account can be signed in on one phone and one large-screen device (for example an Android tablet) at a time. An iPad runs the iPhone version and counts as a phone. If you sign in on another device of the same type, the earlier one is signed out the next time the app is open there; the records on it stay, but automatic backup stops on it until you sign in again.</p>
+<p>If you are under 18, or under the age of majority where you live if that is higher, please buy Premium only with the permission of a parent or guardian. The <a href="./#cocuklar">Privacy Policy</a> says from what age you can turn on cloud backup yourself.</p>
 
-<h2 id="free">5. What is free, and Premium</h2>
-<p>5.1. All features that run on your phone (workout and nutrition logs, templates, recipes, plans, cycles, measurements, history and the programs the App prepares) are free and have no quantity limits.</p>
-<p>5.2. The App's paid features ("Premium") are those that use our server: cloud backup, restoring from the cloud and moving to another phone.</p>
+<h2 id="premium">5. What is free and what Premium adds</h2>
+<p><strong>Free:</strong> everything that runs on your phone, including workout and nutrition logs, templates, recipes, plans, cycles, measurements, history and the programs the app prepares. We do not limit how many you keep; a few technical limits apply (for example, a cycle can be at most 52 weeks long).</p>
+<p><strong>Premium:</strong> cloud backup, restoring from the cloud, moving your records to another phone and keeping two devices on the same account in sync. The backup can hold up to 15,000 records or 20 MB per account, far more than normal use needs; the app tells you if you ever reach this.</p>
+<p>There are two plans, monthly and yearly. Both open the same features. Premium is linked to the In1 account you were signed in to when you bought it: it works on Android and iPhone with that account, whichever store you used, and not with another In1 account.</p>
+<p><strong>What the backup does not contain:</strong> progress photos and the exercises you create yourself with their photos and videos. If your phone is lost or the app is deleted, you can restore your other records only if you made a backup beforehand, sign in to the same account and have Premium when you restore them. Keep your own copies of photos that matter to you.</p>
 
-<h2 id="subscriptions">6. Subscriptions and purchases</h2>
-<p>6.1. <strong>Purchase.</strong> The Premium subscription is purchased through Google Play on Android and the App Store on iPhone. Price, duration and renewal terms are shown on the store's payment screen before you buy. The store collects the payment; your card and payment details never reach us.</p>
-<p>6.2. <strong>Automatic renewal.</strong> Unless you cancel, subscriptions renew automatically for the same period at the end of each period, and the store charges your store account. On the App Store you must cancel at least 24 hours before the end of the current period to stop the renewal.</p>
-<p>6.3. <strong>Cancellation.</strong> You cancel in the store where you subscribed: on Android, Google Play › Payments &amp; subscriptions › Subscriptions; on iPhone, Settings › your name › Subscriptions. After cancelling you keep Premium until the end of the period you have paid for. <strong>Deleting the App or deleting your account does not cancel your subscription.</strong></p>
-<p>6.4. <strong>When Premium ends.</strong> The records on your phone stay where they are and free features keep working; only server-based features become unavailable.</p>
-<p>6.5. <strong>Refunds.</strong> Because the store collects the payment, refund requests are handled by the store you bought from, under its refund policy: Google Play on Android, Apple on iPhone. Your statutory rights as a consumer (including the statutory right of withdrawal for users in the European Union) are not affected.</p>
-<p>6.6. <strong>Price changes.</strong> We may change subscription prices. You will be notified in advance under the store's rules and the new price applies from the next renewal; if the store asks for your consent and you do not give it, the subscription does not renew.</p>
-<p>6.7. <strong>Closed test period.</strong> During the closed test before the App's public release, Premium was offered free of charge. The test period ended with the App's public release, and this free use ended automatically along with it; no payment started without your knowledge.</p>
-
-<h2 id="content">7. User content and conduct</h2>
-<p>7.1. The content you enter in the App (your logs, recipes, progress photos, and your own exercises with their photos and videos) belongs to you. You grant us permission only to store, process and display it within the App to the extent needed for the App to work.</p>
-<p>7.2. You are responsible for what you write. We have no tolerance for objectionable content or abuse. You may not write or share content that includes:</p>
+<h2 id="abonelik">6. Buying, renewing and cancelling Premium</h2>
+<p><strong>Seller and payment.</strong> Premium is a subscription. Who sells it to you depends on the store and on where you live:</p>
+<div class="scroll"><table>
+<tr><th>Where you live</th><th>In Google Play you buy from</th><th>In the App Store you buy from</th></tr>
+<tr><td>United Kingdom, Ireland and the rest of the EEA; Gibraltar, the Faroe Islands, Greenland, Monaco, San Marino, Vatican City</td><td>Google Commerce Limited (Ireland) until 28 February 2027; for purchases from 1 March 2027, from us</td><td>Apple Distribution International Ltd. (Ireland)</td></tr>
+<tr><td>United States, Canada, Mexico, Central and South America, the Caribbean, Australia, New Zealand, Japan</td><td>Us; Google collects the payment for us</td><td>Us; Apple acts as our agent and collects the payment</td></tr>
+<tr><td>All other countries</td><td>Us; Google collects the payment for us</td><td>Apple Distribution International Ltd. (Ireland) or, in some countries in Asia and the Pacific, Apple Services Pte. Ltd. (Singapore)</td></tr>
+</table></div>
+<p>Whoever the seller is, we provide the service, and your rights against us under these terms remain. Before you confirm, the store shows you the price, the billing period and how the subscription renews. It then takes the payment and sends you the confirmation. Your card details never reach us.</p>
+<p><strong>For consumers in Québec with the yearly plan, the first sentence of the next paragraph does not apply.</strong></p>
+<p><strong>Renewal.</strong> Premium renews for another month or another year and is charged by the store until you cancel. Some places have extra rules on renewal, among them the United Kingdom, Québec, British Columbia, Ontario, Israel and South Africa; see section <a href="#ulkeler">17</a>.</p>
+<p><strong>Cancelling.</strong> You can cancel at any time in the store where you bought Premium:</p>
 <ul>
-  <li>insults, harassment, threats, hate speech or discrimination;</li>
-  <li>obscene or violent content;</li>
-  <li>misleading health claims, promises to treat illness, or recommendations of drugs or medical products;</li>
-  <li>other people's personal data or intellectual property belonging to others;</li>
-  <li>advertising, spam or any unlawful content.</li>
+  <li>Android: Google Play › Payments &amp; subscriptions › Subscriptions (<a href="https://support.google.com/googleplay/answer/7018481">help</a>)</li>
+  <li>iPhone: Settings › your name › Subscriptions (<a href="https://support.apple.com/118428">help</a>)</li>
 </ul>
-<p>7.3. We may remove content that breaks these rules without prior notice, and restrict or close the account responsible. You can send complaints to the e-mail address in <a href="#contact">section 15</a>; we review them within 24 hours at the latest.</p>
+<p>To avoid the next charge, cancel at least two days before the renewal date: Apple may charge up to 24 hours before the new period begins, and Google Play, depending on the country, up to 48 hours before. After cancelling, you keep Premium until the end of the period you have paid for. <strong>Deleting the app or your In1 account does not cancel the subscription.</strong></p>
+<p><strong>Changing plan.</strong> You can switch between monthly and yearly in the app, on a phone that uses the store you bought from. The store decides when the change takes effect.</p>
+<p><strong>When Premium ends</strong> or a renewal payment fails and the store's grace period has run out, the records on your phone stay and everything free keeps working. Automatic backup stops and the backup can no longer be downloaded in the app. It is not deleted: you can delete it at any time, subscribe again, or ask us for a free copy.</p>
 
-<h2 id="ip">8. Intellectual property</h2>
-<p>8.1. The App, including its software, design, the In1 name and logo, exercise images and videos, texts and the compilation of the food library, belongs to the Platform or its licensors. These terms give you no rights other than the right of use in 3.1.</p>
-<p>8.2. Nutrition values are compiled from public official data sources; the sources and their licences are listed on the "Data sources" page in the App.</p>
+<h2 id="cayma">7. Withdrawal and refunds</h2>
+<p>In the United Kingdom, Ireland and the rest of the EEA you have 14 days after buying to change your mind. South Africa and Israel have rules of their own, and in Canada it depends on the province. Section <a href="#ulkeler">17</a> explains how it works.</p>
+<p>For any other refund, ask the store where you bought Premium: <a href="https://support.google.com/googleplay/answer/15574897">Google Play</a> or the <a href="https://reportaproblem.apple.com">App Store</a>. You can also write to us. The store's refund policy does not limit the rights that the law of your country gives you, whether they are named here or not. If you end a subscription by writing to us, please also cancel it in the store, so that it does not charge you again.</p>
+<p>If the store refunds a payment and ends the subscription, Premium stops at once; the records on your phone and your backup are not deleted.</p>
 
-<h2 id="availability">9. Availability of the service</h2>
-<p>9.1. We continue to develop the App and may add, change or remove features. If we remove a paid feature, we will announce it in the App in advance.</p>
-<p>9.2. Server-based features may be temporarily unavailable due to maintenance, faults or outages at our infrastructure providers. Features that run on your phone work without an internet connection.</p>
-<p>9.3. The records on your phone are kept only on that phone. If your phone is lost or damaged or the App is deleted, you can restore those records only if you have made a cloud backup. Progress photos are not included in the cloud backup; they are lost with your phone.</p>
+<h2 id="fiyat">8. Price changes</h2>
+<p>We may change the price only for these reasons: higher or lower costs for servers and hosting, store fees, taxes, exchange rates, new legal duties, or a wider range of Premium features. A period you have already paid for never becomes more expensive. The store tells you before the new price applies, and you can cancel before then at no cost.</p>
+<p>Google Play tells you at least 30 days before the first renewal at the new price. The App Store tells you at least 27 days before with the monthly plan and at least 30 days before with the yearly plan. Where the law or the store's rules require your agreement, the new price applies only if you agree. If you do not, the subscription ends with the period you have paid for.</p>
 
-<h2 id="liability">10. Limitation of liability</h2>
-<p>10.1. The App is provided "as is". We do not promise that it will work without interruption or errors, or that you will achieve any particular result (weight, performance, health).</p>
-<p>10.2. We are not liable for damage arising from your following the programs and plans in the App, or from communication and payments outside the App.</p>
-<p>10.3. If we cause damage arising from these terms, the maximum amount we will pay is the subscription fees you paid us in the twelve months before the damage occurred; if you made no payment, this amount is zero. Indirect damage such as loss of profit or loss of data is not covered.</p>
-<p>10.4. The limits above do not apply where we caused the damage intentionally or through gross negligence, to injury to life or health, or in other cases where the law does not allow limitation. Your statutory rights as a consumer are not affected.</p>
+<h2 id="icerik">9. Your content and fair use</h2>
+<p>What you enter in the app belongs to you. We store and process it only so that the app can do its work for you. At present users cannot see each other's content.</p>
+<p>Please do not store or send anything that is unlawful, insulting, threatening or hateful, and do not store or send misleading health claims, other people's personal data or work that belongs to others. If you think something in connection with In1 is unlawful, write to <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> and tell us what it is, where it is and why you think so. A person looks at every report and answers by email.</p>
 
-<h2 id="termination">11. Termination</h2>
-<p>11.1. You may stop using the App at any time. You can delete your account in the App (Menu › Profile › Delete my account) or have it deleted by e-mail; what is deleted is described in section 11 of the Privacy Policy. Remember to cancel your subscription separately in the store (6.3).</p>
-<p>11.2. If you breach these terms we may restrict or close your account. For breaches that are not serious, we will warn you first.</p>
+<h2 id="fikri">10. Our rights and data sources</h2>
+<p>The app, its software, design, name, logo, exercise images and videos, texts and food library belong to us or to those who licensed them to us. You receive only the right of use described in section <a href="#kullanim">3</a>.</p>
+<p>Nutrition values come from public official food tables; some are converted or recalculated so that all foods follow the same rule. The sources and, where they name one, their licences are listed under Menu › Privacy and legal › Data sources.</p>
 
-<h2 id="apple">12. Apple terms for iPhone users</h2>
-<p>If you downloaded the App from the App Store, the following also applies:</p>
-<p>12.1. These terms are concluded between you and the Platform, not with Apple Inc. ("Apple"). The Platform, not Apple, is solely responsible for the App and its content.</p>
-<p>12.2. Your right to use the App is limited to use on Apple-branded products that you own or control, as permitted by the Usage Rules set out in the Apple Media Services Terms and Conditions, except that the App may be accessed and used by other accounts associated with the purchaser via Family Sharing or volume purchasing (this exception covers the App itself; in-app purchases are not shared through Family Sharing).</p>
-<p>12.3. The Platform is solely responsible for maintenance and support of the App; Apple has no obligation whatsoever to provide any maintenance or support services.</p>
-<p>12.4. If the App fails to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price for the App, if any, to you. To the maximum extent permitted by law, Apple has no other warranty obligation whatsoever with respect to the App, and any other claims, losses, liabilities, damages, costs or expenses attributable to any failure to conform to any warranty are the Platform's sole responsibility.</p>
-<p>12.5. The Platform, not Apple, is responsible for addressing any claims by you or any third party relating to the App or your possession and use of it, including, but not limited to: (i) product liability claims; (ii) any claim that the App fails to conform to any applicable legal or regulatory requirement; and (iii) claims arising under consumer protection, privacy or similar legislation.</p>
-<p>12.6. In the event of any third-party claim that the App or your possession and use of it infringes that third party's intellectual property rights, the Platform, not Apple, is solely responsible for the investigation, defence, settlement and discharge of that claim.</p>
-<p>12.7. You represent and warrant that you are not located in a country subject to a U.S. Government embargo or designated by the U.S. Government as a "terrorist supporting" country, and that you are not listed on any U.S. Government list of prohibited or restricted parties.</p>
-<p>12.8. When using the App, you must comply with the terms of your Apple account and of any other third-party services you use.</p>
-<p>12.9. Apple and Apple's subsidiaries are third-party beneficiaries of these terms; upon your acceptance of these terms, Apple will have the right (and will be deemed to have accepted the right) to enforce them against you as a third-party beneficiary.</p>
+<h2 id="hizmet">11. Availability and changes to the app</h2>
+<p>What runs on your phone works without internet. Features that use our server may be temporarily unavailable because of maintenance, faults or outages at our providers. We keep developing the app: we may add features and change the free ones.</p>
+<p><strong>The next paragraph does not apply to consumers in Québec.</strong></p>
+<p>We change or remove a paid feature only for a good reason (security, a legal duty, a change at Apple, Google or our hosting provider, or misuse) and tell you beforehand. If this makes Premium noticeably worse for you, you can end the subscription free of charge within 30 days after the change or after our notice, whichever is later, and get back the price of the unused time.</p>
 
-<h2 id="changes">13. Changes</h2>
-<p>13.1. We may change these terms. Each change updates the date and version number at the top. Before a significant change affecting your rights or payments takes effect, we will announce it in the App.</p>
-<p>13.2. Continuing to use the App after a change means you accept the new version. If you do not accept it, you may stop using the App and have your account deleted.</p>
+<h2 id="sorumluluk">12. If something goes wrong: your rights and our liability</h2>
+<p><strong>Your rights.</strong> Premium must work as these terms describe it. If it does not, you have the rights that the consumer law of your country gives you. Nothing in these terms takes them away, and the store's refund policy does not limit them. Section <a href="#ulkeler">17</a> lists the most important ones. Please write to us if something does not work.</p>
+<p><strong>Our liability.</strong> If we break these terms or do not use reasonable care and skill, we are responsible for the loss this causes you, as the law of the country where you live provides. We do not limit our liability for death or personal injury caused by anything we do or fail to do, for intent, fraud or gross negligence, or under product liability law.</p>
+<p>If you live in the United States (except Puerto Rico), the part “United States” in section <a href="#ulkeler">17</a> applies instead of this section.</p>
 
-<h2 id="law">14. Governing law</h2>
-<p>14.1. These terms are governed by Turkish law.</p>
-<p>14.2. The courts and enforcement offices at the Platform's place of residence have jurisdiction over disputes. Your right as a consumer to apply to consumer arbitration committees and consumer courts is reserved. If you live outside Türkiye, the mandatory consumer protection rules of your country of residence also apply to you.</p>
-<p>14.3. If any provision is held invalid, the remaining provisions are not affected.</p>
+<h2 id="sona-erme">13. Ending the agreement</h2>
+<p>You can stop using the app at any time and delete your account under Menu › Profile › Delete my account or by email (<a href="./#hesap-silme">Privacy Policy</a>). If you have an active subscription, cancel it in the store as well.</p>
+<p><strong>The next paragraph does not apply to consumers in Québec.</strong></p>
+<p>We may restrict or close an account only for a serious or repeated breach of these terms. We warn you first, unless waiting would be unreasonable, and give you the reasons by email; you can object by replying. You may ask for a copy of your backup. If we end Premium early, you get back what you paid for the unused time.</p>
+<p><strong>The next paragraph does not apply to consumers in Québec.</strong></p>
+<p>We may also stop offering Premium or the app altogether, for example if we can no longer run it. We then tell you at least two months beforehand, you get back what you paid for the unused time, and until that day you can ask for a copy of your backup.</p>
 
-<h2 id="contact">15. Contact</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (individual)<br>E-mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Postal address: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>You can write to these addresses with any question, support request or complaint about the App.</p>
+<h2 id="apple">14. Additional terms for iPhone users</h2>
+<p>If you downloaded the app from the App Store:</p>
+<ol>
+  <li>These terms are between you and us, not Apple Inc. (“Apple”). We, not Apple, are solely responsible for the app and its content.</li>
+  <li>Your licence is limited to using the app on Apple-branded products that you own or control, as permitted by the Usage Rules in the Apple Media Services Terms and Conditions. Other accounts associated with the purchaser may also use the app through Family Sharing, volume purchasing or Legacy Contacts. In-app purchases are not shared through Family Sharing.</li>
+  <li>We alone are responsible for maintenance and support of the app. Apple has no obligation to provide any.</li>
+  <li>If the app does not conform to an applicable warranty, you may notify Apple, and Apple will refund the purchase price of the app, if any. To the maximum extent permitted by applicable law, Apple has no other warranty obligation for the app. Any other claims, losses, liabilities, damages, costs or expenses attributable to a failure to conform to a warranty are our responsibility.</li>
+  <li>We, not Apple, are responsible for addressing claims by you or a third party relating to the app or your possession and use of it, including product liability claims, claims that the app fails to conform to a legal or regulatory requirement, and claims under consumer protection, privacy or similar legislation.</li>
+  <li>If a third party claims that the app or your possession and use of it infringes its intellectual property rights, we, not Apple, are solely responsible for the investigation, defence, settlement and discharge of that claim.</li>
+  <li>You represent and warrant that you are not located in a country that is subject to a U.S. Government embargo or that the U.S. Government has designated as a “terrorist supporting” country, and that you are not on any U.S. Government list of prohibited or restricted parties.</li>
+  <li>When using the app you must comply with the terms of third parties that apply to you, for example your mobile operator's.</li>
+  <li>Apple and its subsidiaries are third-party beneficiaries of these terms. Once you accept them, Apple has the right (and is deemed to have accepted the right) to enforce them against you as a third-party beneficiary.</li>
+</ol>
+
+<h2 id="degisiklik">15. Changes to these terms</h2>
+<p><strong>The next paragraph does not apply to consumers in Canada, including Québec; the rule for them is under “Canada” in section <a href="#ulkeler">17</a>.</strong></p>
+<p>We may change these terms when there is a good reason: a new law, security, a technical change at Apple, Google or our hosting provider, or new or changed features. We tell you at least 30 days before the change, either in an app update that shows it or by email to your account's address. The notice shows the old and the new wording, the reason, the date and what you can do. The change applies only from that date. The date and version at the top of this page change too.</p>
+<p>A change that reduces your rights or adds to your duties applies to you only if you expressly agree to it. Simply continuing to use the app does not count as agreement. If you do not agree, the earlier version continues to apply to you, and you can also end the agreement. If we cannot go on offering Premium under the earlier version, we may end the agreement too, with reasonable notice. In both cases you get back what you paid for the unused time.</p>
+
+<h2 id="hukuk">16. Law, courts and disputes</h2>
+<p>The law of the country where you live applies to these terms; if that country has several legal systems, the law of the part, state, province or territory where you live. You can bring a claim in the courts there, and we can bring a claim against you only there.</p>
+<p>Most problems can be solved by email, so please write to us first, although you do not have to. Section <a href="#ulkeler">17</a> says where you can get help in your country.</p>
+<p>If one provision is invalid, the others remain in force.</p>
+
+<h2 id="ulkeler">17. What is different in your country</h2>
+
+<h3 id="ulke-uk">United Kingdom</h3>
+<ul>
+  <li><strong>Changing your mind.</strong> If you subscribe on or after 1 January 2027, you can cancel within 14 days of buying without giving a reason. If that is a yearly plan, you can also cancel within 14 days of each yearly renewal. In both cases the refund may be reduced for the days already used. If you subscribed before 1 January 2027, you can ask the store to cancel within 14 days of buying; Premium is an online service, and this right applies to services.</li>
+  <li><strong>How to do it.</strong> App Store: in your Apple Account, open Purchase History and choose “Withdraw Transaction”, or write to rightofwithdrawal@apple.com. Google Play: use the <a href="https://support.google.com/googleplay/answer/15576634?hl=en">refund page for the UK</a>. For purchases in Google Play from 1 March 2027 you can also tell us directly, by email or post; any clear statement is enough.</li>
+  <li><strong>If Premium is faulty.</strong> Premium must work as described and be of satisfactory quality, and we must use reasonable care and skill. If it falls short, you have the right to a repair, a replacement or a price reduction under the Consumer Rights Act 2015.</li>
+  <li><strong>Damage to your phone.</strong> If the app damages your phone or other digital content because we did not use reasonable care and skill, we repair the damage or compensate you, even if you use the app free of charge.</li>
+  <li><strong>Our liability.</strong> We are responsible for loss that was a foreseeable result of our breaking these terms or not using reasonable care and skill. We do not limit our liability for death or personal injury caused by anything we do or fail to do, or your rights under the Consumer Rights Act 2015. The app is for private use, so we are not liable for business losses.</li>
+  <li><strong>Price.</strong> Both stores tell you about a price increase at least 30 days before.</li>
+  <li><strong>Law and help.</strong> The law of the part of the UK where you live applies. For advice: Citizens Advice consumer helpline, 0808 223 1133 (<a href="https://www.citizensadvice.org.uk/consumer/get-more-help/if-you-need-more-help-about-a-consumer-issue/">how to get help</a>; Scotland and Northern Ireland have advice pages of their own).</li>
+</ul>
+
+<h3 id="ulke-ie">Ireland (and the rest of the EU and EEA)</h3>
+<ul>
+  <li><strong>Changing your mind.</strong> You can cancel a purchase within 14 days of buying without giving a reason. Any clear statement is enough, for example “I am cancelling my Premium subscription”, together with the date you bought it, your name and the email address of your store account. The money is refunded within 14 days of your notice. If you asked for Premium to start at once, you may have to pay for the days used until you cancel.</li>
+  <li><strong>Where to send it.</strong> App Store: in your Apple Account, open Purchase History and choose “Withdraw Transaction”, or write to rightofwithdrawal@apple.com. Google Play until 28 February 2027: the store's <a href="https://support.google.com/googleplay/contact/withdrawal_form">withdrawal form</a> or <a href="https://support.google.com/googleplay/answer/15575720">refund page</a>. For purchases in Google Play from 1 March 2027 we are the seller; send your statement to us, by email or post (section <a href="#iletisim">18</a>).</li>
+  <li><strong>If Premium is faulty.</strong> Premium must by law conform to the contract for as long as you subscribe, including the updates needed to keep it working and secure. If it does not, you have the right to have the fault put right, to a price reduction or to end the contract. In Ireland these rights are in the Consumer Rights Act 2022; elsewhere in the EU, in the national law on digital content and services (Directive (EU) 2019/770).</li>
+  <li><strong>Changes to Premium.</strong> We tell you by email before a change that makes Premium worse for you, and you can end the contract free of charge as described in section <a href="#hizmet">11</a>.</li>
+  <li><strong>Our liability.</strong> We are responsible for loss that was a foreseeable result of our breaking these terms or not using reasonable care and skill. We do not limit our liability for death or personal injury caused by anything we do or fail to do, or your rights under consumer law and product liability law, in Ireland the Consumer Rights Act 2022 and the European Union (Liability for Defective Products) Regulations 2026. The app is for private use, so we are not liable for business losses.</li>
+  <li><strong>Price.</strong> Both stores tell you about a price increase at least 30 days before.</li>
+  <li><strong>Contact point.</strong> Our contact point for users and authorities under the Digital Services Act (Regulation (EU) 2022/2065) is <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>; you can write in English. You can report unlawful content there too (section <a href="#icerik">9</a>). If we remove content or close an account because of it, a person decides and we give you the reasons by email.</li>
+  <li><strong>Help in Ireland.</strong> <a href="https://www.ccpc.ie/">Competition and Consumer Protection Commission</a>, helpline +353 (0)1 402 5555.</li>
+</ul>
+
+<h3 id="ulke-us">United States</h3>
+<div class="kutu"><strong>Automatic renewal.</strong> Premium renews automatically every month or every year at the price shown on the store's payment screen, and the store charges you each time until you cancel. You can cancel online at any time in Google Play or your App Store settings (section <a href="#abonelik">6</a>). To avoid the next charge, cancel at least two days before the renewal date shown in the store. You keep Premium until the end of the period you have paid for. Deleting the app or your account does not cancel the subscription.</div>
+<ul>
+  <li><strong>Refunds.</strong> The store you bought from handles refund requests under its policy. This does not affect any refund rights the law gives you.</li>
+  <li><strong>Price increases.</strong> In any case, the notice about a new price (section <a href="#fiyat">8</a>) reaches you at least 7 days before that price takes effect and says how to cancel. If you cancel before the renewal, you are not charged the new price. If you live in New York and were charged a higher price you had not agreed to, you can cancel within 14 days after the charge and get a refund for the unused time.</li>
+</ul>
+<p><strong>NO WARRANTIES.</strong> THE APP AND PREMIUM ARE PROVIDED “AS IS” AND “AS AVAILABLE”. WE DISCLAIM THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE APP WILL WORK WITHOUT INTERRUPTION OR ERROR, THAT CALORIE AND NUTRITION VALUES ARE EXACT, OR THAT YOU WILL REACH A PARTICULAR WEIGHT, FITNESS OR HEALTH RESULT. Some states, including Maryland, do not allow this for consumers; if you live in one of them, this paragraph does not apply to you.</p>
+<p><strong>LIMIT OF LIABILITY.</strong> OUR TOTAL LIABILITY FOR ALL CLAIMS CONNECTED WITH THE APP AND PREMIUM IS LIMITED TO THE FEES YOU PAID FOR PREMIUM IN THE 12 MONTHS BEFORE THE CLAIM AROSE. THIS LIMIT DOES NOT APPLY TO DEATH OR PERSONAL INJURY, FRAUD, INTENTIONAL MISCONDUCT OR GROSS NEGLIGENCE, OR TO RIGHTS UNDER CONSUMER PROTECTION AND PRIVACY LAWS THAT CANNOT BE WAIVED.</p>
+<p><strong>New Jersey.</strong> For residents of New Jersey the limit of liability does not apply to personal injury, fraud, intentional or grossly negligent conduct, or to claims under the New Jersey Consumer Fraud Act or product liability law. All other provisions of these terms that apply in the United States apply in New Jersey.</p>
+<p><strong>Puerto Rico.</strong> For consumers in Puerto Rico the paragraphs “No warranties” and “Limit of liability” above do not apply. Section <a href="#sorumluluk">12</a> applies there instead.</p>
+<p><strong>Law and courts.</strong> The law of the state where you live applies, and you can bring a claim in the courts of that state, including small claims court.</p>
+
+<h3 id="ulke-ca">Canada</h3>
+<ul>
+  <li><strong>Refunds.</strong> We are the seller; the store collects the payment on our behalf. You can ask the store for a refund, and you can write to us directly for any refund or cancellation that the law of your province or territory gives you.</li>
+  <li><strong>Quality.</strong> The app may sometimes be interrupted or contain errors; we fix them as quickly as we can. The warranties that the consumer law of your province or territory gives you apply; in Ontario, for example, services must be of reasonably acceptable quality.</li>
+  <li><strong>Missing information.</strong> The law of your province may let you cancel an online purchase if you were not given required information or a copy of the contract. The time limit depends on the province, for example 7 or 30 days in Québec and Ontario and up to one year in British Columbia. Write to us; we refund within 15 days.</li>
+  <li><strong>Changes to these terms.</strong> Without your agreement we may change only three things: the rules for your account, the description of the free features and our contact details. We write to you between 30 and 60 days before the change, show the old and the new wording, explain the change and give its date and your rights. If the change adds to your obligations or reduces ours, you can refuse it, and you can cancel without cost or penalty: in Québec by telling us no later than 30 days after it takes effect, in British Columbia at any time. We change anything else only if you expressly agree.</li>
+  <li><strong>Renewal in Ontario.</strong> You can end the subscription instead of accepting a renewal.</li>
+  <li><strong>Renewal in British Columbia.</strong> Monthly plan: you can cancel the renewal at any time, before or after the renewal date, without charge or penalty. Yearly plan: you can cancel the renewal at any time, before or after the renewal date. If you cancel before that date, there is no charge; if you cancel after it, we refund, within 15 days, the part of the price for the days left in the term.</li>
+  <li><strong>Law and help.</strong> The law of your province or territory and the federal laws of Canada apply, and you can go to the courts of your province or territory. Consumer offices: <a href="https://www.ontario.ca/page/consumer-protection-ontario">Consumer Protection Ontario</a>, <a href="https://www.consumerprotectionbc.ca/">Consumer Protection BC</a>, <a href="https://www.opc.gouv.qc.ca/">Office de la protection du consommateur</a> (Québec).</li>
+</ul>
+<p><strong>If you live in Québec,</strong> this applies as well:</p>
+<ul>
+  <li><strong>Yearly plan.</strong> After the first year it does not renew for a new fixed year. It continues for an indeterminate term (with no fixed end date), and you can end it at any time without penalty and get back the price of the part you have not used.</li>
+  <li><strong>Ending at once.</strong> You do not have to wait for the end of the paid period. You can end your subscription at any time by writing to us. You pay only for the time used, we charge no cancellation fee, and the rest is refunded.</li>
+  <li><strong>What you paid for.</strong> What Premium includes, its price and its duration do not change during a period you have paid for.</li>
+  <li><strong>If we believe that these terms have been seriously breached,</strong> we tell you why in writing and give you the chance to answer. We end a paid subscription only in the cases and in the manner the Civil Code of Québec allows. For a subscription of indeterminate term we give at least 60 days' written notice. You can contest our view before the courts.</li>
+  <li><strong>If we stop offering Premium or the app altogether,</strong> we tell you in writing at least 60 days beforehand, and here too we end a paid subscription only in the cases and in the manner the Civil Code of Québec allows. You get back what you paid for the unused time, and until that day you can ask for a copy of your backup.</li>
+  <li><strong>Liability, law and courts.</strong> We are liable to you as provided by law. Québec law applies and Québec courts have jurisdiction.</li>
+</ul>
+
+<h3 id="ulke-au">Australia</h3>
+<p><strong>Your rights under the Australian Consumer Law.</strong> Our goods and services come with guarantees that cannot be excluded under the Australian Consumer Law. For major failures with the service, you are entitled:</p>
+<ul>
+  <li>to cancel your service contract with us; and</li>
+  <li>to a refund for the unused portion, or to compensation for its reduced value.</li>
+</ul>
+<p>You are also entitled to choose a refund or replacement for major failures with goods. If a failure with the goods or a service does not amount to a major failure, you are entitled to have the failure rectified in a reasonable time. If this is not done you are entitled to a refund for the goods and to cancel the contract for the service and obtain a refund of any unused portion. You are also entitled to be compensated for any other reasonably foreseeable loss or damage from a failure in the goods or service.</p>
+<ul>
+  <li><strong>Refunds.</strong> The store's refund policy does not limit these rights. You can also write to us. There is no statutory cooling-off period for a subscription you start yourself in the store, but you can cancel future renewals at any time.</li>
+  <li><strong>Law and help.</strong> The law of the State or Territory where you live applies, and you can go to the courts and tribunals there. Information for consumers: <a href="https://www.accc.gov.au">Australian Competition and Consumer Commission</a>.</li>
+</ul>
+
+<h3 id="ulke-nz">New Zealand</h3>
+<ul>
+  <li><strong>Seller.</strong> Premium is sold by Ali Emre CİNEMRE, an individual developer who carries on this business from Türkiye and is in trade.</li>
+  <li><strong>Your rights.</strong> Nothing in these terms limits your rights under the Consumer Guarantees Act 1993 or the Fair Trading Act 1986. If Premium does not meet a guarantee under the Consumer Guarantees Act, you can ask us to fix it. In serious cases you can cancel and get a refund. You can also claim compensation for loss that results.</li>
+  <li><strong>Refunds.</strong> There is no general right to cancel because you changed your mind, but you can cancel future renewals at any time.</li>
+  <li><strong>Law and help.</strong> New Zealand law applies, and you can go to the Disputes Tribunal or the courts there. Information for consumers: <a href="https://www.consumerprotection.govt.nz">Consumer Protection</a>, the government's website.</li>
+</ul>
+
+<h3 id="ulke-diger">Other countries</h3>
+<div class="scroll"><table>
+<tr><th>Country</th><th>What is different</th></tr>
+<tr><td>India</td><td>If you have a complaint, write to us; we answer as quickly as we can, normally within one month. You can also bring a consumer complaint where you live or work.</td></tr>
+<tr><td>Israel</td><td>You can cancel within 14 days of subscribing, even if you have used the service. You then pay only for the days used and, at most, the statutory cancellation fee. After that, you can still cancel at any time; the subscription then ends within 3 business days of your notice. A yearly plan is extended only as far as Israeli law allows. If you were charged for a renewal that you did not agree to, you can claim that money back by writing to us. You can send any of these notices to us by email.</td></tr>
+<tr><td>Philippines</td><td>Please write to us first. If your complaint is not resolved within 7 calendar days, you can go to the <a href="https://www.dti.gov.ph/">Department of Trade and Industry</a> or to a court.</td></tr>
+<tr><td>South Africa</td><td>You can cancel within 7 days of subscribing without giving a reason, unless you asked for the service to start earlier. You can also end a yearly plan early with 20 business days' notice to us; we credit the price of the unused part, less any reasonable charge the law allows. After the first year, the plan does not bind you for another year unless you expressly agree: it then continues from month to month, and you can end it and get back the price of the unused part. You have a right to services of proper quality.</td></tr>
+<tr><td>Vietnam</td><td>You can end the subscription at any time by telling us and pay only for the part you have used; write to us if the store does not refund the rest. If the information we gave you before the purchase was incomplete or wrong, you can end the contract within 30 days free of charge and get back the price of the unused part.</td></tr>
+</table></div>
+<p>In these and all other countries, cancellation periods, refund rights and quality guarantees that your law gives you apply in addition to the store's rules, whether they are named here or not, and you can turn to the courts and consumer bodies there.</p>
+
+<h2 id="iletisim">18. Contact</h2>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (individual, not a company)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>Email: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
+<p>If you have a question or a complaint, write to us; we answer by email.</p>
 
 </body>
 </html>
