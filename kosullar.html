@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,144 +57,158 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları (28 Ekim 2026, borç "Kendi Kullanım Koşulları sayfamız"). Uygulamadaki
-     KULLANIM_KOSULLARI_ADRESI (AydinlatmaMetni.kt) bu sayfayı açar; İngilizcesi en/terms.html,
-     ikisi birlikte değişir. Sürüm 8 (29 Kasım 2026): ilk yayın yalnız kullanıcı tarafı — antrenör
-     hükümleri ÇIKTI; tam hâl gizlilik/tam/ altında, bayrak açılınca geri konur. Antrenör Sözleşmesi ve Öğrenci Eki (AntrenorSozlesmesi.kt) ile
-     Gizlilik Politikası (index.html) bu metinle çelişmemeli — biri değişince öbürleri okunur.
-     Sürüm 10 (14 Aralık 2026: madde 2.5) — aynı gün (yayından önce): çeviri denetiminin bulgularıyla 12.1-12.7 ve 12.9 (Apple'ın asgari hükümleri) düzeltildi. Aynı gün (yayından önce; Ali Emre: "Posta adresimi de yazalım"): 4.3 koddaki cihaz kuralına (bir telefon + bir geniş ekran, CihazSinifi.kt) uyduruldu, 6.7 gizlilik 3.7 gibi geçmiş zamana alındı, bölüm 15'e posta adresi eklendi (bölüm 15'teki cümle "bu adreslere" oldu; 7.3'ün 24 saatlik inceleme sözü eskisi gibi yalnız e-posta adresine bağlı). -->
 <h1>In1 - Kullanım Koşulları</h1>
-<p class="meta">Son güncelleme: 14 Aralık 2026 · Sürüm 10 · <a href="en/terms.html">English</a></p>
-<p class="en">An <a href="en/terms.html">English translation</a> of these terms is available. If the two texts differ, this Turkish text prevails.</p>
+<p class="meta">Yürürlük tarihi: 24 Aralık 2026 · Sürüm 11</p>
 <p class="diller"><strong lang="tr">Türkçe</strong> · <a href="en/terms.html" lang="en" hreflang="en">English</a> · <a href="de/terms.html" lang="de" hreflang="de">Deutsch</a> · <a href="fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="es/terms.html" lang="es" hreflang="es">Español</a> · <a href="pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="pt-br/terms.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <a href="ro/terms.html" lang="ro" hreflang="ro">Română</a> · <a href="pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="bg/terms.html" lang="bg" hreflang="bg">Български</a> · <a href="cs/terms.html" lang="cs" hreflang="cs">Čeština</a> · <a href="hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <a href="sr-latn/terms.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="sq/terms.html" lang="sq" hreflang="sq">Shqip</a> · <a href="hu/terms.html" lang="hu" hreflang="hu">Magyar</a> · <a href="ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="id/terms.html" lang="id" hreflang="id">Bahasa Indonesia</a></p>
+<p class="en">Bu sayfa Türkiye'de yaşayanlar için yazıldı. Başka bir ülkede yaşıyorsanız yukarıdan başka bir sayfa seçebilirsiniz; buradaki temel sözlerimiz herkes için geçerlidir.</p>
 
 <nav>
 <strong>İçindekiler</strong>
 <ul>
-  <li><a href="#ozet">Kısa özet</a></li>
-  <li><a href="#taraflar">1. Taraflar ve kabul</a></li>
-  <li><a href="#nitelik">2. Uygulama ne, ne değil</a></li>
-  <li><a href="#lisans">3. Kullanım hakkı</a></li>
-  <li><a href="#hesap">4. Hesap ve yaş</a></li>
-  <li><a href="#ucretsiz">5. Ücretsiz olanlar ve Premium</a></li>
-  <li><a href="#abonelik">6. Abonelikler ve satın almalar</a></li>
-  <li><a href="#icerik">7. Kullanıcı içeriği ve davranış</a></li>
-  <li><a href="#mulkiyet">8. Fikrî mülkiyet</a></li>
-  <li><a href="#sureklilik">9. Hizmetin sürekliliği</a></li>
-  <li><a href="#sorumluluk">10. Sorumluluğun sınırı</a></li>
-  <li><a href="#fesih">11. Sona erme</a></li>
-  <li><a href="#apple">12. iPhone kullanıcıları için Apple hükümleri</a></li>
-  <li><a href="#degisiklik">13. Değişiklikler</a></li>
-  <li><a href="#hukuk">14. Uygulanacak hukuk</a></li>
-  <li><a href="#iletisim">15. İletişim</a></li>
+  <li><a href="#ozet">Kısaca</a></li>
+  <li><a href="#taraflar">1. Biz kimiz ve bu koşullar ne zaman geçerli</a></li>
+  <li><a href="#saglik">2. In1 tıbbi cihaz değildir</a></li>
+  <li><a href="#kullanim">3. Uygulamayı kullanma</a></li>
+  <li><a href="#hesap">4. Hesabınız</a></li>
+  <li><a href="#premium">5. Ücretsiz olanlar ve Premium</a></li>
+  <li><a href="#abonelik">6. Premium'u satın alma, yenileme ve iptal</a></li>
+  <li><a href="#cayma">7. Cayma hakkı ve iade</a></li>
+  <li><a href="#fiyat">8. Fiyat değişiklikleri</a></li>
+  <li><a href="#icerik">9. İçeriğiniz ve kullanım kuralları</a></li>
+  <li><a href="#fikri">10. Haklarımız ve veri kaynakları</a></li>
+  <li><a href="#hizmet">11. Hizmetin sürekliliği ve uygulamadaki değişiklikler</a></li>
+  <li><a href="#sorumluluk">12. Bir sorun çıkarsa: haklarınız ve sorumluluğumuz</a></li>
+  <li><a href="#sona-erme">13. Sözleşmenin sona ermesi</a></li>
+  <li><a href="#apple">14. iPhone kullanıcıları için ek koşullar</a></li>
+  <li><a href="#degisiklik">15. Bu koşullardaki değişiklikler</a></li>
+  <li><a href="#hukuk">16. Uygulanacak hukuk ve uyuşmazlıklar</a></li>
+  <li><a href="#iletisim">17. İletişim</a></li>
 </ul>
 </nav>
 
-<h2 id="ozet">Kısa özet</h2>
+<h2 id="ozet">Kısaca</h2>
 <ul>
-  <li><strong>Telefonunuzda çalışan her şey ücretsiz ve sınırsızdır.</strong> Ücretli olan yalnızca sunucumuzu kullanan özelliklerdir: bulut yedeği ve başka telefona geçiş.</li>
-  <li><strong>In1 bir tıbbi cihaz değildir</strong> ve tıbbi tavsiye vermez.</li>
-  <li><strong>Abonelikler Google Play ya da App Store üzerinden</strong> alınır, kendiliğinden yenilenir ve yine o mağazadan iptal edilir. Hesabınızı silmek aboneliğinizi iptal etmez.</li>
-  <li>Kişisel verileriniz için <a href="./">Gizlilik Politikası</a> geçerlidir.</li>
+  <li>Telefonunuzda çalışan her şey ücretsizdir. Yalnızca sunucumuzu kullanan bulut yedeği ücretlidir (Premium).</li>
+  <li>In1 tıbbi cihaz değildir ve tıbbi tavsiye vermez.</li>
+  <li>Premium'u Google Play'den ya da App Store'dan alır, yine oradan iptal edersiniz. Siz iptal edene kadar sürer ve ücreti her dönem yeniden alınır. Uygulamayı ya da hesabınızı silmek Premium'u iptal etmez.</li>
+  <li>Verilerinizi nasıl işlediğimizi <a href="./">Gizlilik Politikası ve Aydınlatma Metni</a>'nde anlatıyoruz.</li>
 </ul>
 
-<h2 id="taraflar">1. Taraflar ve kabul</h2>
-<p>1.1. Bu koşullar, In1 uygulamasını ("Uygulama") kullanan sizinle ("Kullanıcı") Uygulama'yı geliştiren ve işleten Ali Emre CİNEMRE ("Platform", "biz") arasındaki ilişkiyi düzenler. Platform'un iletişim bilgileri <a href="#iletisim">bölüm 15</a>'tedir.</p>
-<p>1.2. Uygulama'yı indirerek ya da kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız Uygulama'yı kullanmayın.</p>
-<p>1.3. Kişisel verilerinizin nasıl işlendiği ayrı bir metinde, <a href="./">Gizlilik Politikası ve Aydınlatma Metni</a>'nde anlatılır.</p>
+<h2 id="taraflar">1. Biz kimiz ve bu koşullar ne zaman geçerli</h2>
+<p>In1'i (“uygulama”) Türkiye'de yaşayan bir gerçek kişi olan Ali Emre CİNEMRE (“biz”) geliştirir ve işletir. Adresimiz ve e-postamız <a href="#iletisim">bölüm 17</a>'dedir.</p>
+<p>Bu koşullara giriş sayfasından, Premium sayfasından ve Menü › Gizlilik ve yasal bölümünden ulaşabilirsiniz. Hesap açmadan ya da Premium satın almadan önce tamamını okuyabilir, kaydedebilir ya da yazdırabilirsiniz. Hesap açtığınızda ya da Premium satın aldığınızda aramızdaki sözleşme bu koşullarla kurulur. Uygulamayı hesapsız kullanıyorsanız yalnızca sağlık uyarıları (<a href="#saglik">bölüm 2</a>), kullanım hakkı (<a href="#kullanim">bölüm 3</a>), kullanım kuralları (<a href="#icerik">bölüm 9</a>) ve uygulamayı App Store'dan indirdiyseniz iPhone kullanıcıları için ek koşullar (<a href="#apple">bölüm 14</a>) geçerlidir.</p>
+<p>Sözleşmenin dili Türkçedir. İsterseniz Premium'u satın aldığınız gün geçerli olan metni size e-postayla ücretsiz göndeririz.</p>
+<p>Avrupa Birliği ya da Avrupa Ekonomik Alanı ülkelerinden birinde, Birleşik Krallık'ta ya da başka bir ülkede yaşıyorsanız ülkenizin hukukuna göre yazılan koşullara <a href="https://legal.in1app.net/en/terms.html">dil sayfalarımızdan</a> ulaşabilirsiniz.</p>
 
-<h2 id="nitelik">2. Uygulama ne, ne değil</h2>
-<p>2.1. In1, antrenmanlarınızı, öğünlerinizi ve vücut ölçülerinizi planlamanız ve takip etmeniz için bir araçtır. Kendi programınızı, tarifinizi ve planınızı kurabilir, isterseniz Uygulama'nın hazırladığı programları kullanabilirsiniz.</p>
-<p>2.2. <strong>Uygulama tıbbi bir cihaz değildir; teşhis, tedavi ya da tıbbi tavsiye vermez.</strong> Uygulama'nın hesapladığı kalori ve makro hedefleri genel formüllere dayanır ve bireysel bir sağlık değerlendirmesinin yerini tutmaz.</p>
-<p>2.3. Hamileyseniz, emziriyorsanız, kronik bir hastalığınız, yeme bozukluğu öykünüz ya da düzenli ilaç kullanımınız varsa veya 18 yaşından küçükseniz, bir antrenman ya da beslenme planına başlamadan önce hekiminize veya bir diyetisyene danışın. Egzersiz sırasında ağrı, baş dönmesi ya da nefes darlığı hissederseniz durun ve gerekirse hekime başvurun.</p>
-<p>2.4. Hareketleri doğru teknikle ve kendi kapasitenize uygun ağırlıkla yapmak sizin sorumluluğunuzdadır.</p>
-<p>2.5. Hesabınıza kendi yapay zekâ asistanınızı (örneğin Claude ya da ChatGPT) bağlarsanız, o asistan sizin seçtiğiniz bir üçüncü taraf hizmetidir; onu biz işletmiyoruz. Size söyledikleri ve Uygulama'ya bıraktığı öneriler tarafımızca incelenmez ve tıbbi tavsiye değildir; bir öneri ancak siz kabul ederseniz kayıtlarınıza girer ve kabul ettiğiniz önerilerin sorumluluğu size aittir. Asistanı kullanımınız, onu sunan şirketin kendi koşullarına tabidir. Asistanın neyi okuyabildiği Gizlilik Politikası'nda (bölüm 3.8) açıklanır.</p>
+<h2 id="saglik">2. In1 tıbbi cihaz değildir</h2>
+<p>In1 antrenmanlarınızı, öğünlerinizi ve vücut ölçülerinizi planlamanıza ve kaydetmenize yardımcı olur. Tıbbi cihaz değildir; hiçbir hastalığı ya da sağlık sorununu teşhis etmez, tedavi etmez, iyileştirmez ve önlemez. Kalori ve makro hedefleri genel formüllerle hesaplanır; bir sağlık uzmanının size özel tavsiyesinin yerini tutmaz.</p>
+<p>Hamileyseniz, emziriyorsanız, kronik bir hastalığınız varsa, yeme bozukluğu yaşadıysanız, düzenli ilaç kullanıyorsanız ya da 18 yaşından küçükseniz bir antrenman ya da beslenme planına başlamadan önce bir hekime ya da diyetisyene danışın. Ağrı, baş dönmesi ya da nefes darlığı hissederseniz egzersizi bırakın ve tıbbi yardım alın. Size uygun ağırlıkları ve hareketleri seçin, doğru tekniği öğrenin.</p>
+<p>Belirli bir kiloya, forma ya da sağlık sonucuna ulaşacağınıza söz vermeyiz.</p>
 
-<h2 id="lisans">3. Kullanım hakkı</h2>
-<p>3.1. Size Uygulama'yı sahip olduğunuz ya da kullandığınız Android ve iPhone cihazlarda, kişisel ve ticari olmayan amaçlarla kullanmanız için devredilemez, münhasır olmayan, geri alınabilir bir kullanım hakkı veriyoruz. Uygulama'yı indirdiğiniz mağazanın (Google Play ya da App Store) kullanım kuralları da geçerlidir.</p>
-<p>3.2. Şunları yapamazsınız:</p>
+<h2 id="kullanim">3. Uygulamayı kullanma</h2>
+<p>Uygulamayı sahip olduğunuz ya da kullandığınız Android ve iPhone cihazlarda, kişisel ve ticari olmayan amaçlarla ücretsiz kullanabilirsiniz. Bu hak size özeldir, başkasına devredilemez. Uygulamayı aldığınız mağazanın kuralları da geçerlidir.</p>
+<p>Lütfen şunları yapmayın:</p>
 <ul>
-  <li>Uygulama'yı kopyalamak, değiştirmek, kaynak koduna ulaşmaya çalışmak (tersine mühendislik), kiralamak, satmak ya da başkasına dağıtmak (yasanın zorunlu olarak izin verdiği durumlar hariç);</li>
-  <li>sunucumuza Uygulama dışından, otomatik araçlarla ya da size açılmamış verilere ulaşmak amacıyla erişmeye çalışmak, güvenlik önlemlerini aşmaya çalışmak;</li>
-  <li>sunucuya aşırı yük bindirmek ya da Uygulama'nın çalışmasını bozmak;</li>
-  <li>başkasının hesabını kullanmak ya da başkası adına hesap açmak;</li>
-  <li>Uygulama'yı yasaya aykırı bir amaçla kullanmak.</li>
+  <li>yasanın izin verdiği durumlar dışında uygulamayı kopyalamak, değiştirmek, kiralamak, satmak ya da kaynak kodunu elde etmeye çalışmak;</li>
+  <li>sunucumuza uygulama dışındaki yollardan ulaşmak, başkalarının verilerine erişmeye çalışmak, güvenlik önlemlerini aşmak ya da sunucuya aşırı yük bindirmek;</li>
+  <li>başkasının hesabını kullanmak ya da uygulamayı hukuka aykırı bir iş için kullanmak.</li>
 </ul>
 
-<h2 id="hesap">4. Hesap ve yaş</h2>
-<p>4.1. Uygulama'yı hesap açmadan kullanabilirsiniz. Hesap; bulut yedeği ve başka telefona geçiş için gerekir ve yalnızca Google hesabınızla ya da (iPhone'da) Apple hesabınızla açılır. Hesap açmak ücretsizdir.</p>
-<p>4.2. Hesabınızın güvenliği, giriş yaptığınız Google ya da Apple hesabının güvenliğine bağlıdır. Uygulama'da ayrı bir şifre yoktur.</p>
-<p>4.3. Bir hesap aynı anda en çok bir telefonda ve bir geniş ekranlı cihazda (tablet ya da bilgisayar) açık kalır: aynı türden başka bir cihazda aynı hesapla giriş yaptığınızda o türdeki önceki cihazın oturumu kapanır. Telefonunuzdaki kayıtlar bundan etkilenmez.</p>
-<p>4.4. Uygulama 13 yaşından küçüklere yönelik değildir.</p>
+<h2 id="hesap">4. Hesabınız</h2>
+<p>Uygulamayı kullanmak için hesap gerekmez; Premium satın almak ve bulut yedeğini kullanmak için gerekir. Hesabı Google hesabınızla ya da iPhone'da Apple hesabınızla ücretsiz açarsınız. In1'in ayrı bir şifresi yoktur; bu yüzden giriş yaptığınız Google ya da Apple hesabını iyi koruyun.</p>
+<p>Bir hesap aynı anda bir telefonda ve bir geniş ekranlı cihazda (örneğin Android tablette) açık olabilir. iPad, iPhone sürümünü çalıştırır ve telefon sayılır. Aynı türden başka bir cihazda giriş yaparsanız önceki cihazdaki oturum, uygulama orada yeniden açıldığında kapanır. O cihazdaki kayıtlar kalır, ama siz yeniden giriş yapana kadar otomatik yedekleme orada durur.</p>
+<p>18 yaşından küçükseniz Premium'u yalnızca velinizin ya da vasinizin izniyle satın alın. Hesap açmadan ve bulut yedeğini başlatmadan önce de onlardan onay almanızı istiyoruz.</p>
 
-<h2 id="ucretsiz">5. Ücretsiz olanlar ve Premium</h2>
-<p>5.1. Telefonunuzda çalışan bütün özellikler (antrenman ve beslenme kayıtları, şablonlar, tarifler, planlar, döngüler, ölçümler, geçmiş, Uygulama'nın hazırladığı programlar) ücretsizdir ve sayı sınırı yoktur.</p>
-<p>5.2. Uygulama'nın ücretli özellikleri ("Premium") sunucumuzu kullanan işlerdir: bulut yedeği, buluttan geri yükleme ve başka telefona geçiş.</p>
+<h2 id="premium">5. Ücretsiz olanlar ve Premium</h2>
+<p><strong>Ücretsiz:</strong> telefonunuzda çalışan her şey; antrenman ve öğün kayıtları, şablonlar, tarifler, planlar, döngüler, vücut ölçüleri, geçmiş ve uygulamanın hazırladığı programlar bunun içindedir. Bunlardan kaç tane tutacağınızı sınırlamayız. Yalnızca birkaç teknik sınır vardır; örneğin bir döngü en fazla 52 hafta olabilir.</p>
+<p><strong>Premium:</strong> bulut yedeği, buluttan geri yükleme, kayıtlarınızı başka bir telefona taşıma ve aynı hesabı kullanan iki cihaz arasında eşitleme. Yedek, hesap başına en fazla 15.000 kayıt ya da 20 MB alır. Bu, olağan kullanımda gerekenden çok daha fazladır; sınıra ulaşırsanız uygulama size söyler.</p>
+<p>Aylık ve yıllık iki plan vardır, ikisi de aynı özellikleri açar. Premium, satın aldığınız sırada açık olan In1 hesabına bağlanır. Hangi mağazadan almış olursanız olun o hesapla hem Android'de hem iPhone'da çalışır, başka bir In1 hesabıyla çalışmaz.</p>
+<p><strong>Yedeğe girmeyenler:</strong> gelişim fotoğrafları, kendi oluşturduğunuz hareketler ve bunların fotoğraf ve videoları. Telefonunuz kaybolur ya da uygulama silinirse diğer kayıtlarınızı ancak yedek almışsanız, aynı hesapla giriş yaparsanız ve o sırada Premium'unuz varsa geri yükleyebilirsiniz. Sizin için önemli olan fotoğrafların bir kopyasını ayrıca saklayın.</p>
 
-<h2 id="abonelik">6. Abonelikler ve satın almalar</h2>
-<p>6.1. <strong>Satın alma.</strong> Premium aboneliği Android'de Google Play, iPhone'da App Store üzerinden satın alınır. Fiyat, süre ve yenileme koşulları satın almadan önce mağazanın ödeme ekranında gösterilir. Ödemeyi mağaza alır; kart ve ödeme bilgileriniz bize gelmez.</p>
-<p>6.2. <strong>Otomatik yenileme.</strong> Abonelikler, siz iptal etmedikçe her dönemin sonunda aynı süre için kendiliğinden yenilenir ve bedeli mağaza hesabınızdan alınır. App Store'da yenilemeyi durdurmak için dönemin bitişinden en az 24 saat önce iptal etmeniz gerekir.</p>
-<p>6.3. <strong>İptal.</strong> Aboneliğinizi satın aldığınız mağazadan iptal edersiniz: Android'de Google Play › Ödemeler ve abonelikler › Abonelikler; iPhone'da Ayarlar › adınız › Abonelikler. İptal ettiğinizde ödediğiniz dönemin sonuna kadar Premium'u kullanmaya devam edersiniz. <strong>Uygulama'yı silmek ya da hesabınızı silmek aboneliği iptal etmez.</strong></p>
-<p>6.4. <strong>Premium sona erince.</strong> Telefonunuzdaki kayıtlarınız yerinde kalır ve ücretsiz özellikler çalışmaya devam eder; yalnızca sunucuya dayanan özellikler kullanılamaz.</p>
-<p>6.5. <strong>İade.</strong> Ödemeyi mağaza aldığı için iade talepleri de satın aldığınız mağaza üzerinden, o mağazanın iade politikasına göre yürür: Android'de Google Play, iPhone'da Apple. Tüketici olarak yasadan doğan haklarınız (Avrupa Birliği'ndeki kullanıcılar için yasal cayma hakkı dahil) saklıdır.</p>
-<p>6.6. <strong>Fiyat değişikliği.</strong> Abonelik fiyatlarını değiştirebiliriz. Yeni fiyat, mağazanın kuralları uyarınca size önceden bildirilir ve sonraki yenilemeden itibaren uygulanır; mağaza onayınızı isterse onay vermediğinizde abonelik yenilenmez.</p>
-<p>6.7. <strong>Kapalı test dönemi.</strong> Uygulama yayına çıkmadan önceki kapalı test süresince Premium ücretsiz sunuldu. Test dönemi Uygulama'nın yayına çıkmasıyla sona erdi; bu ücretsiz kullanım da onunla birlikte kendiliğinden bitti ve sizden habersiz bir ödeme başlamadı.</p>
-
-<h2 id="icerik">7. Kullanıcı içeriği ve davranış</h2>
-<p>7.1. Uygulama'ya girdiğiniz içerik (kayıtlarınız, tarifleriniz, gelişim fotoğraflarınız, kendi hareketleriniz ve onların fotoğraf ve videoları) size aittir. Bize yalnızca bu içeriği Uygulama'nın çalışması için gereken ölçüde saklama, işleme ve Uygulama içinde gösterme izni verirsiniz.</p>
-<p>7.2. Yazdığınız içerikten siz sorumlusunuz. Uygunsuz içeriğe ve kötüye kullanıma hoşgörü göstermeyiz. Şunları içeren içerik yazamaz, paylaşamazsınız:</p>
+<h2 id="abonelik">6. Premium'u satın alma, yenileme ve iptal</h2>
+<p><strong>Satıcı ve ödeme.</strong> Premium hizmetini biz sağlarız. Google Play'de Premium'u bizden alırsınız; Google (Google Commerce Limited, İrlanda) aracımız olarak ödemeyi tahsil eder. App Store'da satışı, kayıtlı satıcı olarak Apple Distribution International Ltd. (İrlanda) yapar. Mağaza, siz onaylamadan önce fiyatı, dönemi ve yenilemeyi gösterir, ödemeyi alır ve onayı size gönderir. Kart bilgileriniz bize hiç gelmez.</p>
+<p><strong>Satın alma adımları.</strong> Menü › Premium sayfasında planınızı seçersiniz, sonra mağazanın ödeme penceresinde satın almayı onaylarsınız. Onaylayana kadar planı değiştirebilir ya da vazgeçebilirsiniz; onayladığınızda ücreti ödemekle yükümlü olursunuz. Premium, satın almanız doğrulanınca açılır.</p>
+<p><strong>Yenileme.</strong> Premium siz iptal edene kadar sürer. Mağaza ücreti, seçtiğiniz plana göre her ay ya da her yıl yeniden alır. Yıllık planda yeni bir yılın ücreti isteğiniz ya da onayınız olmadan alındıysa bu ücret size iade edilir (Abonelik Sözleşmeleri Yönetmeliği m. 13). Bunun için bize yazın. App Store'dan aldıysanız, ödemeyi Apple tahsil ettiği için iadeyi <a href="https://reportaproblem.apple.com">Apple'dan</a> da isteyin.</p>
+<p><strong>İptal.</strong> Premium'u satın aldığınız mağazadan istediğiniz zaman, gerekçe göstermeden ve ceza ödemeden iptal edebilirsiniz:</p>
 <ul>
-  <li>hakaret, taciz, tehdit, nefret söylemi ya da ayrımcılık;</li>
-  <li>müstehcen ya da şiddet içeren içerik;</li>
-  <li>yanıltıcı sağlık iddiaları, hastalık tedavisi vaadi, ilaç ya da tıbbi ürün önerisi;</li>
-  <li>başkasının kişisel verisi ya da başkasına ait fikrî mülkiyet;</li>
-  <li>reklam, istenmeyen ileti ya da yasaya aykırı herhangi bir içerik.</li>
+  <li>Android: Google Play › Ödemeler ve abonelikler › Abonelikler (<a href="https://support.google.com/googleplay/answer/7018481">yardım</a>)</li>
+  <li>iPhone: Ayarlar › adınız › Abonelikler (<a href="https://support.apple.com/118428">yardım</a>)</li>
 </ul>
-<p>7.3. Bu kurallara aykırı içeriği önceden haber vermeden kaldırabilir, ihlal eden hesabı kısıtlayabilir ya da kapatabiliriz. Şikâyetlerinizi <a href="#iletisim">bölüm 15</a>'teki e-posta adresine gönderebilirsiniz; en geç 24 saat içinde inceleriz.</p>
+<p>Bir sonraki ücretin alınmaması için yenileme tarihinden en az iki gün önce iptal edin: yeni dönemin ücretini Apple dönem başlamadan önceki son 24 saat içinde, Google Play ise ülkeye göre son 48 saat içinde alabilir. İptal ettikten sonra Premium, ödediğiniz dönemin sonuna kadar açık kalır. <strong>Uygulamayı ya da In1 hesabınızı silmek aboneliği iptal etmez.</strong></p>
+<p><strong>Dönem bitmeden sona erdirme.</strong> Dönemin sonunu beklemek istemezseniz sözleşmeyi hemen sona erdirebilirsiniz; kullanmadığınız sürenin ücreti kesinti yapılmadan iade edilir. Google Play'den aldıysanız <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> adresine yazın. İsteğinizi en geç 7 gün içinde yerine getirir, sözleşmenin sona erdiğini e-postayla bildirir ve kalan ücretin bunu izleyen 15 gün içinde iade edilmesini sağlarız (Abonelik Sözleşmeleri Yönetmeliği m. 22-25). App Store'dan aldıysanız hemen iptal ve kalan sürenin ücreti için <a href="https://www.apple.com/emea/support/itunes/contact.html">Apple Destek</a>'e başvurun; Türkiye'den 00800 4488 29878 numarasını da arayabilirsiniz. Bize de yazabilirsiniz, yardımcı oluruz.</p>
+<p><strong>Plan değiştirme.</strong> Aylık ve yıllık plan arasında uygulamadan geçiş yapabilirsiniz; bunun için Premium'u aldığınız mağazayı kullanan bir telefon gerekir. Değişikliğin ne zaman geçerli olacağına mağaza karar verir.</p>
+<p><strong>Premium sona erdiğinde</strong> ya da yenileme ödemesi alınamayıp mağazanın tanıdığı ek süre dolduğunda telefonunuzdaki kayıtlar kalır, ücretsiz olan her şey çalışmaya devam eder. Sizden ayrıca ücret ya da ceza istemeyiz. Otomatik yedekleme durur ve yedeği uygulamadan geri yükleyemezsiniz. Yedek silinmez: onu istediğiniz zaman silebilir, yeniden abone olabilir ya da bizden ücretsiz bir kopyasını isteyebilirsiniz.</p>
 
-<h2 id="mulkiyet">8. Fikrî mülkiyet</h2>
-<p>8.1. Uygulama; yazılımı, tasarımı, In1 adı ve logosu, hareket görselleri ve videoları, metinleri ve besin kütüphanesinin derlenmesi dahil, Platform'a ya da lisans verenlerine aittir. Bu koşullar size 3.1'deki kullanım hakkı dışında bir hak vermez.</p>
-<p>8.2. Besin değerleri kamuya açık resmî veri kaynaklarından derlenmiştir; kaynaklar ve lisansları Uygulama'daki "Veri kaynakları" sayfasında listelenir.</p>
+<h2 id="cayma">7. Cayma hakkı ve iade</h2>
+<p><strong>14 günlük cayma hakkı.</strong> Premium'u satın aldığınız günden itibaren 14 gün içinde, gerekçe göstermeden ve ceza ödemeden sözleşmeden cayabilirsiniz (6502 sayılı Tüketicinin Korunması Hakkında Kanun m. 48; Mesafeli Sözleşmeler Yönetmeliği m. 9-12). Süre dolmadan <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> adresine ya da posta adresimize caydığınızı açıkça yazmanız yeter; bildirimi Premium'u aldığınız mağazaya da gönderebilirsiniz. Aşağıdaki formu kullanabilirsiniz, ama zorunda değilsiniz.</p>
+<p>Ödediğiniz tutarın tamamı, bildiriminiz ulaştıktan sonra 14 gün içinde, satın alırken kullandığınız ödeme aracına uygun biçimde ve sizden masraf alınmadan iade edilir. App Store'dan aldıysanız, ödemeyi Apple tahsil ettiği için iadeyi aşağıdaki yoldan Apple'dan da isteyin. Yeni bir ücret alınmaması için aboneliği mağazada da iptal edin.</p>
+<div class="kutu"><strong>Örnek Cayma Formu</strong><br>(Bu formu yalnızca sözleşmeden caymak istediğinizde doldurup gönderin.)<br><br>Kime: Ali Emre CİNEMRE, Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye, in1destek@gmail.com<br>Bu formla, aşağıdaki hizmetin sunulmasına ilişkin sözleşmeden cayma hakkımı kullandığımı beyan ederim.<br>Sipariş tarihi:<br>Cayma hakkına konu hizmet: In1 Premium (aylık / yıllık)<br>Hizmetin bedeli:<br>Tüketicinin adı ve soyadı:<br>Tüketicinin adresi:<br>Tüketicinin imzası (yalnızca kâğıt üzerinde gönderilirse):<br>Tarih:</div>
+<p><strong>Mağazadan iade isteme.</strong> Google Play'den aldıysanız satın almadan sonraki 48 saat içinde <a href="https://support.google.com/googleplay/answer/15574897">Google Play'den iade isteyebilir</a>, bu süreden sonra bize yazabilirsiniz. App Store'dan aldıysanız iadeyi <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> adresinden isteyin. Bu yollar yasal haklarınızın yanındadır, onların yerine geçmez.</p>
+<p>Mağaza bir ödemeyi iade edip aboneliği sona erdirirse Premium hemen kapanır. Telefonunuzdaki kayıtlar ve yedeğiniz silinmez.</p>
 
-<h2 id="sureklilik">9. Hizmetin sürekliliği</h2>
-<p>9.1. Uygulama'yı geliştirmeye devam ederiz; özellik ekleyebilir, değiştirebilir ya da kaldırabiliriz. Ücretli bir özelliği kaldırırsak bunu Uygulama içinde önceden duyururuz.</p>
-<p>9.2. Sunucuya dayanan özellikler bakım, arıza ya da altyapı sağlayıcılarımızdaki kesintiler nedeniyle geçici olarak kullanılamayabilir. Telefonunuzda çalışan özellikler internet olmadan da çalışır.</p>
-<p>9.3. Telefonunuzdaki kayıtlar yalnızca o telefonda tutulur. Telefonunuzun kaybolması, bozulması ya da Uygulama'nın silinmesi hâlinde bu kayıtları ancak bulut yedeği almışsanız geri yükleyebilirsiniz. Gelişim fotoğrafları bulut yedeğine girmez; telefonunuzla birlikte kaybolur.</p>
+<h2 id="fiyat">8. Fiyat değişiklikleri</h2>
+<p>Fiyatı yalnızca şu nedenlerle değiştirebiliriz: sunucu ve barındırma giderlerinin artması ya da azalması, mağaza komisyonları, vergiler, döviz kurları, yeni yasal yükümlülükler ya da Premium özelliklerinin genişlemesi. Ücretini ödediğiniz bir dönem hiçbir zaman pahalanmaz.</p>
+<p>Fiyat artacaksa mağaza bunu, yeni fiyatın uygulanmasından en az 30 gün önce size bildirir. Yeni fiyat uygulanmaya başlamadan aboneliği ücretsiz iptal edebilirsiniz. Mağaza yeni fiyat için onayınızı isterse ve onay vermezseniz yeni fiyat uygulanmaz, abonelik ödediğiniz dönemin sonunda biter.</p>
 
-<h2 id="sorumluluk">10. Sorumluluğun sınırı</h2>
-<p>10.1. Uygulama "olduğu gibi" sunulur. Kesintisiz ya da hatasız çalışacağını veya belirli bir sonuca (kilo, performans, sağlık) ulaşacağınızı taahhüt etmeyiz.</p>
-<p>10.2. Uygulama'daki programları ve planları uygulamanızdan, Uygulama dışındaki iletişim ile ödemelerden doğan zararlardan sorumlu değiliz.</p>
-<p>10.3. Bu koşullardan doğan bir zarara yol açarsak ödeyeceğimiz en yüksek tutar, zararın doğduğu tarihten önceki on iki ayda bize ödediğiniz abonelik bedelidir; hiç ödeme yapmadıysanız bu tutar sıfırdır. Kâr kaybı ve veri kaybı gibi dolaylı zararlar bu kapsama girmez.</p>
-<p>10.4. Zararı kasten ya da ağır ihmalle vermişsek, hayata ve sağlığa verilen zararlarda ve yasanın sınırlamaya izin vermediği diğer hâllerde yukarıdaki sınırlar uygulanmaz. Tüketici olarak yasadan doğan haklarınız saklıdır.</p>
+<h2 id="icerik">9. İçeriğiniz ve kullanım kuralları</h2>
+<p>Uygulamaya girdikleriniz size aittir. Onları yalnızca uygulama sizin için çalışabilsin diye saklar ve işleriz. Şu anda kullanıcılar birbirinin içeriğini göremez.</p>
+<p>Lütfen hukuka aykırı içerikleri; hakaret, tehdit ya da nefret içeren sözleri; yanıltıcı sağlık iddialarını; başkalarının kişisel verilerini ve başkalarına ait eserleri kaydetmeyin, göndermeyin. In1 ile bağlantılı bir şeyin hukuka aykırı olduğunu düşünüyorsanız <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> adresine yazın; ne olduğunu, nerede olduğunu ve nedenini belirtin. Her bildirimi bir insan inceler ve e-postayla cevaplar.</p>
 
-<h2 id="fesih">11. Sona erme</h2>
-<p>11.1. Uygulama'yı kullanmayı istediğiniz zaman bırakabilirsiniz. Hesabınızı Uygulama içinden (Menü › Profil › Hesabımı sil) ya da e-postayla sildirebilirsiniz; silinen verilerin ayrıntısı Gizlilik Politikası'nın 11. bölümündedir. Aboneliğinizi ayrıca mağazadan iptal etmeyi unutmayın (6.3).</p>
-<p>11.2. Bu koşulları ihlal ederseniz hesabınızı kısıtlayabilir ya da kapatabiliriz. Ağır olmayan ihlallerde önce sizi uyarırız.</p>
+<h2 id="fikri">10. Haklarımız ve veri kaynakları</h2>
+<p>Uygulama ile yazılımı, tasarımı, adı, logosu, hareket görselleri ve videoları, metinleri ve besin kütüphanesi bize ya da bunların kullanım hakkını bize verenlere aittir. Size yalnızca <a href="#kullanim">bölüm 3</a>'te anlatılan kullanım hakkı tanınır.</p>
+<p>Besin değerleri kamuya açık resmî besin tablolarından gelir; bütün besinler aynı kurala uysun diye bazıları dönüştürülmüş ya da yeniden hesaplanmıştır. Kaynaklar ve kaynağın belirttiği lisanslar Menü › Gizlilik ve yasal › Veri kaynakları sayfasında listelenir.</p>
 
-<h2 id="apple">12. iPhone kullanıcıları için Apple hükümleri</h2>
-<p>Uygulama'yı App Store'dan indirdiyseniz aşağıdakiler de geçerlidir:</p>
-<p>12.1. Bu koşullar sizinle Platform arasındadır, Apple Inc. ("Apple") ile değil. Uygulama'dan ve içeriğinden Apple değil, yalnızca Platform sorumludur.</p>
-<p>12.2. Kullanım hakkınız, sahip olduğunuz ya da denetiminizde olan Apple marka ürünlerde, Apple Medya Hizmetleri Hüküm ve Koşulları'ndaki kullanım kurallarına uygun kullanımla sınırlıdır; ancak Uygulama, Aile Paylaşımı ya da toplu satın alma yoluyla satın alanla ilişkilendirilmiş öbür hesaplarca da kullanılabilir (bu istisna Uygulama'nın kendisi içindir; Uygulama içi satın almalar Aile Paylaşımı'yla paylaşılmaz).</p>
-<p>12.3. Uygulama'nın bakımı ve desteği yalnızca Platform'un sorumluluğundadır; Apple'ın Uygulama için bakım ve destek hizmeti sunma yükümlülüğü hiçbir şekilde yoktur.</p>
-<p>12.4. Uygulama yürürlükteki herhangi bir garantiye uymazsa Apple'a bildirebilirsiniz; Apple, varsa Uygulama için ödediğiniz satın alma bedelini size iade eder. Yasanın izin verdiği en geniş ölçüde Apple'ın Uygulama'ya ilişkin başka hiçbir garanti yükümlülüğü yoktur; garantiye uymamaktan doğan diğer bütün talep, kayıp, yükümlülük, zarar, maliyet ve masraflar yalnızca Platform'un sorumluluğundadır.</p>
-<p>12.5. Uygulama'yla ya da ona sahip olmanız ve onu kullanmanızla ilgili, sizin ya da üçüncü kişilerin ileri sürdüğü taleplerin ele alınmasından Apple değil Platform sorumludur; bu talepler, bunlarla sınırlı olmamak üzere, (i) ürün sorumluluğu taleplerini, (ii) Uygulama'nın yürürlükteki yasal ya da düzenleyici gereklere uymadığı iddialarını ve (iii) tüketici koruma, gizlilik ya da benzeri mevzuattan doğan talepleri kapsar.</p>
-<p>12.6. Bir üçüncü kişi, Uygulama'nın ya da ona sahip olmanızın ve onu kullanmanızın kendi fikrî mülkiyet hakkını ihlal ettiğini iddia ederse bu iddianın incelenmesi, savunulması, sulhle çözülmesi ve sonuçlandırılması Apple'ın değil, yalnızca Platform'un sorumluluğundadır.</p>
-<p>12.7. ABD hükümetinin ambargo uyguladığı ya da "terörü destekleyen ülke" saydığı bir ülkede bulunmadığınızı ve ABD hükümetinin yasaklı ya da kısıtlı kişiler listelerinde yer almadığınızı beyan ve taahhüt edersiniz.</p>
-<p>12.8. Uygulama'yı kullanırken Apple hesabınızın ve kullandığınız diğer üçüncü taraf hizmetlerinin koşullarına uymanız gerekir.</p>
-<p>12.9. Apple ve Apple'ın bağlı ortaklıkları bu koşulların lehtar üçüncü tarafıdır; bu koşulları kabul ettiğinizde Apple, bunları size karşı lehtar üçüncü taraf olarak uygulama hakkını kazanır (ve bu hakkı kabul etmiş sayılır).</p>
+<h2 id="hizmet">11. Hizmetin sürekliliği ve uygulamadaki değişiklikler</h2>
+<p>Telefonunuzda çalışan özellikler internet olmadan da çalışır. Sunucumuzu kullanan özellikler bakım, arıza ya da hizmet aldığımız şirketlerdeki kesintiler yüzünden bir süre çalışmayabilir.</p>
+<p>Uygulamayı geliştirmeye devam ediyoruz; özellik ekleyebilir ya da değiştirebiliriz. Ücretli bir özelliği yalnızca haklı bir nedenle (güvenlik, yasal bir yükümlülük, Apple'da, Google'da ya da barındırma şirketimizde bir değişiklik veya kötüye kullanım) değiştirir ya da kaldırırız ve bunu size önceden bildiririz. Değişiklik Premium'u sizin için kötüleştirirse sözleşmeyi gerekçe göstermeden ve ceza ödemeden sona erdirebilirsiniz; kullanmadığınız sürenin ücreti iade edilir.</p>
 
-<h2 id="degisiklik">13. Değişiklikler</h2>
-<p>13.1. Bu koşulları değiştirebiliriz. Her değişiklikte üstteki tarih ve sürüm numarası değişir. Haklarınızı ya da ödemelerinizi etkileyen önemli bir değişikliği yürürlüğe girmeden önce Uygulama içinde duyururuz.</p>
-<p>13.2. Değişiklikten sonra Uygulama'yı kullanmaya devam etmeniz yeni sürümü kabul ettiğiniz anlamına gelir. Kabul etmiyorsanız Uygulama'yı kullanmayı bırakabilir ve hesabınızı sildirebilirsiniz.</p>
+<h2 id="sorumluluk">12. Bir sorun çıkarsa: haklarınız ve sorumluluğumuz</h2>
+<p>Premium, bu koşullarda ve mağazada anlatıldığı gibi çalışmazsa hizmet, yasadaki adıyla “ayıplı” sayılır. Bu durumda 6502 sayılı Kanun'un 15'inci maddesindeki şu haklardan birini seçebilirsiniz:</p>
+<ul>
+  <li>hizmetin yeniden görülmesi;</li>
+  <li>hizmetin sonucunda ortaya çıkan bir şey varsa onun ücretsiz onarımı;</li>
+  <li>ayıp oranında bedelden indirim;</li>
+  <li>sözleşmeden dönme.</li>
+</ul>
+<p>Bunların masrafı bize aittir. Seçtiğiniz hakla birlikte Türk Borçlar Kanunu'na göre tazminat da isteyebilirsiniz. Bu haklar, kural olarak hizmetin verildiği tarihten itibaren iki yıl içinde kullanılır (m. 16).</p>
+<p>Kusurumuzla size verdiğimiz zarardan Türk hukukuna göre sorumluyuz. Bu koşullardaki hiçbir hüküm, 6502 sayılı Kanun'dan ve Türk Borçlar Kanunu'ndan doğan haklarınızı kaldırmaz ya da sınırlamaz. <a href="#saglik">Bölüm 2</a>'deki sağlık uyarıları sizi korumak içindir; haklarınızdan vazgeçtiğiniz anlamına gelmez.</p>
 
-<h2 id="hukuk">14. Uygulanacak hukuk</h2>
-<p>14.1. Bu koşullara Türk hukuku uygulanır.</p>
-<p>14.2. Uyuşmazlıklarda Platform'un yerleşim yerindeki mahkemeler ve icra daireleri yetkilidir. Tüketici olarak tüketici hakem heyetlerine ve tüketici mahkemelerine başvurma hakkınız saklıdır. Türkiye dışında yaşıyorsanız, yaşadığınız ülkenin tüketiciyi koruyan ve sözleşmeyle değiştirilemeyen hükümleri de size uygulanır.</p>
-<p>14.3. Bir hükmün geçersiz sayılması diğer hükümleri etkilemez.</p>
+<h2 id="sona-erme">13. Sözleşmenin sona ermesi</h2>
+<p>Uygulamayı kullanmayı istediğiniz zaman bırakabilir, hesabınızı Menü › Profil › Hesabımı sil yolundan ya da e-postayla sildirebilirsiniz (<a href="./#hesap-silme">Gizlilik Politikası ve Aydınlatma Metni</a>). Devam eden bir aboneliğiniz varsa onu mağazadan ayrıca iptal edin.</p>
+<p>Bir hesabı yalnızca bu koşullar ağır biçimde ya da tekrar tekrar ihlal edilirse kısıtlar ya da kapatırız. Beklemenin makul olmayacağı durumlar dışında önce sizi uyarır, nedenini e-postayla yazarız; o e-postayı cevaplayarak itiraz edebilirsiniz. Yedeğinizin bir kopyasını isteyebilirsiniz. Premium'u biz erken sona erdirirsek, nedeni ne olursa olsun, kullanmadığınız süre için ödediğinizi geri alırsınız.</p>
+<p>Premium'u ya da uygulamanın tamamını sunmayı da bırakabiliriz, örneğin artık işletemeyecek duruma gelirsek. Bunu size en az iki ay önceden bildiririz. Kullanmadığınız süre için ödediğinizi geri alırsınız; o güne kadar yedeğinizin bir kopyasını isteyebilirsiniz.</p>
 
-<h2 id="iletisim">15. İletişim</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (gerçek kişi)<br>E-posta: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Posta adresi: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>Uygulama'yla ilgili her türlü soru, destek talebi ve şikâyet için bu adreslere yazabilirsiniz.</p>
+<h2 id="apple">14. iPhone kullanıcıları için ek koşullar</h2>
+<p>Uygulamayı App Store'dan indirdiyseniz:</p>
+<ol>
+  <li>Bu koşullar sizinle bizim aramızdadır; Apple Inc. (“Apple”) taraf değildir. Uygulamadan ve içeriğinden Apple değil, yalnızca biz sorumluyuz.</li>
+  <li>Kullanım hakkınız, uygulamayı sahip olduğunuz ya da denetiminizde olan Apple markalı ürünlerde, Apple Medya Hizmetleri Hüküm ve Koşulları'ndaki Kullanım Kuralları'nın izin verdiği şekilde kullanmakla sınırlıdır. Satın alanla ilişkili diğer hesaplar da uygulamayı Aile Paylaşımı, toplu satın alma ya da Vâris (Legacy Contact) yoluyla kullanabilir. Uygulama içi satın almalar Aile Paylaşımı ile paylaşılmaz.</li>
+  <li>Uygulamanın bakımından ve desteğinden yalnızca biz sorumluyuz. Apple'ın bakım ya da destek verme yükümlülüğü yoktur.</li>
+  <li>Uygulama, kendisi için geçerli olan bir garantiye uygun değilse bunu Apple'a bildirebilirsiniz; Apple, varsa uygulamanın satın alma bedelini size iade eder. Yürürlükteki hukukun izin verdiği en geniş ölçüde, Apple'ın uygulama için başka bir garanti yükümlülüğü yoktur. Bir garantiye uygun olmamaktan doğan diğer bütün talep, kayıp, yükümlülük, zarar, maliyet ve giderler bizim sorumluluğumuzdadır.</li>
+  <li>Uygulamayla ya da onu elinizde bulundurmanız ve kullanmanızla ilgili olarak sizin ya da üçüncü bir kişinin ileri sürdüğü talepleri ele almaktan Apple değil, biz sorumluyuz. Ürün sorumluluğu talepleri, uygulamanın yasaların ya da diğer düzenlemelerin bir gereğine uymadığı yönündeki talepler ve tüketicinin korunması, gizlilik ya da benzeri mevzuattan doğan talepler bunun içindedir.</li>
+  <li>Üçüncü bir kişi, uygulamanın ya da onu elinizde bulundurmanızın ve kullanmanızın kendi fikrî mülkiyet haklarını ihlal ettiğini ileri sürerse bu talebin araştırılmasından, savunulmasından, uzlaşmayla çözülmesinden ve sonuçlandırılmasından Apple değil, yalnızca biz sorumluyuz.</li>
+  <li>ABD hükûmetinin ambargo uyguladığı ya da “terörü destekleyen” ülke olarak belirlediği bir ülkede bulunmadığınızı ve ABD hükûmetinin yasaklı ya da kısıtlı kişiler listelerinden hiçbirinde yer almadığınızı beyan ve taahhüt edersiniz.</li>
+  <li>Uygulamayı kullanırken sizin için geçerli üçüncü taraf koşullarına, örneğin mobil operatörünüzün koşullarına uymanız gerekir.</li>
+  <li>Apple ve bağlı şirketleri bu koşulların lehtarı olan üçüncü kişilerdir. Koşulları kabul ettiğinizde Apple, lehtar üçüncü kişi olarak bunları size karşı ileri sürme hakkına sahip olur ve bu hakkı kabul etmiş sayılır.</li>
+</ol>
+
+<h2 id="degisiklik">15. Bu koşullardaki değişiklikler</h2>
+<p>Koşulları yalnızca haklı bir nedenle değiştiririz: yeni bir yasal yükümlülük, güvenlik, metnin daha açık yazılması, uygulamadaki bir değişiklik ya da Apple'da, Google'da veya barındırma şirketimizde bir değişiklik. Bunu değişiklik yürürlüğe girmeden önce, değişikliği gösteren bir uygulama güncellemesiyle ya da hesabınızın e-posta adresine göndereceğimiz bir iletiyle bildiririz. Sayfanın başındaki tarih ve sürüm de değişir.</p>
+<p>Ücretini ödediğiniz dönemde koşullar aleyhinize değişmez. Aleyhinize olan bir değişiklik sizi ancak açıkça kabul ederseniz bağlar; uygulamayı kullanmaya devam etmeniz kabul sayılmaz. Kabul etmezseniz sizin için önceki metin geçerli kalır; isterseniz sözleşmeyi sona erdirebilirsiniz. Premium'u önceki metinle sunmaya devam edemezsek biz de makul bir süre önceden haber vererek sözleşmeyi sona erdirebiliriz. Her iki durumda kullanmadığınız süre için ödediğinizi geri alırsınız.</p>
+
+<h2 id="hukuk">16. Uygulanacak hukuk ve uyuşmazlıklar</h2>
+<p>Bu koşullara Türk hukuku uygulanır.</p>
+<p>Bir uyuşmazlıkta başvuracağınız yer, uyuşmazlığın değerine göre değişir. Parasal sınırı Ticaret Bakanlığı her yıl ilan eder:</p>
+<ul>
+  <li><strong>Sınırın altında:</strong> yaşadığınız ya da işlemin yapıldığı yerdeki tüketici hakem heyetine başvurmanız zorunludur. Başvuruyu e-Devlet girişiyle <a href="https://tuketicisikayeti.ticaret.gov.tr">tuketicisikayeti.ticaret.gov.tr</a> adresinden de yapabilirsiniz.</li>
+  <li><strong>Sınırın üstünde:</strong> dava açmadan önce arabulucuya başvurmanız gerekir. Anlaşma olmazsa tüketici mahkemesine gidersiniz; davayı yaşadığınız yerdeki tüketici mahkemesinde de açabilirsiniz.</li>
+</ul>
+<p>İsterseniz önce bize yazın; bu bir zorunluluk değildir.</p>
+<p>Bir hüküm geçersizse diğerleri yürürlükte kalır.</p>
+
+<h2 id="iletisim">17. İletişim</h2>
+<p>Uygulamanın ve Premium hizmetinin sağlayıcısı aşağıdadır. Soru, şikâyet, cayma ve fesih bildirimlerinizi bu adreslere gönderebilirsiniz.</p>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (gerçek kişi, şirket değil)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>E-posta: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
 
 </body>
 </html>

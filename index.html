@@ -45,8 +45,9 @@
   th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
   .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
   code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
@@ -57,243 +58,230 @@
 <body>
 
 <h1>In1 - Gizlilik Politikası ve Aydınlatma Metni</h1>
-<p class="meta">Son güncelleme: 14 Aralık 2026 · Sürüm 17 · <a href="en/">English</a></p>
-<p class="en">An <a href="en/">English translation</a> of this page is available. If the two texts differ, this Turkish text prevails.</p>
+<p class="meta">Yürürlük tarihi: 24 Aralık 2026 · Sürüm 18</p>
 <p class="diller"><strong lang="tr">Türkçe</strong> · <a href="en/" lang="en" hreflang="en">English</a> · <a href="de/" lang="de" hreflang="de">Deutsch</a> · <a href="fr/" lang="fr" hreflang="fr">Français</a> · <a href="es/" lang="es" hreflang="es">Español</a> · <a href="pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="it/" lang="it" hreflang="it">Italiano</a> · <a href="ar/" lang="ar" hreflang="ar">العربية</a> · <a href="ru/" lang="ru" hreflang="ru">Русский</a> · <a href="uk/" lang="uk" hreflang="uk">Українська</a> · <a href="ro/" lang="ro" hreflang="ro">Română</a> · <a href="pl/" lang="pl" hreflang="pl">Polski</a> · <a href="bg/" lang="bg" hreflang="bg">Български</a> · <a href="cs/" lang="cs" hreflang="cs">Čeština</a> · <a href="hr/" lang="hr" hreflang="hr">Hrvatski</a> · <a href="sr/" lang="sr" hreflang="sr">Српски</a> · <a href="sr-latn/" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="el/" lang="el" hreflang="el">Ελληνικά</a> · <a href="sq/" lang="sq" hreflang="sq">Shqip</a> · <a href="hu/" lang="hu" hreflang="hu">Magyar</a> · <a href="ja/" lang="ja" hreflang="ja">日本語</a> · <a href="ko/" lang="ko" hreflang="ko">한국어</a> · <a href="zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="id/" lang="id" hreflang="id">Bahasa Indonesia</a></p>
-
+<p class="en">Bu sayfa Türkiye'de yaşayanlar için yazıldı. Başka bir ülkede yaşıyorsanız yukarıdan başka bir sayfa seçebilirsiniz; buradaki temel sözlerimiz herkes için geçerlidir.</p>
 
 <nav>
 <strong>İçindekiler</strong>
 <ul>
-  <li><a href="#ozet">Kısa özet</a></li>
-  <li><a href="#veri-sorumlusu">1. Veri sorumlusu ve iletişim</a></li>
-  <li><a href="#kapsam">2. Kapsam</a></li>
-  <li><a href="#veriler">3. Hangi verileri, nerede işliyoruz</a></li>
-  <li><a href="#saglik">4. Sağlık verileri ve açık rıza</a></li>
-  <li><a href="#amaclar">5. Amaçlar ve hukuki dayanaklar</a></li>
-  <li><a href="#paylasim">6. Verilerinizi kimler görür</a></li>
-  <li><a href="#yurt-disi">7. Yurt dışına aktarım</a></li>
-  <li><a href="#washington">7.2 Washington eyaleti (ABD)</a></li>
-  <li><a href="#saklama">8. Saklama süreleri</a></li>
+  <li><a href="#ozet">Kısaca</a></li>
+  <li><a href="#veri-sorumlusu">1. Veri sorumlusu</a></li>
+  <li><a href="#telefonda">2. Telefonunuzda kalanlar</a></li>
+  <li><a href="#veriler">3. Telefonunuzdan çıkan veriler ve nedenleri</a></li>
+  <li><a href="#saglik">4. Sağlık verileri ve açık rızanız</a></li>
+  <li><a href="#amaclar">5. Verileri hangi amaçla ve hangi hukuki sebeple işliyoruz</a></li>
+  <li><a href="#paylasim">6. Verileriniz kimlere, neden gidiyor</a></li>
+  <li><a href="#yurt-disi">7. Verileriniz hangi ülkelerde</a></li>
+  <li><a href="#saklama">8. Ne kadar süre saklıyoruz</a></li>
   <li><a href="#guvenlik">9. Güvenlik</a></li>
   <li><a href="#haklar">10. Haklarınız</a></li>
-  <li><a href="#hesap-silme">11. Hesabınızı ve verilerinizi silme</a></li>
-  <li><a href="#cocuklar">12. Çocuklar</a></li>
-  <li><a href="#degisiklik">13. Değişiklikler</a></li>
+  <li><a href="#hesap-silme">11. In1 hesabınızı ve verilerinizi silme</a></li>
+  <li><a href="#cocuklar">12. Çocuklar ve gençler</a></li>
+  <li><a href="#degisiklik">13. Bu metindeki değişiklikler</a></li>
   <li><a href="#iletisim">14. İletişim</a></li>
-  <li><a href="#aydinlatma">Aydınlatma Metni (KVKK m.10)</a></li>
 </ul>
 </nav>
 
-<h2 id="ozet">Kısa özet</h2>
+<h2 id="ozet">Kısaca</h2>
 <ul>
-  <li><strong>Hesap açmadan kullanabilirsiniz.</strong> O zaman bütün verileriniz yalnızca telefonunuzda kalır; bize hiçbir veri gelmez.</li>
-  <li><strong>Sağlık niteliğindeki verileriniz</strong> (kilo, vücut ölçüleri, doğum tarihi, cinsiyet, antrenman ve beslenme kayıtları) sunucumuza yalnızca siz açıkça onay verirseniz gider: <em>"Buluta yedekle"</em> dediğinizde ve - yalnızca izin verdiğiniz özetler için - kendi yapay zekâ asistanınızı bağlarsanız (<a href="#yz">3.8</a>).</li>
-  <li><strong>Reklam yok, takip yok, veri satışı yok.</strong> Uygulamada analitik, çökme raporu veya reklam kütüphanesi bulunmaz.</li>
-  <li><strong>Sunucumuz Almanya'da</strong> (Frankfurt) çalışır. Bildirimler ve "Google ile giriş" için Google'ın, iPhone'da "Apple ile giriş", bildirim iletimi ve App Store ödemeleri için ayrıca Apple'ın altyapısı kullanılır.</li>
-  <li><strong>Hesabınızı ve bütün sunucu verilerinizi</strong> istediğiniz zaman sildirebilirsiniz (<a href="#hesap-silme">bölüm 11</a>).</li>
+  <li><strong>Uygulamayı hesap açmadan kullanabilirsiniz.</strong> Bu durumda antrenman, öğün, vücut ölçüsü ve profil kayıtlarınız telefonunuzda kalır. Uygulama açılırken yalnızca küçük teknik istekler gönderilir (<a href="#acilis">bölüm 3.1</a>).</li>
+  <li><strong>Sağlığınızla ilgili kayıtlar sunucumuza ancak bulut yedeğini açarsanız gelir</strong>, o da açık rızanızı verdikten sonra (<a href="#saglik">bölüm 4</a>).</li>
+  <li><strong>Reklam yok, kullanım takibi yok, veri satışı yok.</strong></li>
+  <li><strong>Veritabanımız Almanya'da, Frankfurt'tadır.</strong> Onu Türkiye'den yönetiyoruz; hizmet aldığımız şirketlerin bir bölümü ABD'de ve Singapur'dadır (<a href="#yurt-disi">bölüm 7</a>).</li>
+  <li><strong>Yedeğinizi ya da hesabınızı istediğiniz zaman silebilirsiniz</strong> (<a href="#hesap-silme">bölüm 11</a>).</li>
 </ul>
 
-<h2 id="veri-sorumlusu">1. Veri sorumlusu ve iletişim</h2>
-<p>In1 uygulamasını ("Uygulama"; Android paket adı <code>com.cctogether.in1</code>, iPhone paket kimliği <code>com.cctogether.in1.ios</code>) geliştiren ve işleten, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") anlamında veri sorumlusu:</p>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (gerçek kişi)<br>E-posta: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Posta adresi: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>İleride bir şirket kurulursa yalnızca bu bölüm güncellenir.</p>
+<h2 id="veri-sorumlusu">1. Veri sorumlusu</h2>
+<p>Bu sayfa hem gizlilik politikamız hem de 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10'uncu maddesinin gerektirdiği aydınlatma metnidir. Sizi bilgilendirir, onayınızı istemez. Bulut yedeği için gereken açık rızayı ayrı bir metinle, uygulamanın içinde isteriz.</p>
+<p>Verilerinizin hangi amaçla ve nasıl işleneceğine karar veren kişi, yani veri sorumlusu, uygulamayı Türkiye'de geliştiren ve işleten Ali Emre CİNEMRE'dir. Aşağıda “biz” dediğimizde onu kastediyoruz.</p>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (gerçek kişi, şirket değil)<br>E-posta: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Posta adresi: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
+<p>Bu metin In1 uygulamasının Android (<code>com.cctogether.in1</code>) ve iPhone (<code>com.cctogether.in1.ios</code>) sürümlerini ve in1app.net ile legal.in1app.net web sayfalarımızı kapsar.</p>
+<p>Avrupa Birliği ya da Avrupa Ekonomik Alanı ülkelerinden birinde, Birleşik Krallık'ta ya da başka bir ülkede yaşıyorsanız ülkenizin hukukuna göre yazılan sayfaya <a href="https://legal.in1app.net/en/">dil sayfalarımızdan</a> ulaşabilirsiniz.</p>
 
-<h2 id="kapsam">2. Kapsam</h2>
-<p>Bu metin Uygulama'nın Android ve iPhone (iOS) sürümlerini kapsar. Google Play, App Store, Google ya da Apple hesabınız ve altyapı sağlayıcımız Supabase gibi üçüncü tarafların kendi gizlilik politikaları ayrıca geçerlidir; bağlantıları <a href="#paylasim">bölüm 6</a>'da bulabilirsiniz.</p>
-
-<h2 id="veriler">3. Hangi verileri, nerede işliyoruz</h2>
-
-<h3>3.1 Telefonunuzda kalan veriler (herkes için)</h3>
-<p>Uygulama'nın çekirdeği çevrimdışı çalışır. Aşağıdakiler telefonunuzdaki uygulama veritabanında tutulur ve siz istemedikçe cihazdan çıkmaz:</p>
+<h2 id="telefonda">2. Telefonunuzda kalanlar</h2>
+<p>Uygulama internet olmadan da çalışır. Şunları telefonunuzda, kendi depolama alanında tutar:</p>
 <ul>
-  <li><strong>Antrenman kayıtları:</strong> programlar, döngüler, şablonlar, yaptığınız setler (tekrar, ağırlık), tamamlanmış antrenmanlar.</li>
-  <li><strong>Beslenme kayıtları:</strong> öğünler, tarifler, beslenme planları ve döngüleri, paket etiketinden değerlerini girerek eklediğiniz kendi besinleriniz, "yendi / es geçtim" işaretleri.</li>
-  <li><strong>Vücut ölçümleri:</strong> kilo, çevre ölçüleri ve girdiğiniz diğer ölçümler, tarihleriyle.</li>
-  <li><strong>Profil:</strong> boy, cinsiyet, doğum tarihi, isim, kullanıcı adı, e-posta, birim ve bildirim tercihleri.</li>
-  <li><strong>Gelişim fotoğrafları:</strong> Fotoğraflarım bölümüne galerinizden eklediğiniz fotoğraflar uygulamanın kendi klasöründe tutulur; bulut yedeğine girmez, Android'in ve iPhone'un (iCloud) cihaz yedeğine de girmez.</li>
-  <li><strong>Kendi hareketleriniz:</strong> kütüphaneye eklediğiniz kendi hareketleriniz ve onlara galeriden eklediğiniz fotoğraf ve videolar (video telefonda sessiz ve en çok 20 saniye olarak küçültülür) uygulamanın kendi klasöründe tutulur; bulut yedeğine ve cihaz yedeğine girmez, bize gelmez.</li>
+  <li><strong>Antrenman:</strong> programlar, döngüler, şablonlar, yaptığınız setler (tekrar, ağırlık ya da süre, dinlenme), kardiyo süresi ve mesafesi, tamamladığınız antrenmanlar (başlangıç ve bitiş saatleriyle).</li>
+  <li><strong>Beslenme:</strong> öğünler, tarifler, beslenme planları, kendi eklediğiniz besinler ve hangi öğünleri “yendi” olarak işaretlediğiniz.</li>
+  <li><strong>Vücut ölçüleri:</strong> kilo, çevre ölçüleri ve girdiğiniz diğer değerler, tarihleriyle birlikte.</li>
+  <li><strong>Profil:</strong> boy, cinsiyet, doğum tarihi, yemediğinizi belirttiğiniz besinler ve alerjenler, antrenman deneyiminiz, nerede ve hangi ekipmanla antrenman yaptığınız, günlük makro hedefiniz, birim ve bildirim ayarlarınız ve rastgele üretilmiş bir kimlik kodu. Uygulama adınızı sormaz; eski bir sürümde yazdığınız ad hâlâ duruyor olabilir.</li>
+  <li><strong>Gelişim fotoğraflarınız</strong>; ayrıca <strong>kendi oluşturduğunuz hareketler</strong>, fotoğraf ve videolarıyla birlikte.</li>
+  <li><strong>Ayarlarınız ve listeleriniz:</strong> alışveriş listeniz, seçtiğiniz mutfaklar, makro hesaplayıcıya verdiğiniz cevaplar ve hatırlatma saatleriniz.</li>
 </ul>
-<p>Bu verileri biz göremeyiz. Android'in otomatik yedeği (Google Drive) ve telefondan telefona aktarım bu uygulama için kapalıdır; verilerin bizim sunucumuza yalnızca iki gidiş yolu vardır: 3.3'teki düğme ve kendi yapay zekâ asistanınızı bağlarsanız yalnızca izin verdiğiniz özetler (<a href="#yz">3.8</a>). iPhone'da telefonunuzun iCloud yedeği açıksa bu kayıtlar Apple'ın tuttuğu cihaz yedeğine de girebilir; o yedeği Apple saklar, biz göremeyiz. Uygulamayı kaldırdığınızda bu veriler silinir.</p>
+<p>Bulut yedeğini açmadığınız sürece bunların hiçbirini göremeyiz (<a href="#yedek">bölüm 3.3</a>). Uygulamanın verileri Android'in otomatik yedeğine de iPhone'un iCloud ve bilgisayar yedeklerine de girmez. Bu yüzden kayıtlarınızı başka bir telefona taşımanın tek yolu uygulamadaki bulut yedeğidir.</p>
+<p>Sildiğiniz bir kayıt uygulamadan hemen kalkar, telefonun depolama alanından ise yaklaşık 7 gün sonra tamamen silinir. Uygulamayı kaldırdığınızda telefonda tuttuğu her şey silinir. iPhone'da uygulamayı oturumu kapatmadan kaldırırsanız oturum bilginiz, uygulamayı yeniden yükleyene kadar telefonun Anahtar Zinciri'nde kalır; yeniden yüklediğinizde ilk açılışta temizlenir. Bu bilginin içinde kayıtlarınızdan hiçbir şey yoktur.</p>
 
-<h3>3.2 Hesap verileri</h3>
-<p>Hesap açmak isteğe bağlıdır; bulut yedek için gerekir.</p>
+<h2 id="veriler">3. Telefonunuzdan çıkan veriler ve nedenleri</h2>
+
+<h3 id="acilis">3.1 Uygulama açılırken (hesabınız olsun ya da olmasın)</h3>
 <ul>
-  <li><strong>Google ile ya da Apple ile giriş:</strong> hesap yalnızca Google hesabınızla ya da (iPhone'da) Apple hesabınızla açılır. Google'dan yalnızca hesabınızın e-posta adresi ve Google kullanıcı kimliği alınır. Apple'dan yalnızca e-posta adresiniz - ya da e-postanızı gizlemeyi seçtiyseniz Apple'ın sizin için oluşturduğu aktarma adresi - ve Apple kullanıcı kimliği alınır. Adınızı ve profil fotoğrafınızı almıyoruz. Uygulama'da şifre oluşturulmaz; şifreniz Google'da ya da Apple'da kalır, bize hiç gelmez.</li>
-  <li><strong>Teknik erişim kayıtları:</strong> oturum açma zamanı ve IP adresi gibi bilgiler, güvenlik amacıyla altyapı sağlayıcımızın kimlik doğrulama sisteminde tutulur.</li>
+  <li>Uygulama, sunucumuza yeni bir sürümün ya da bakım duyurusunun olup olmadığını sorar. Bu istekte platform (Android ya da iOS), işletim sistemi sürümü ve bağlantı yazılımımızın sürümü bulunur. Her internet isteğinde olduğu gibi, sunucumuzu barındıran şirket IP adresinizi görür. Kayıtlarınızdan hiçbiri gönderilmez.</li>
+  <li>Bildirimlerin çalışabilmesi için uygulama Google'ın Firebase hizmetine, iPhone'da ayrıca Apple'ın bildirim hizmetine kaydolur. Google'a rastgele bir kurulum kimliği, bir bildirim jetonu (bildirimin doğru telefona ulaşmasını sağlayan kod), IP adresiniz, uygulama ve işletim sistemi sürümü gider; iPhone'da buna telefon modeli, dil ve saat dilimi eklenir. Hesabınız yoksa bu kimlik ve jeton bize gelmez.</li>
 </ul>
-<p>Tutulduğu yer: Supabase (<a href="#paylasim">bölüm 6</a>). Süre: hesabınız silinene kadar.</p>
 
-<h3>3.3 Bulut yedek (yalnızca siz isterseniz)</h3>
-<p>Menü › Bulut yedeği sayfasındaki (Uygulama'nın önceki sürümlerinde: Menü › Premium ve bulut yedeği) <strong>"Buluta yedekle"</strong> düğmesine bastığınızda 3.1'de sayılan bütün kayıtlarınız (antrenman, beslenme, ölçüm ve profil) hesabınıza bağlı olarak sunucumuza kopyalanır. İlk yedeği siz tetiklersiniz ve o an açık rızanız istenir (bölüm 4); rıza verdikten sonra Uygulama yedeğinizi kendiliğinden güncel tutar: kayıtlarınız değiştikçe (Uygulama açıkken birkaç dakikada bir ve Uygulama arka plana geçerken) yedeğe eklenir ve aynı hesapla giriş yaptığınız başka bir cihaza kendiliğinden iner. Yeni bir cihazda yedeğiniz size sorulmadan inmez: o cihazda yedeği bir kez siz indirdikten (<strong>"Buluttan geri yükle"</strong>) ya da o cihazdan bir kez siz yedek aldıktan sonra kendiliğinden yürür. Kendiliğinden yedeklemeyi durdurmak için yedeğinizi silmeniz yeterlidir (aşağıda).</p>
-<p>Bu yedek sağlık niteliğinde veri içerdiği için ilk yedekten önce açık rızanız istenir (<a href="#saglik">bölüm 4</a>). Yedekte, sildiğiniz kayıtların "silindi" izi de tutulur; böylece silme işlemi iki cihaz arasında doğru aktarılır. Bu iz en fazla 7 gün tutulur, sonra sunucudan kalıcı olarak silinir.</p>
-<p>İlk yedekte verdiğiniz rızanın kaydı (rızanın türü ve tarihi) da sunucuda tutulur. Menü › Bulut yedeği sayfasındaki <strong>"Bulut yedeğini sil"</strong> düğmesi yedeğinizi siler ve rızanızı geri çeker. Rızayı verdiğinizi ve geri çektiğinizi gösterebilmemiz için yalnızca rızanın türü, verildiği ve geri çekildiği tarih saklanır; bu kayıt yedeğinizin içeriğinden hiçbir şey taşımaz ve kimseye gösterilmez.</p>
-<p>Süre: yedek, siz silene ya da hesabınızı silene kadar; rıza ve geri çekme kaydı, hesabınız silinene kadar.</p>
-
-<h3>3.4 Bildirimler</h3>
-<p>Hesabınızla ilgili bildirimleri gönderebilmek için telefonunuzun Firebase bildirim jetonu ve uygulama diliniz sunucuda tutulur. Bildirim metni sunucumuzdan Google'ın <strong>Firebase Cloud Messaging</strong> hizmeti aracılığıyla telefonunuza iletilir; iPhone'da bu iletim ayrıca Apple'ın bildirim hizmeti (APNs) üzerinden geçer. Oturumu kapattığınızda jeton silinir. Bildirimleri uygulama ayarlarından kapatabilirsiniz. Gönderilen bildirimlerin kaydı en geç 30 gün içinde silinir. Antrenman ve öğün hatırlatmaları telefonunuzun içinde üretilir; sunucudan gelmez.</p>
-
-<h3>3.5 Ödeme</h3>
-<p>Abonelikler Android'de Google Play, iPhone'da App Store üzerinden alınır. Kart ve ödeme bilgileriniz Google'da ya da Apple'da kalır; bize hiç gelmez. Bize yalnızca satın almanın doğrulama kaydı (ürün, plan, durum, bitiş tarihi ve mağazanın işlem numarası) ulaşır; bunu Google'ın ya da Apple'ın sisteminde doğrular ve hesabınıza bağlı olarak saklarız.</p>
-<p>Aboneliğin iptali ve iade talepleri satın aldığınız mağaza (Google Play ya da App Store) üzerinden, o mağazanın iade politikasına göre yürür. Avrupa Birliği'ndeki kullanıcıların yasal cayma ve iade hakları saklıdır.</p>
-
-<h3>3.6 Toplamadıklarımız</h3>
-<p>Konum, rehber, mikrofon ve reklam kimliği toplanmaz. Kamera kullanılmaz. Galerinize genel erişim izni istenmez: Uygulama yalnızca sizin seçtiğiniz fotoğrafları okur (gelişim fotoğrafları ve kendi hareketlerinize eklediğiniz fotoğraf ve videolar için). Uygulamada analitik, çökme raporu veya reklam kütüphanesi yoktur. Verilerinizi satmıyor, reklam amacıyla paylaşmıyoruz. Hakkınızda otomatik karar alma ya da profilleme yapılmaz; antrenman ve beslenme programları sizin seçimlerinizden, telefonunuzun içinde üretilir.</p>
-
-<h3 id="testci">3.7 Kapalı test dönemi</h3>
-<p>Uygulama yayına çıkmadan önceki kapalı test süresince, test dönemi sona ermeden hesap açanlar Premium'u test dönemi boyunca ücretsiz kullandı. Mağaza inceleme hesapları ve Apple ile giriş yapılarak açılan hesaplar (iPhone sürümü o dönemde yayında değildi) bunun dışındaydı. Bunun için yeni bir veri işlenmedi: yalnızca hesabınızın açılış tarihine (3.2) bakıldı. Test dönemi Uygulama'nın yayına çıkmasıyla sona erdi; ücretsiz kullanım da onunla birlikte kendiliğinden bitti.</p>
-
-<h3 id="yz">3.8 Kendi yapay zekâ asistanınızı bağlamak (yalnızca bağlarsanız)</h3>
-<p>Premium'unuz varsa, zaten kullandığınız bir yapay zekâ asistanını (örneğin Claude ya da ChatGPT) In1 hesabınıza bağlayabilirsiniz. Siz kurmadıkça hiçbir bağlantı yoktur ve her bağlantıyı kendiniz onaylarsınız: giriş yaptıktan sonra in1app.net/connect sayfamızda ya da Uygulama'nın içindeki bir kodla.</p>
-<p><strong>Asistan neyi okuyabilir:</strong> yalnızca izin verdiğiniz özetleri. Sekiz özet vardır; her biri kapalı gelir ve her bağlantı için ayrı seçilir: beslenme bilgileri, besinleriniz, antrenman özeti, hareket geçmişi, kas dağılımı, vücut ölçüleri (kilo ve çevre ölçülerinin özeti), makro takibi ve tarifleriniz. İzin verdiğiniz her özet için telefonunuz kayıtlarınızdan kısa bir özet hazırlar ve bir kopyasını sunucumuzda tutar; asistan, siz ondan istediğinizde bu özeti okur. Asistan kayıtlarınızın tamamını, bulut yedeğinizi, e-posta adresinizi, gelişim fotoğraflarınızı ve yemediğiniz olarak işaretlediğiniz besinleri okuyamaz. Ayrıca In1'in kişisel veri içermeyen genel hareket ve besin listelerine bakabilir.</p>
-<p><strong>Asistan neyi yazabilir:</strong> kayıtlarınıza hiçbir şey. Yalnızca öneri bırakabilir (program, tarif, öğün planı ya da makro hedefi). Öneri Uygulama'da bekler ve ancak düğmeye kendiniz basarsanız kayıtlarınıza girer.</p>
-<p><strong>Veri kime gider:</strong> asistanın okuduğu, siz istediğiniz için o asistanı sunan şirkete gider (örneğin Claude için Anthropic, ChatGPT için OpenAI). Bu şirket ülkeniz dışında olabilir; o andan sonra kendi koşulları ve gizlilik politikası geçerlidir, veriyi nasıl işlediği bizim denetimimizde değildir. Verinizi hiçbir yapay zekâ sağlayıcısına kendiliğimizden göndermeyiz ve asistanla konuşmanızı görmeyiz: bize yalnızca asistanın In1'e yaptığı istekler ulaşır. Bu istekler sunucumuza Cloudflare'in ağı üzerinden gelir (<a href="#paylasim">bölüm 6</a>).</p>
-<p><strong>Sunucuda ne tutulur:</strong> bağlantı kaydı (asistanın kendine verdiği ad, tarihler, verdiğiniz izinler ve erişim anahtarlarının tek yönlü özeti - anahtarların kendisi asla); izin verdiğiniz özetler; sizi bekleyen öneriler; hangi özetin ne zaman okunduğunun kaydı; ve bağlantı kurulurken, kötüye kullanımı sınırlamak için, isteğin kendisi ile IP adresinin tek yönlü özeti.</p>
-<p><strong>Denetiminiz ve süre:</strong> bir izni Uygulama'dan kapatabilir, bir bağlantıyı Uygulama'dan kesebilir, In1'i asistanınızın kendi ayarlarından ayırabilir ya da bize yazabilirsiniz. Bir özet, iznini kapattığınızda ya da Premium'unuz bittiğinde en geç ertesi gün silinir; kesilen ya da süresi dolan bağlantı, okuma kaydıyla birlikte en geç ertesi gün; kurulum istekleri en geç ertesi gün; bekleyen öneri 6 gün sonra, kabul ettiğiniz ya da sildiğiniz öneri en geç ertesi gün silinir. Hesabınızı sildiğinizde hepsi silinir.</p>
-<p>Bu özetler sağlıkla ilgili veri içerebildiği için, bir özete izin vermeniz o özet için açık rızanız sayılır (<a href="#saglik">bölüm 4</a>).</p>
-
-<h2 id="saglik">4. Sağlık verileri ve açık rıza</h2>
-<p>Kilo, vücut ölçüleri, doğum tarihi, cinsiyet ile antrenman ve beslenme kayıtlarınız KVKK'ya göre <strong>özel nitelikli (sağlık) kişisel veri</strong> sayılabilir. Bu veriler telefonunuzdan yalnızca iki kapıdan çıkar ve ikisinde de önce açık rızanız istenir: <strong>bulut yedek</strong> - "Buluta yedekle" düğmesine ilk bastığınızda; ve <strong>kendi yapay zekâ asistanınız</strong> - onu bağlarken izin verdiğiniz her özet için ayrı ayrı (<a href="#yz">3.8</a>).</p>
-<p>Rızanızı vermezseniz yalnızca o özellik çalışmaz; Uygulama'nın geri kalanı etkilenmez. Rızanızı geri almak için Menü › Bulut yedeği sayfasındaki "Bulut yedeğini sil" düğmesiyle bulut yedeğinizi silebilir (<a href="#hesap-silme">bölüm 11</a>), yapay zekâ asistanınızın bir özetini kapatabilir ya da bağlantısını kesebilirsiniz (3.8). Geri alma, o ana kadar yapılan işlemenin hukuka uygunluğunu etkilemez.</p>
-<p>Uygulama bir tıbbi cihaz değildir ve tıbbi tavsiye vermez.</p>
-
-<h2 id="amaclar">5. Amaçlar ve hukuki dayanaklar</h2>
-<div class="scroll">
-<table>
-  <tr><th>Amaç</th><th>Veri</th><th>Dayanak (KVKK)</th></tr>
-  <tr><td>Hesap açmak ve oturum yönetmek</td><td>e-posta adresi, Google ya da Apple kullanıcı kimliği</td><td>Sözleşmenin kurulması ve ifası (m.5/2-c)</td></tr>
-  <tr><td>Bulut yedek almak ve geri yüklemek</td><td>3.1'deki kayıtlar</td><td>Açık rıza (m.6 - sağlık verisi)</td></tr>
-  <tr><td>Bulut yedeği için rızanızı verdiğinizi ve geri çektiğinizi ispat etmek</td><td>rızanın türü, verildiği ve geri çekildiği tarih</td><td>Bir hakkın tesisi, kullanılması veya korunması (m.5/2-e)</td></tr>
-  <tr><td>Kendi yapay zekâ asistanınızı bağlamak ve ona izin verdiğiniz özetleri sunmak (yalnızca bağlarsanız, 3.8)</td><td>izin verdiğiniz özetler; bağlantı kaydı, sizi bekleyen öneriler ve okuma kaydı; bağlantı kurulurken isteğin kendisi ile IP adresinin tek yönlü özeti</td><td>Özetler: açık rıza, her özete ayrı ayrı (m.6 - sağlık verisi); bağlantı kaydı, öneriler ve okuma kaydı: sözleşmenin ifası; kurulum isteğinin izi (kötüye kullanımı sınırlamak için): meşru menfaat (m.5/2-f)</td></tr>
-  <tr><td>Bildirim göndermek</td><td>jeton, dil, bildirim metni</td><td>Sözleşmenin ifası</td></tr>
-  <tr><td>Güvenlik ve kötüye kullanımı önleme</td><td>erişim kayıtları</td><td>Meşru menfaat (m.5/2-f)</td></tr>
-  <tr><td>Abonelik doğrulama</td><td>Google Play ya da App Store satın alma kaydı</td><td>Sözleşmenin ifası</td></tr>
-  <tr><td>Yasal yükümlülükler ve resmî talepler</td><td>ilgili kayıt</td><td>Hukuki yükümlülük (m.5/2-ç)</td></tr>
-</table>
-</div>
-
-<h2 id="paylasim">6. Verilerinizi kimler görür</h2>
+<h3 id="hesap">3.2 Hesabınız (isteğe bağlı)</h3>
 <ul>
-  <li><strong>Hizmet sağlayıcılarımız</strong> (bizim adımıza veri işleyenler):
-    <ul>
-      <li><strong>Supabase, Inc.</strong> (ABD) - veritabanı, kimlik doğrulama ve dosya deposu. Verileriniz Supabase'in Frankfurt / Almanya bölgesindeki (AWS eu-central-1) sunucularında tutulur. <a href="https://supabase.com/privacy" rel="noopener">supabase.com/privacy</a></li>
-      <li><strong>Google LLC</strong> (ABD) - Firebase Cloud Messaging (bildirim iletimi), Google ile giriş, Google Play (uygulama dağıtımı ve abonelik ödemeleri). <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
-      <li><strong>Apple Inc.</strong> (ABD) - yalnızca iPhone sürümünde: Apple ile giriş, bildirimlerin iletimi (APNs), App Store (uygulama dağıtımı ve abonelik ödemeleri). <a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a></li>
-      <li><strong>GitHub, Inc.</strong> (ABD) - yalnızca felaket kurtarma kopyası: sunucunun ayda bir alınan, <strong>bizim anahtarımızla şifrelenmiş</strong> tam kopyası 90 gün saklanır. Anahtar yalnızca veri sorumlusundadır; GitHub içeriği okuyamaz (bölüm 8). <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub gizlilik bildirimi</a></li>
-    </ul>
-  </li>
-  <li><strong>Kendi bağladığınız yapay zekâ asistanı</strong> (3.8): onu sunan şirket, yalnızca izin verdiğiniz özetleri, siz asistandan okumasını istediğinizde alır. Bizim adımıza değil, kendi koşullarıyla hareket eder.</li>
-  <li><strong>Cloudflare, Inc.</strong> (ABD) - yalnızca yapay zekâ asistanı bağlantısı için: asistanın istekleri sunucumuza Cloudflare'in ağı üzerinden gelir; orada kayıt tutmuyoruz. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">cloudflare.com/privacypolicy</a></li>
-  <li><strong>Yetkili kamu kurumları:</strong> yalnızca yasal zorunluluk hâlinde ve talebin kapsamıyla sınırlı.</li>
+  <li>Hesap yalnızca Google ile ya da iPhone'da Apple ile açılır. E-posta adresinizi ve Google'daki ya da Apple'daki kullanıcı kimliğinizi alırız. Apple'da e-postanızı gizlerseniz Apple'ın sizin için oluşturduğu aktarma adresini alırız.</li>
+  <li>Google ile giriş yaptığınızda oturum sistemimiz, Google'ın gönderdiği adı ve profil fotoğrafının bağlantısını da kaydeder. Bunları Google'dan biz istemedik, uygulamada da kullanmıyoruz. Apple ikisini de göndermez.</li>
+  <li>Her giriş için zamanı, IP adresini ve cihaz türünü (telefon ya da geniş ekranlı cihaz) tutarız. Bir hesap aynı anda bir telefonda ve bir geniş ekranlı cihazda açık olabilir.</li>
+  <li>In1'in ayrı bir şifresi yoktur. Google ya da Apple şifreniz bize hiç gelmez.</li>
 </ul>
-<p>Bunların dışında verilerinizi kimseyle paylaşmıyor, satmıyoruz.</p>
 
-<h2 id="yurt-disi">7. Yurt dışına aktarım</h2>
-<p>Sunucularımız Almanya'dadır; Supabase, Google, Apple ve GitHub şirketleri ABD'dedir (GitHub'a yalnızca şifreli felaket kurtarma kopyası gider). Hesap açtığınızda verileriniz bu ülkelere aktarılır. Kendi yapay zekâ asistanınızı bağlarsanız asistanın istekleri ABD'deki Cloudflare'in ağı üzerinden gelir ve asistanın okuduğu, onu sunan şirkete gider; bu şirket ülkeniz dışında olabilir (<a href="#yz">3.8</a>). Aktarım, KVKK m.9 uyarınca <strong>açık rızanıza</strong> dayanır: hesap açarken ve bulut yedek kapısında bu aktarımı da onaylarsınız; asistanınıza giden özetler için onayı, asistanı bağlarken her özete ayrı ayrı verirsiniz. Hesap açmadan kullanımda hiçbir veri yurt dışına - ya da başka herhangi bir yere - gitmez.</p>
-
-<h3 id="turkiye-disi">7.1 Türkiye dışındaki kullanıcılar</h3>
-<p>Bu politika, hangi ülkede olursanız olun bütün kullanıcılar için geçerlidir; <a href="#haklar">bölüm 10</a>'daki hakları herkese tanıyoruz. KVKK, veri sorumlusunun bulunduğu Türkiye'nin yasasıdır. Avrupa Birliği / Avrupa Ekonomik Alanı veya Birleşik Krallık'ta yaşıyorsanız Genel Veri Koruma Tüzüğü (GDPR / UK GDPR) de uygulanır:</p>
+<h3 id="yedek">3.3 Bulut yedeği (yalnızca siz açarsanız)</h3>
+<p>Bulut yedeği için bir hesap, devam eden bir Premium aboneliği ve açık rızanız gerekir. İlk yedekten önce uygulama size nelerin kopyalanacağını gösterir ve rızanızı ister; rıza olmadan hiçbir şey yedeklenmez. İlk yedeği siz başlatırsınız. Sonrasında kayıtlarınız değiştikçe uygulama yedeği kendiliğinden günceller. Aynı hesapla giriş yaptığınız başka bir cihazda bir kez geri yükleme ya da yedekleme yaparsanız kayıtlarınız bundan sonra o cihaza da kendiliğinden gelir.</p>
 <ul>
-  <li><strong>Hukuki dayanaklar</strong> bölüm 5'teki tabloyla aynıdır: sözleşmenin ifası (GDPR m.6/1-b), meşru menfaat (m.6/1-f), hukuki yükümlülük (m.6/1-c); sağlık verisi için - bulut yedeği ve kendi yapay zekâ asistanınıza izin verdiğiniz her özet (3.8) - açık rıza (m.9/2-a).</li>
-  <li><strong>Ek haklarınız:</strong> verilerinizi makine tarafından okunabilir biçimde alma (veri taşınabilirliği), işlemenin kısıtlanmasını isteme, rızanızı istediğiniz zaman geri çekme ve kendi ülkenizdeki veri koruma otoritesine şikâyet etme.</li>
-  <li><strong>Aktarım:</strong> verileriniz AB içinde (Almanya) tutulur. Google'a, Apple'a, Cloudflare'e, Supabase'in ABD'deki şirketine ve GitHub'a (yalnızca bizim anahtarımızla şifrelenmiş felaket kurtarma kopyası) aktarım, bu şirketlerin standart sözleşme maddeleri ve varsa AB-ABD Veri Gizliliği Çerçevesi sertifikaları kapsamındadır.</li>
+  <li><strong>Kopyalananlar:</strong> <a href="#telefonda">bölüm 2</a>'de sayılan antrenman, beslenme, vücut ölçüsü ve profil kayıtları. Kilo, vücut ölçüleri, doğum tarihi, cinsiyet, boy, yemediğiniz besinler ve alerjenler bunların içindedir.</li>
+  <li><strong>Kopyalanmayanlar:</strong> gelişim fotoğrafları, kendi oluşturduğunuz hareketler, bunların fotoğraf ve videoları (yalnızca bu hareketlere verdiğiniz adlar, onları kullanan antrenmanların içinde kopyalanır), alışveriş listeniz, mutfak seçimleriniz, makro hesaplayıcı cevaplarınız ve hatırlatma saatleriniz.</li>
+  <li><strong>Sildiğiniz kayıtlar,</strong> silme işlemi diğer cihazınıza da ulaşsın diye yedekte “silindi” işaretiyle en fazla 7 gün durur. Sonra sunucudan tamamen silinir.</li>
+  <li><strong>Premium'unuz biterse</strong> otomatik yedekleme durur ve yedeği uygulamadan geri yükleyemezsiniz; ama yedek silinmez. Onu Premium olmadan da istediğiniz zaman silebilirsiniz. Bize yazarsanız yedeğinizin bir kopyasını, yaygın kullanılan ve bilgisayarla okunabilen bir dosya biçiminde ücretsiz göndeririz.</li>
+  <li><strong>Yedeklemeyi durdurmak ve rızanızı geri almak için</strong> Menü › Bulut yedeği sayfasındaki “Bulut yedeğini sil” düğmesine basın. Yedek sunucudan hemen silinir.</li>
+  <li>Rızanızın kaydını tutarız: yalnızca türünü, verildiği ve geri alındığı tarihleri.</li>
 </ul>
-<p>Diğer ülkelerde yerel yasaların size tanıdığı ek haklar saklıdır; başvuru için aynı adresi kullanabilirsiniz.</p>
 
+<h3 id="bildirimler">3.4 Bildirimler</h3>
+<p>Antrenman ve öğün hatırlatmaları telefonunuzda oluşturulur, sunucudan gelmez. Giriş yaptıysanız sunucumuz bildirim jetonunuzu, uygulama dilinizi, cihaz türünü ve jetonun en son kaydedildiği zamanı tutar. Şu anda sunucumuzun gönderdiği tek ileti, metni olmayan sessiz bir sinyaldir: aynı türden başka bir cihazda giriş yaptığınızda önceki cihaza, oturumunun kapatılıp kapatılmadığını kontrol etmesini söyler. Bu sinyal Google'ın Firebase hizmetinden, iPhone'da ayrıca Apple'ın hizmetinden geçer. Hatırlatmaları uygulamadan, bütün bildirimleri telefonunuzun ayarlarından kapatabilirsiniz.</p>
 
-<!-- 7.2 icindekiler listesinde YER ALIR ama 7.1 almaz (5 Eylul 2026, bilerek):
-     yasanin kendisi "belirgin baglanti" ariyor, 7.1'in boyle bir zorunlulugu yok. -->
-<h3 id="washington">7.2 Amerika Birleşik Devletleri - Washington eyaleti sakinleri</h3>
-<p>Washington eyaletinde yaşıyorsanız <strong>My Health My Data Act</strong> (Tüketici Sağlık Verisi Yasası) sizin için de geçerlidir. Bu yasa kilo, vücut ölçüleri, beslenme ve fiziksel aktivite gibi bilgileri <em>tüketici sağlık verisi</em> sayar. Aşağıdakiler bu yasanın açıkça yazılmasını istediği bilgilerdir; hepsi politikanın başka bölümlerinde de anlatılmıştır.</p>
+<h3 id="odeme">3.5 Premium satın alırken</h3>
+<p>Ödemeyi Google Play'de ya da App Store'da yaparsınız. Kart ve banka bilgileriniz bize hiç gelmez. Satın almayı başlattığınızda uygulama, abonelik doğru hesaba bağlansın diye mağazaya In1 hesabınızın rastgele üretilmiş kimliğini verir; adınızı ya da e-posta adresinizi vermez. Mağaza satın alma kaydını sunucumuza gönderir, biz de kaydı mağazaya sorup doğrularız. Ürünü ve planı, durumu ve bitiş tarihini, mağazanın satın almaya verdiği numarayı, bunun test amaçlı bir satın alma olup olmadığını, kaydın ilk alındığı ve en son kontrol edildiği zamanı saklarız. Abonelik yenilendiğinde, iptal edildiğinde, bittiğinde ya da ücreti iade edildiğinde mağaza, siz uygulamayı açmasanız bile bunu bize bildirir.</p>
+<p>Kötüye kullanımı önlemek için her kontrolde hesap kimliğiniz, IP adresiniz ve satın alma numarasının tek yönlü özeti (numaranın kendisine geri dönülemeyen bir kod) de kaydedilir ve en fazla iki gün saklanır. Bir abonelik zaten başka bir In1 hesabına bağlıysa, onu aynı mağaza hesabıyla kullanmaya çalışan kişi bir ipucu görür: o In1 hesabına nasıl giriş yapıldığını ve e-posta adresinin ilk harfiyle alan adını. Adresin tamamı hiçbir zaman gösterilmez.</p>
+
+<h3 id="yazisma">3.6 Bize yazarsanız</h3>
+<p>E-posta adresiniz ve yazdıklarınız Gmail kutumuza (Google, ABD) gelir. Menü › İletişim'den başlarsanız uygulama, kendi e-posta uygulamanızda bir taslak açar ve içine uygulama sürümünü, işletim sistemini, telefon modelini, dili ve konuyu yazan bir satır ekler. Bu satırı görür, isterseniz silersiniz; siz göndermeden hiçbir şey gitmez. İletinizi yalnızca size cevap vermek ve isteğinizi yerine getirmek için kullanırız. E-postalarımızı bir yapay zekâ aracının yardımıyla sınıflandırırız (<a href="#paylasim">bölüm 6</a>).</p>
+
+<h3 id="web">3.7 Web sayfalarımız ve başka sitelere bağlantılar</h3>
+<p>in1app.net ve legal.in1app.net çerez kullanmaz, ziyaret ölçümü yapmaz. Sayfaları GitHub barındırır, hukuki metinlerin sayfaları Cloudflare üzerinden iletilir. Bir sayfa açtığınızda bu şirketler, sayfayı ulaştırmak ve güvenlik için IP adresinizi alır. Uygulamada yalnızca siz basınca açılan bağlantılar da vardır: uygulama mağazaları, sosyal medya hesaplarımız ve besin sayfalarında, o besinin değerlerini yayımlayan kamu kurumunun sitesi. Açtığınız site IP adresinizi alır; bir besinin kaynak bağlantısı, o siteye hangi besine baktığınızı da gösterir.</p>
+
+<h3 id="yapmadiklarimiz">3.8 Yapmadıklarımız</h3>
 <ul>
-  <li><strong>Hangi tüketici sağlık verisini topluyoruz:</strong> kilo ve vücut ölçüleri, boy, doğum tarihi, cinsiyet, antrenman kayıtları ve beslenme kayıtları (<a href="#veriler">bölüm 3</a>).</li>
-  <li><strong>Nereden geliyor:</strong> yalnızca sizin Uygulama'ya girdiklerinizden. Başka bir kaynaktan veri satın almıyor, toplamıyoruz.</li>
-  <li><strong>Niçin topluyoruz:</strong> antrenman programınızı ve beslenme planınızı üretmek, bulut yedeğinizi tutmak ve - siz bağlarsanız - izin verdiğiniz özetleri kendi yapay zekâ asistanınıza sunmak için (3.8). Reklam, profilleme ya da araştırma için kullanılmaz.</li>
-  <li><strong>Kimlerle paylaşıyoruz:</strong> bizim adımıza veri işleyen hizmet sağlayıcılarımızla - Supabase (veritabanı, dosya deposu), Google (bildirim, giriş, Play), iPhone'da Apple (giriş, bildirim iletimi, App Store) ve GitHub (yalnızca bizim anahtarımızla şifrelenmiş felaket kurtarma kopyası); kendi yapay zekâ asistanınızı bağlarsanız, sizin isteğinizle o asistanı sunan şirketle (yalnızca izin verdiğiniz özetler) ve asistanın isteklerini sunucumuza ileten Cloudflare ile; yasal zorunluluk hâlinde yetkili kamu kurumlarıyla. Tam liste <a href="#paylasim">bölüm 6</a>'da.</li>
-  <li><strong>Satış yok:</strong> tüketici sağlık verinizi satmıyoruz, satmayacağız. Yasa satış için ayrı ve imzalı bir yetkilendirme şartı arıyor; biz böyle bir yetkilendirme hiç istemiyoruz.</li>
-  <li><strong>Coğrafi çit yok:</strong> Uygulama konum bilgisi toplamıyor; sağlık kuruluşlarının çevresine sanal sınır (geofence) kurmuyoruz.</li>
-  <li><strong>Haklarınız:</strong> hangi tüketici sağlık verinizin bulunduğunu ve kiminle paylaşıldığını öğrenme, silinmesini isteme, verdiğiniz rızayı geri çekme. Silmeyi Uygulama içinden (Menü › Profil › Hesabımı sil) ya da e-postayla yaptırabilirsiniz; rızanızı bulut yedeğinizi sildirerek ya da - kendi yapay zekâ asistanınız için - bir özetin iznini kapatarak veya bağlantıyı keserek (3.8) geri çekersiniz (<a href="#saglik">bölüm 4</a> ve <a href="#hesap-silme">bölüm 11</a>).</li>
+  <li>Konum, rehber, mikrofon ve kamera verilerinizi ya da reklam kimliğinizi toplamayız. Uygulama yalnızca sizin seçtiğiniz fotoğraf ve videoları okur.</li>
+  <li>Uygulamada kullanım analizi, çökme raporu ya da reklam için bir yazılım bileşeni yoktur; uygulamayı nasıl kullandığınızı ölçmeyiz. Bildirim, giriş ve ödeme için gereken Google bileşenleri, kendi çalışmalarıyla ilgili teknik bilgileri Google'a gönderebilir.</li>
+  <li>Verilerinizi satmayız, reklam için kullanmayız ve size reklam iletisi göndermeyiz.</li>
+  <li>Hakkınızda otomatik karar vermeyiz; tek istisna, mağazanın satın alma kaydına bakıp Premium'u açan ya da kapatan basit kontroldür. Antrenman programları ve beslenme hedefleri, sizin seçimlerinize göre telefonunuzda hesaplanır.</li>
 </ul>
-<p>Başvuru adresi <a href="#haklar">bölüm 10</a>'dakiyle aynıdır: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>. Talebinizi en geç 45 gün içinde sonuçlandırırız; gerekirse bir kez 45 gün daha uzatır ve bunu ilk 45 gün dolmadan size bildiririz. Talebi reddedersek gerekçesini yazar, nasıl itiraz edebileceğinizi anlatırız. Washington Başsavcılığı'na şikâyette bulunma hakkınız saklıdır.</p>
 
-<h2 id="saklama">8. Saklama süreleri</h2>
-<div class="scroll">
-<table>
-  <tr><th>Veri</th><th>Ne kadar tutulur</th></tr>
-  <tr><td>Telefonunuzdaki kayıtlar</td><td>Siz silene ya da uygulamayı kaldırana kadar</td></tr>
-  <tr><td>Hesap (e-posta, kullanıcı kimliği)</td><td>Hesap silinene kadar</td></tr>
-  <tr><td>Bulut yedek</td><td>Siz sildirene ya da hesap silinene kadar</td></tr>
-  <tr><td>Silinen kayıtların yedekteki izi</td><td>En fazla 7 gün</td></tr>
-  <tr><td>Gelişim fotoğrafları</td><td>Yalnızca telefonunuzda; siz silene ya da uygulamayı kaldırana kadar</td></tr>
-  <tr><td>Satın alma doğrulama kaydı</td><td>Hesap silinene kadar</td></tr>
-  <tr><td>Kendi hareketleriniz, fotoğraf ve videoları</td><td>Yalnızca telefonunuzda; siz silene ya da uygulamayı kaldırana kadar</td></tr>
-  <tr><td>Rıza ve geri çekme kaydı (bulut yedek)</td><td>Hesap silinene kadar (yedeği silseniz de; yalnızca rızanın türü ve tarihleri)</td></tr>
-  <tr><td>Bildirim jetonu</td><td>Oturumu kapatana kadar</td></tr>
-  <tr><td>Bildirim gönderim kayıtları</td><td>En geç 30 gün</td></tr>
-  <tr><td>Yapay zekâ asistanı bağlantısı: izin verdiğiniz özetler</td><td>İzni kapattığınız ya da Premium'un bittiği günün ertesi gününe kadar</td></tr>
-  <tr><td>Yapay zekâ asistanı bağlantısı: bağlantı kaydı ve okuma kaydı</td><td>Bağlantının kesildiği ya da süresinin dolduğu günün ertesi gününe kadar</td></tr>
-  <tr><td>Yapay zekâ asistanı bağlantısı: öneriler</td><td>Bekleyen: 6 gün; kabul edilen ya da silinen: en geç ertesi gün</td></tr>
-  <tr><td>Yapay zekâ asistanı bağlantısı: kurulum istekleri</td><td>En geç ertesi gün</td></tr>
-  <tr><td>Erişim ve güvenlik kayıtları</td><td>Altyapı sağlayıcının standart, kısa süresi</td></tr>
-  <tr><td>Felaket kurtarma kopyası (sunucunun şifreli tam kopyası)</td><td>Ayda bir alınır, her kopya 90 gün sonra kendiliğinden silinir</td></tr>
-</table>
-</div>
-<p>Hesabınız silindiğinde yukarıdakilerin tamamı en geç 30 gün içinde silinir; şifreli felaket kurtarma kopyalarından ise en geç 90 gün içinde düşer (<a href="#hesap-silme">bölüm 11</a>).</p>
+<h3 id="yz">3.9 Kendi yapay zekâ asistanınızı bağlama (henüz kullanılamıyor)</h3>
+<p>Uygulama şu anda Claude ya da ChatGPT gibi bir yapay zekâ asistanına bağlanamaz; bu yüzden uygulamadan böyle bir hizmete veri gitmez. Bu özelliği açarsak bir asistanın neleri okuyabileceğini önceden burada anlatırız ve her bilgi türü için ayrı ayrı siz karar verirsiniz. Ayrıntılar: <a href="yapay-zeka-baglantisi.html">yapay zekâ bağlantısı</a>.</p>
+
+<h2 id="saglik">4. Sağlık verileri ve açık rızanız</h2>
+<p>Bulut yedeğinizi sağlık verisi sayıyoruz, çünkü kilo, vücut ölçüsü, alerjen, antrenman ve beslenme kayıtları sağlığınız hakkında bilgi verebilir. KVKK'nın 6'ncı maddesine göre sağlık verisi, özel nitelikli kişisel veridir. Yedeği yalnızca açık rızanızla işleriz (KVKK m. 6/3-a).</p>
+<ul>
+  <li>Açık rızanızı, ilk yedekten önce uygulamadaki ayrı bir sayfada isteriz. Hesap açmak ya da kullanım koşullarını kabul etmek bu rızanın yerine geçmez.</li>
+  <li>Rıza vermek zorunda değilsiniz. Vermezseniz yalnızca bulut yedeği çalışmaz; bu yüzden kayıtlarınızı başka bir telefona da taşıyamazsınız.</li>
+  <li>Rızanızı istediğiniz zaman “Bulut yedeğini sil” düğmesiyle (Menü › Bulut yedeği) geri alabilirsiniz. Geri almadan önce yapılanlar hukuka uygun kalır. Premium aboneliğiniz bununla sona ermez; onu mağazadan ayrıca iptal etmeniz gerekir.</li>
+</ul>
+
+<h2 id="amaclar">5. Verileri hangi amaçla ve hangi hukuki sebeple işliyoruz</h2>
+<div class="scroll"><table>
+<tr><th>Amaç</th><th>Veri</th><th>Hukuki sebep (KVKK)</th></tr>
+<tr><td>Hesabınızı açmak, işletmek ve oturumunuzu açık tutmak</td><td>E-posta adresi, kullanıcı kimliği, giriş kayıtları</td><td>Sözleşmenin kurulması ve ifası (m. 5/2-c)</td></tr>
+<tr><td>Yeni sürüm ve bakım kontrolü; bildirimlerin çalışması</td><td>Bölüm 3.1 ve 3.4'teki teknik veriler</td><td>Uygulamayı güncel ve çalışır tutmaya yönelik meşru menfaatimiz (m. 5/2-f); hesabınız varsa bildirim jetonu için sözleşmenin ifası (m. 5/2-c)</td></tr>
+<tr><td>Satın almanızı doğrulamak ve Premium'u açmak</td><td>Satın alma kaydı</td><td>Sözleşmenin kurulması ve ifası (m. 5/2-c)</td></tr>
+<tr><td>Bulut yedeği, geri yükleme ve kayıtlarınızın cihazlarınız arasında eşitlenmesi</td><td>Bölüm 3.3'teki kayıtlar</td><td>Açık rızanız (m. 6/3-a)</td></tr>
+<tr><td>Sunucudaki veriler kaybolursa onları geri getirebilmek için ayda bir alınan şifreli kopya</td><td>Hesaplar, satın alma kayıtları, yedekler</td><td>Yedekler için, bulut yedeğine verdiğiniz açık rıza (m. 6/3-a); hesap ve satın alma kayıtları için, bir arızadan sonra hizmeti sürdürebilmeye yönelik meşru menfaatimiz (m. 5/2-f)</td></tr>
+<tr><td>Hesapları ve sunucuyu kötüye kullanıma ve saldırılara karşı korumak</td><td>IP adresi, hesap kimliği, erişim kayıtları</td><td>Hesapların ve sunucunun güvenliğine yönelik meşru menfaatimiz (m. 5/2-f)</td></tr>
+<tr><td>Rıza verdiğinizi ya da geri aldığınızı gösterebilmek</td><td>Rızanın türü ve tarihleri</td><td>Bir hakkın tesisi, kullanılması veya korunması (m. 5/2-e)</td></tr>
+<tr><td>İletilerinize ve isteklerinize cevap vermek</td><td>E-posta adresiniz, iletiniz ve içine yazdığınız bilgiler (örneğin bir başvurudaki ad, adres ve kimlik numarası)</td><td>Hesabınız ve Premium ile ilgili konularda sözleşmenin ifası (m. 5/2-c); KVKK başvurularında, m. 13'teki cevap verme yükümlülüğümüz (m. 5/2-ç); diğer sorularda size cevap verebilmeye yönelik meşru menfaatimiz (m. 5/2-f)</td></tr>
+</table></div>
+<p>Bu verileri elektronik ortamda, tamamen otomatik yollarla elde ederiz: uygulamaya girdiklerinizden, Google ya da Apple ile girişinizden, uygulamanın sunucuya yaptığı isteklerden, mağazanın gönderdiği satın alma kaydından ve bize yazdığınız e-postalardan. Yalnızca postayla gönderdiğiniz dilekçe bize kâğıt üzerinde ulaşır.</p>
+<p>Bize veri vermeniz yasal bir zorunluluk değildir. Hesap açmak için e-posta adresiniz ve kullanıcı kimliğiniz gerekir. Açık rızanız olmadan bulut yedeği çalışmaz. Uygulamanın geri kalanı bunların hiçbiri olmadan çalışır.</p>
+
+<h2 id="paylasim">6. Verileriniz kimlere, neden gidiyor</h2>
+<p>Bizim adımıza çalışan şirketler (KVKK'daki adıyla veri işleyenler) yalnızca işleri için gerekeni alır:</p>
+<ul>
+  <li><strong>Supabase Pte. Ltd.</strong> (Singapur) ve bağlı şirketi Supabase, Inc. (ABD): veritabanı, oturum sistemi ve sunucu işlevleri. Veritabanı ve günlük yedekleri Almanya'da, Frankfurt'tadır. Supabase başka şirketlerden de hizmet alır; aralarında Amazon Web Services (barındırma) ve Cloudflare (ağ) vardır. Tam liste <a href="https://supabase.com/legal/customer-resources/subprocessor-list">supabase.com</a> adresindedir. <a href="https://supabase.com/privacy">Gizlilik politikası</a></li>
+  <li><strong>Google LLC</strong> (ABD): bildirimlerin iletilmesi (Firebase Cloud Messaging) ve Gmail kutumuz. <a href="https://policies.google.com/privacy">Gizlilik politikası</a></li>
+  <li><strong>GitHub, Inc.</strong> (ABD): ayda bir, GitHub'ın sunucularında çalışan otomatik bir görev veritabanımızın kopyasını alır, bunu bizim anahtarımızla şifreler ve yalnızca şifreli dosyayı saklar. Dosyayı açan anahtar yalnızca bizdedir. GitHub web sayfalarımızı da barındırır. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Gizlilik politikası</a></li>
+  <li><strong>Resend</strong> (ABD): sunucumuzun otomatik güvenlik ve arıza uyarılarını bize ulaştırır. Bir uyarıda hesap kimliği, ender güvenlik durumlarında IP adresi bulunabilir; kayıtlarınız hiçbir zaman bulunmaz. <a href="https://resend.com/legal/privacy-policy">Gizlilik politikası</a></li>
+  <li><strong>Anthropic, PBC</strong> (ABD): yapay zekâ aracı Claude'u sunucu yönetiminin bir bölümünde ve e-postalarımızı sınıflandırırken kullanırız. Claude bizim erişim yetkimizle ve talimatımızla çalışır; teknik hesap verilerini ve bize gönderdiğiniz e-postaları görebilir. Onu yedeğinizin içeriğini okumak için kullanmayız. <a href="https://www.anthropic.com/legal/privacy">Gizlilik politikası</a></li>
+  <li><strong>Cloudflare, Inc.</strong> (ABD): hukuki metinlerimizin sayfalarını iletir. <a href="https://www.cloudflare.com/privacypolicy/">Gizlilik politikası</a></li>
+</ul>
+<p>Şu şirketler verileri nasıl kullanacaklarına kendileri karar verir, yani ayrı birer veri sorumlusudur ve kendi gizlilik politikalarını uygular:</p>
+<ul>
+  <li><strong>Google</strong>, Google ile giriş yaptığınızda ya da Google Play'de ödeme yaptığınızda. <a href="https://policies.google.com/privacy">Gizlilik politikası</a></li>
+  <li><strong>Apple</strong>, iPhone'da Apple ile giriş yaptığınızda, App Store'da ödeme yaptığınızda ya da bildirim aldığınızda. <a href="https://www.apple.com/legal/privacy/">Gizlilik politikası</a></li>
+</ul>
+<p>Yasa bizi zorunlu tuttuğunda yetkili makamlara, istenenle sınırlı olarak veri veririz; bunun hukuki sebebi kanundan doğan yükümlülüğümüzdür (KVKK m. 5/2-ç). Bulut yedeğinizdeki sağlık verilerini ise yalnızca bir kanun bunu açıkça öngörüyorsa veririz (m. 6/3-b).</p>
+<p>Verilerinizi bunların dışında kimseyle paylaşmayız. Bizim için çalışan her şirketten, verilerinizi en az bu metinde anlatıldığı kadar iyi korumasını bekleriz.</p>
+
+<h2 id="yurt-disi">7. Verileriniz hangi ülkelerde</h2>
+<p>Kayıtlarınızın aslı telefonunuzda durur. Sunucumuza ve hizmet aldığımız şirketlere giden veriler ise yurt dışındadır; sunucuyu Türkiye'den yönetiriz.</p>
+<ul>
+  <li><strong>Almanya (Frankfurt):</strong> hesabınız, satın alma kaydınız, açtıysanız bulut yedeğiniz ve veritabanının günlük yedekleri. Hepsi Supabase'in işlettiği sunucudadır.</li>
+  <li><strong>Singapur ve ABD:</strong> sunucu hizmetini aldığımız Supabase şirketleri bu ülkelerdedir; teknik kayıtlar ve destek kayıtları oralarda da işlenebilir.</li>
+  <li><strong>ABD:</strong> Google (bildirimler, e-posta kutumuz), GitHub (aylık şifreli kopya, web sayfaları), Resend (sunucu uyarıları), Anthropic (sunucu yönetimi, e-postaların sınıflandırılması) ve Cloudflare (hukuki metinlerin sayfaları).</li>
+  <li><strong>Size yakın başka bir ülke:</strong> satın almanızın kontrolü gibi bazı istekleri, sağlayıcımızın size daha yakın bir ülkedeki sunucuları karşılayabilir.</li>
+</ul>
+<p>Google ve Apple, kendilerine ulaşan verileri (bildirimler için olanlar da bunun içindedir) tesislerinin bulunduğu başka ülkelerde de işleyebilir.</p>
+<p>Hesap açmasanız bile <a href="#acilis">bölüm 3.1</a>'deki teknik istekler yurt dışındaki sunuculara gider. Antrenman, beslenme, vücut ölçüsü ve profil kayıtlarınız ise ancak bulut yedeğini açarsanız yurt dışına çıkar.</p>
+<p>Bu ülkelerde Türkiye'dekinden farklı veri koruma kuralları geçerlidir. Daha fazla bilgi için bize yazabilirsiniz.</p>
+
+<h2 id="saklama">8. Ne kadar süre saklıyoruz</h2>
+<div class="scroll"><table>
+<tr><th>Veri</th><th>Süre</th></tr>
+<tr><td>Telefonunuzdaki kayıtlar, fotoğraflar ve videolar</td><td>Siz silene ya da uygulamayı kaldırana kadar</td></tr>
+<tr><td>Hesap (e-posta adresi, kullanıcı kimliği; Google ile girişte ad ve fotoğraf bağlantısı da)</td><td>Hesabınızı silene kadar</td></tr>
+<tr><td>Giriş kayıtları (zaman, IP adresi, cihaz türü)</td><td>Oturumu kapatana ya da oturum sona erene kadar</td></tr>
+<tr><td>Bulut yedeği</td><td>Yedeği ya da hesabınızı silene kadar; Premium bittikten sonra da</td></tr>
+<tr><td>Sildiğiniz bir kaydın yedekteki hâli</td><td>En fazla 7 gün</td></tr>
+<tr><td>Rızanın verildiğini ve geri alındığını gösteren kayıt</td><td>Hesabınızı silene kadar</td></tr>
+<tr><td>Bildirim jetonu</td><td>Oturumu kapatana, jeton geçersiz olana ya da hesabınızı silene kadar</td></tr>
+<tr><td>Bildirim gönderim kayıtları (içinde jeton bulunabilir)</td><td>En fazla 30 gün</td></tr>
+<tr><td>Satın alma kaydı</td><td>Hesabınızı silene kadar; abonelik bittikten sonra da</td></tr>
+<tr><td>Satın alma kontrolleri (hesap kimliği, IP adresi, tek yönlü özet)</td><td>En fazla 2 gün</td></tr>
+<tr><td>Sahte bir satın almayı kullanma girişimi (hesap kimliği, kısaltılmış IP adresi)</td><td>Yaklaşık 90 gün; hesap silinse bile</td></tr>
+<tr><td>Supabase'deki teknik erişim kayıtları (IP adresiyle)</td><td>Biz 7 gün boyunca görebiliriz; Supabase kendi sistem kayıtlarını daha uzun tutabilir</td></tr>
+<tr><td>Supabase'in günlük veritabanı yedekleri</td><td>Yaklaşık 7 gün</td></tr>
+<tr><td>Aylık şifreli kopya</td><td>Her kopya 90 gün</td></tr>
+<tr><td>Bize gönderdiğiniz e-postalar</td><td>İsteğiniz için gerektiği sürece, son iletiden sonra en fazla 3 yıl</td></tr>
+<tr><td>Google'daki kurulum kimliği (Firebase)</td><td>Firebase'de silinene kadar, ardından Google'da en fazla 180 gün</td></tr>
+</table></div>
+<p>Yedeğinizi ya da hesabınızı uygulamadan sildiğinizde veriler sunucumuzdan hemen silinir. Silmeyi e-postayla isterseniz bunu en geç 30 gün içinde yaparız. Veriler, sunucudan silindikten yaklaşık 7 gün sonra günlük yedeklerden, en geç 90 gün sonra da aylık şifreli kopyalardan çıkar. O zamana kadar bu verileri kullanmayız; kopyaları yalnızca bir kayıptan sonra verileri geri getirmek ya da geri getirmenin çalıştığını denemek için açarız.</p>
 
 <h2 id="guvenlik">9. Güvenlik</h2>
-<p>Telefon ile sunucu arasındaki bütün iletişim şifrelidir (TLS). Sunucuda her kayıt sahibine bağlıdır: satır düzeyi erişim kuralları sayesinde bir kullanıcı yalnızca kendi kayıtlarına ulaşabilir. Uygulama şifre tutmaz; giriş Google ya da Apple hesabınızla yapılır. Sunucudaki veriler altyapı sağlayıcımızın disk şifrelemesiyle saklanır; bulut yedeğiniz Uygulama tarafından ayrıca (uçtan uca) şifrelenmez, bu yüzden yedeğinizi yeni telefona indirmek için hesabınızla girmeniz yeterlidir. Sunucu yönetim erişimi yalnızca veri sorumlusuna aittir; yedeklerin içine yalnızca sizin isteğiniz ya da hukuki bir zorunluluk olduğunda bakılır. Telefonunuzdaki veriler Uygulama'ya ayrılmış, başka uygulamaların erişemediği alanda durur ve telefonunuzun kendi şifrelemesiyle korunur; Uygulama bunları ayrıca şifrelemez. Oturum bilginiz telefon yedeklerine ve telefondan telefona aktarıma girmez; iPhone'da anahtarlıkta (Keychain) tutulur. Hiçbir sistem yüzde yüz güvenli değildir; bir veri ihlali olursa KVKK'nın öngördüğü sürede Kişisel Verileri Koruma Kurulu'na ve etkilenen kullanıcılara bildiririz.</p>
+<p>Veriler telefonunuzla sunucu arasında şifreli olarak iletilir. Sunucudaki her kayıt bir hesaba aittir; erişim kuralları, kullanıcının yalnızca kendi kayıtlarına ulaşmasına izin verir. Sağlayıcımız depolama alanını şifreler. Bulut yedeği uçtan uca şifreli değildir. Yedeği yalnızca giriş yaparak geri yükleyebilmeniz bu sayededir; ama bu, yedeği teknik olarak okuyabileceğimiz anlamına da gelir. Bir yedeğin içeriğini yalnızca siz isterseniz ya da yasa gerektirirse açarız. Yönetici erişimi yalnızca uygulamayı işleten kişidedir; aylık kopyayı otomatik bir görev alır, işlerin bir bölümünde bir yapay zekâ aracından yararlanırız (<a href="#paylasim">bölüm 6</a>). Telefonunuzdaki veriler, başka uygulamaların açamadığı kendi alanında durur ve telefonun şifrelemesiyle korunur.</p>
+<p>Bir güvenlik açığı bulursanız <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> adresine yazın.</p>
+<p>Verileriniz hukuka aykırı biçimde başkalarının eline geçerse bunu öğrendikten sonra gecikmeden, en geç 72 saat içinde Kişisel Verileri Koruma Kuruluna bildiririz. Etkilenen kullanıcıları belirlediğimizde onlara da makul olan en kısa sürede doğrudan haber veririz; ulaşamadıklarımız için web sitemizde duyuru yaparız.</p>
 
-<h2 id="haklar">10. Haklarınız (KVKK m.11)</h2>
-<p>Kişisel verilerinizle ilgili olarak şunları isteyebilirsiniz:</p>
+<h2 id="haklar">10. Haklarınız</h2>
+<p>KVKK'nın 11'inci maddesi kapsamındaki haklarınız kısaca şunlardır. Bize başvurarak:</p>
 <ul>
-  <li>İşlenip işlenmediğini öğrenme ve işlendiyse bilgi isteme,</li>
-  <li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
-  <li>Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,</li>
-  <li>Eksik veya yanlış işlenmişse düzeltilmesini isteme,</li>
-  <li>Silinmesini veya yok edilmesini isteme,</li>
-  <li>Düzeltme ve silme işlemlerinin aktarıldığı taraflara bildirilmesini isteme,</li>
-  <li>Yalnızca otomatik sistemlerle analiz sonucu aleyhinize bir sonuç çıkmasına itiraz etme,</li>
-  <li>Kanuna aykırı işleme yüzünden zarara uğrarsanız zararın giderilmesini isteme.</li>
+  <li>verilerinizin işlenip işlenmediğini öğrenebilir, işlendiyse amacı, amaca uygun kullanılıp kullanılmadığı ve yurt içinde ya da yurt dışında kimlere aktarıldığı hakkında bilgi isteyebilirsiniz;</li>
+  <li>eksik ya da yanlış verilerin düzeltilmesini, yasadaki şartlarla (m. 7) verilerin silinmesini ya da yok edilmesini ve bunun, verilerin aktarıldığı kişilere bildirilmesini isteyebilirsiniz;</li>
+  <li>verilerinizin yalnızca otomatik sistemlerle analiz edilmesi yüzünden aleyhinize bir sonuç çıkmasına itiraz edebilirsiniz;</li>
+  <li>verileriniz kanuna aykırı işlendiği için zarara uğradıysanız zararınızın giderilmesini isteyebilirsiniz.</li>
 </ul>
-<div class="kutu"><strong>Başvuru:</strong> hesabınızın e-posta adresinden <a href="mailto:in1destek@gmail.com?subject=KVKK%20ba%C5%9Fvurusu">in1destek@gmail.com</a> adresine, konu satırına "KVKK başvurusu" yazarak. Başvurunuz en geç 30 gün içinde ücretsiz cevaplanır. Kimliğinizi doğrulamak için hesabınızın e-postasından yazmanız yeterlidir (o adrese erişemiyorsanız <a href="#erisim-kaybi">11.1</a>). Sonuçtan memnun kalmazsanız Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz (<a href="https://www.kvkk.gov.tr" rel="noopener">kvkk.gov.tr</a>).</div>
-<p>Uygulama içinden kendiniz yapabilecekleriniz: profil bilgilerinizi düzeltme, ölçüm ve kayıt silme, bulut yedeğini silme, gelişim fotoğraflarını silme, oturumu kapatma, bildirimleri kapatma.</p>
+<p>Bulut yedeği için verdiğiniz açık rızayı da istediğiniz zaman geri alabilirsiniz (<a href="#saglik">bölüm 4</a>).</p>
+<p><strong>Başvuru.</strong> En hızlı yol, hesabınızın e-posta adresinden <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> adresine yazmaktır. Güvenli elektronik imzalı ya da mobil imzalı ileti de gönderebilir, imzalı dilekçenizi <a href="#iletisim">bölüm 14</a>'teki posta adresine yollayabilirsiniz. Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e göre başvuruda adınız ve soyadınız, T.C. kimlik numaranız (yabancıysanız uyruğunuz ve pasaport ya da kimlik numaranız), tebligat adresiniz, varsa e-posta adresiniz ve telefonunuz, talebiniz ve kâğıt başvuruda imzanız bulunmalıdır; başvuru Türkçe olmalıdır. Hesabınızı ya da yedeğinizi sildirmek için bu bilgiler gerekmez, hesabınızın e-posta adresinden yazmanız yeter.</p>
+<p><strong>Cevap.</strong> Başvurunuzu en kısa sürede, en geç 30 gün içinde ücretsiz sonuçlandırırız. Reddedersek gerekçesini yazarız.</p>
+<p><strong>Şikâyet.</strong> Başvurunuzu reddedersek, cevabımızı yetersiz bulursanız ya da 30 gün içinde cevap vermezsek Kişisel Verileri Koruma Kuruluna şikâyette bulunabilirsiniz (KVKK m. 14). Bunun için önce bize başvurmuş olmanız gerekir. Şikâyet süresi, cevabımızı öğrendiğiniz günden itibaren 30 gün, her durumda başvuru gününden itibaren 60 gündür. Kişisel Verileri Koruma Kurumunun adresi: Nasuh Akar Mahallesi 1407. Sok. No:4, 06520 Çankaya/Ankara, <a href="https://www.kvkk.gov.tr">kvkk.gov.tr</a>. Şikâyetinizi <a href="https://sikayet.kvkk.gov.tr/">sikayet.kvkk.gov.tr</a> adresinden de yapabilirsiniz. Genel hükümlere göre tazminat isteme hakkınız saklıdır.</p>
+<p>Bunların çoğunu uygulamada kendiniz de yapabilirsiniz: profilinizi düzeltebilir, kayıtlarınızı ve vücut ölçülerinizi silebilir, bulut yedeğinizi ya da hesabınızı silebilirsiniz.</p>
 
-<h2 id="hesap-silme">11. Hesabınızı ve verilerinizi silme</h2>
-<p>Hesabınızı iki yoldan sildirebilirsiniz:</p>
+<h2 id="hesap-silme">11. In1 hesabınızı ve verilerinizi silme</h2>
 <ul>
-  <li><strong>Uygulama içinden:</strong> Menü › Profil › Hesabımı sil.</li>
-  <li><strong>E-posta ile:</strong> hesabınızın e-posta adresinden <a href="mailto:in1destek@gmail.com?subject=Hesab%C4%B1m%C4%B1%20sil">in1destek@gmail.com</a> adresine "Hesabımı sil" yazın.</li>
+  <li><strong>Uygulamadan:</strong> Menü › Profil › Hesabımı sil.</li>
+  <li><strong>Uygulama olmadan:</strong> hesabınızın e-posta adresinden <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> adresine “Hesabımı sil” yazın.</li>
 </ul>
-<p><strong>Silinenler:</strong> hesabınız, bulut yedeğiniz, rıza kayıtlarınız ve bildirim jetonlarınız. Hepsi en geç 30 gün içinde kalıcı olarak silinir. Sunucunun ayda bir alınan şifreli felaket kurtarma kopyaları 90 gün saklandığı için silinen hesabınız bu kopyalardan en geç 90 gün içinde düşer. Bu kopyalar yalnızca sunucu kaybolursa verileri geri getirmek için kullanılır, başka hiçbir amaçla açılmaz.</p>
-<p>Telefonunuzdaki kayıtlar hesap silmekten kendiliğinden etkilenmez. Silme penceresindeki "Telefonumdaki kayıtları da sil" kutusunu işaretlerseniz bu telefondaki kayıtlarınız (profil, antrenman, öğün, ölçüm, şablon, tarif, gelişim fotoğrafları) da silinir; işaretlemezseniz onları uygulamayı kaldırarak silersiniz. Hesabınızı kapatmadan <strong>yalnızca bulut yedeğinizi</strong> silmek isterseniz Menü › Bulut yedeği › "Bulut yedeğini sil" düğmesini kullanabilir ya da aynı adrese yazabilirsiniz.</p>
-
-<h3 id="erisim-kaybi">11.1 Google ya da Apple hesabınıza erişemiyorsanız</h3>
-<p>Uygulama'daki hesabınız giriş yaptığınız Google ya da Apple hesabının kendisidir; Uygulama'da ayrı bir şifre ya da hesap kurtarma yolu yoktur. O hesaba erişimi kaybederseniz onu <a href="https://accounts.google.com/signin/recovery" rel="noopener">Google'ın</a> ya da <a href="https://iforgot.apple.com" rel="noopener">Apple'ın</a> hesap kurtarma adımlarıyla geri alırsınız; bunu bizim yapmamız mümkün değildir.</p>
+<p><strong>Silinenler:</strong> hesap, bulut yedeği, rıza kaydı, satın alma kaydı, bildirim jetonları ve kayıtları, giriş ve cihaz kayıtları. Uygulamadan silerseniz bu hemen olur, e-postayla isterseniz en geç 30 gün içinde. Kalan kopyalar <a href="#saklama">bölüm 8</a>'de yazan sürelerin sonunda silinir. Hesap silindikten sonra da bir süre kalabilen kayıtlar aynı bölümde yazılıdır; örneğin bize gönderdiğiniz e-postalar ya da sahte bir satın almayı kullanma girişiminin kaydı (yaklaşık 90 gün). Apple ile giriş yaptıysanız uygulamanın Apple hesabınızla bağı da kaldırılabilsin diye Apple'ın penceresi bir kez açılır; o pencereyi kapatırsanız hesap silinmez.</p>
+<p><strong>Bununla silinmeyenler:</strong> “Telefonumdaki kayıtları da sil” kutusunu işaretlemezseniz telefonunuzdaki kayıtlar yerinde kalır. Aboneliğiniz de siz mağazadan iptal edene kadar sürer. Mağaza kendi satın alma kaydını saklar.</p>
+<p>Hesabınızı koruyup yalnızca yedeği silmek için Menü › Bulut yedeği › Bulut yedeğini sil yolunu kullanın ya da bize yazın.</p>
+<h3 id="erisim-kaybi">11.1 Google ya da Apple hesabınıza artık giremiyorsanız</h3>
 <ul>
-  <li><strong>Başka bir hesaba taşıma yapmıyoruz.</strong> Bulut yedeğiniz yeni açtığınız bir hesaba aktarılmaz: iki hesabın aynı kişiye ait olduğunu doğrulayamayız ve verinizi yanlış kişiye vermek, kaybetmekten daha büyük bir zarar olur. Telefonunuzdaki kayıtlar yerinde kalır; yeni hesabınızla yeniden bulut yedeği alabilirsiniz. Aboneliğiniz satın aldığınız mağazadaki (Google Play ya da App Store) hesabınıza bağlıdır; onu o mağazanın kendi yoluyla geri yüklersiniz.</li>
-  <li><strong>Erişemediğiniz hesabın silinmesi:</strong> hesabın e-posta adresinden yazamıyorsanız başka bir adresten <a href="mailto:in1destek@gmail.com?subject=Eri%C5%9Femedi%C4%9Fim%20hesab%C4%B1n%20silinmesi">in1destek@gmail.com</a> adresine yazın; hesabın e-posta adresini ve hesabın size ait olduğunu gösterebilecek bilgileri (örneğin hesabı aşağı yukarı ne zaman açtığınız) ekleyin. Bu bilgilerle hesabın size ait olduğunu makul biçimde doğrulayabilirsek hesabı sileriz; doğrulayamazsak bunu gerekçesiyle en geç 30 gün içinde bildiririz. Bu doğrulama, başkasının hesabını sildirmeye çalışan taleplere karşı gereklidir.</li>
+  <li>In1 hesabınız, giriş yaptığınız Google ya da Apple hesabıdır. Bu hesaba erişimi size yalnızca Google ya da Apple geri verebilir.</li>
+  <li>Bir yedeği başka bir hesaba taşımayız, çünkü iki hesabın aynı kişiye ait olduğunu doğrulayamayız. Eski hesapla giriş yapmışken oluşturduğunuz kayıtlar telefonunuzda kalır, ama yeni hesabın yedeğine eklenmez.</li>
+  <li>Premium, satın alındığı In1 hesabına bağlıdır. Eski hesap silindikten sonra, devam eden bir aboneliği aynı mağaza hesabını kullanarak “Satın alımları geri yükle” ile yeni hesabınıza bağlayabilirsiniz.</li>
+  <li>Eski hesabı sildirmek için bize başka bir adresten yazın; hesabın e-posta adresini ve hesabın size ait olduğunu gösteren bir bilgiyi, örneğin aşağı yukarı ne zaman açtığınızı belirtin. Bunu makul ölçüde doğrulayabilirsek hesabı sileriz; doğrulayamazsak nedenini 30 gün içinde yazarız.</li>
 </ul>
 
-<h2 id="cocuklar">12. Çocuklar</h2>
-<p>Uygulama 13 yaşından küçüklere yönelik değildir. Bir çocuğun verisini rızasız işlediğimizi düşünüyorsanız bize yazın; kaydı sileriz.</p>
+<h2 id="cocuklar">12. Çocuklar ve gençler</h2>
+<p>18 yaşından küçükseniz hesap açmadan ve bulut yedeğini başlatmadan önce velinizden ya da vasinizden onay almanızı istiyoruz. Premium'u da yalnızca onların izniyle satın alın.</p>
+<p>Velisi ya da vasisi olduğunuz bir çocuğun hesabı için bize yazabilirsiniz. Hesabın ona ait olduğunu makul ölçüde doğrulayınca hesabı ve sunucudaki verileri sileriz.</p>
 
-<h2 id="degisiklik">13. Değişiklikler</h2>
-<p>Bu metni güncellediğimizde üstteki tarih ve sürüm numarası değişir. Verilerinizin kullanımını etkileyen önemli bir değişiklikte uygulama içinde sizi bilgilendirir, gerekiyorsa rızanızı yeniden isteriz. Önceki sürümler istek üzerine gönderilir.</p>
+<h2 id="degisiklik">13. Bu metindeki değişiklikler</h2>
+<p>Güncel metnin tarihi ve sürümü sayfanın başında yazar. Önemli bir değişikliği yürürlüğe girmeden önce, değişikliği gösteren bir uygulama güncellemesiyle ya da hesabınızın e-posta adresine göndereceğimiz bir iletiyle bildiririz. Daha önce verdiğiniz verileri size haber vermeden yeni bir amaçla kullanmayız; yasanın gerektirdiği yerde rızanızı yeniden isteriz. Uygulamayı kullanmaya devam etmeniz rıza sayılmaz. İsterseniz eski sürümleri göndeririz.</p>
 
 <h2 id="iletisim">14. İletişim</h2>
-<p>Her türlü soru ve talep için: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></p>
-
-<!-- Sürüm 17 (14 Aralık 2026): 3.8 "Kendi yapay zekâ asistanınızı bağlamak" eklendi (Claude ve ChatGPT dizin başvurusu gizlilik metninin bağlantıyı anlatmasını ister); süreler sunucudaki dis_yz_temizlik ile ELLE eşlenir. Uygulama içi kısa metin DEĞİŞMEDİ: özellik uygulamada bayrak arkasında, bayrak açılırken AydinlatmaMetni.kt de güncellenir. Aynı gün (yayından önce, çeviri denetiminin bulgusu): 3.1 "tek gidiş yolu" iki yol oldu, bölüm 7 ve 7.1 Cloudflare ile asistan şirketini anar. Aynı gün (yayından önce): çeviri denetiminin bulgularıyla 3.1, 3.7, 5, 7.1, 7.2, 8 ve 9 düzeltildi; aynı denetimle uygulama içi kısa metin sitedeki aydınlatmayla eşlendi (Google ile giriş, GitHub şifreli kopya; işleme değişmedi) = AYDINLATMA_SURUMU 2026-12-14. Aynı gün (yayından önce; Ali Emre: "Posta adresimi de yazalım"): 7.1'deki aktarım maddesine GitHub (yalnız şifreli felaket kurtarma kopyası), Aydınlatma Metni'nin hukuki sebeplerine m.5/2-e eklendi, bölüm 1'e ve Aydınlatma Metni'ne posta adresi yazıldı; uygulama içi kısa metne bu turda dokunulmadı. -->
-<!-- Uygulama içi kısa sürüm: paylasilan/src/commonMain/kotlin/com/cctogether/in1/ortak/AydinlatmaMetni.kt — ikisi birlikte değişir (4 Eylül 2026). Sürüm 6 (30 Ekim 2026: rıza ve geri çekme kaydı, şifreleme, menü yolları, felaket kurtarma kopyası, şikâyet kaydının 30 günü) = AYDINLATMA_SURUMU 2026-10-30. Sürüm 7 (31 Ekim 2026: 3.1 listesinde kendi besinleri — bulut yedeğine de giriyor; yeni veri türü değil, beslenme kaydı) uygulama içi metne dokunmadı, damga 2026-10-30 kaldı. Sürüm 8 (6 Kasım 2026: antrenör mesajlaşması — 3.4.2, 3.7, 3.8, 3.9, saklama, 12) = AYDINLATMA_SURUMU 2026-11-06. Sürüm 9 (7 Kasım 2026: kendi hareketi ve antrenörün gönderdiği hareket/video — 3.1, 3.4.3, üç türlü engel 3.8, video şikâyeti 3.9, saklama) = AYDINLATMA_SURUMU 2026-11-07. Sürüm 13 (26 Kasım 2026: 3.3 — yedek ilk elle yedekten sonra kayıtlar değiştikçe kendiliğinden alınır ve aynı hesapla açılan başka cihaza iner; "haftada bir" cümlesi çıktı) = AYDINLATMA_SURUMU 2026-11-26. Sürüm 14 (29 Kasım 2026: ilk yayın yalnız kullanıcı tarafı — antrenör bağı, rapor fotoğrafı, mesajlaşma, hareket köprüsü, antrenör profili, puan-yorum, engelleme, şikâyet bölümleri ÇIKTI; tam hâl gizlilik/tam/ altında, bayrak açılınca geri konur) = AYDINLATMA_SURUMU 2026-11-29. Sürüm 15 (29 Kasım 2026: hesap silmenin uygulama içi yolu Menü › Profil › Hesabımı sil oldu — düğme Uygulama ayarları'ndan Profil'e taşındı, sayfanın adı Tercihler) — damga aynı. Sürüm 16 (4 Aralık 2026: bulut yedeği düğmelerinin uygulama içi yolu Menü › Bulut yedeği oldu — sayfa Premium'dan ayrıldı, Premium sayfasının adı yalnız "Premium"; işleme değişmedi, yalnız yol tarifi) = AYDINLATMA_SURUMU 2026-12-04. -->
-<h2 id="aydinlatma">Aydınlatma Metni (KVKK m.10)</h2>
-<p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 10. maddesi uyarınca sizi bilgilendiriyoruz.</p>
-<ul>
-  <li><strong>Veri sorumlusu:</strong> Ali Emre CİNEMRE, <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>, posta adresi: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye (bölüm 1).</li>
-  <li><strong>İşlenen kişisel veriler ve işleme amaçları:</strong> bölüm 3 ve 5'te ayrıntılı olarak açıklanmıştır. Hesap açmadan kullanımda tarafımızca hiçbir kişisel veri işlenmez.</li>
-  <li><strong>Kimlere ve hangi amaçla aktarılabileceği:</strong> altyapı sağlayıcılarımız Supabase, Google, (iPhone'da) Apple ve (yalnızca şifreli felaket kurtarma kopyası) GitHub'a, bölüm 6 ve 7'de açıklanan amaçlarla; kendi yapay zekâ asistanınızı bağlarsanız, onu sunan şirkete ve Cloudflare üzerinden (3.8). Almanya ve ABD'ye aktarım açık rızanıza dayanır.</li>
-  <li><strong>Toplama yöntemi ve hukuki sebebi:</strong> verileriniz, Uygulama'yı kullanırken sizin girdiğiniz bilgilerden ve Uygulama'nın çalışması sırasında oluşan teknik kayıtlardan, elektronik ortamda, otomatik yollarla toplanır. Hukuki sebepler bölüm 5'teki tabloda amaç başına yazılıdır: sözleşmenin kurulması ve ifası, meşru menfaat, hukuki yükümlülük, bir hakkın tesisi, kullanılması veya korunması (m.5/2-e) ve - sağlık verisi ile yurt dışına aktarım için - açık rızanız.</li>
-  <li><strong>Haklarınız:</strong> KVKK m.11'deki haklarınız ve başvuru yolu bölüm 10'da yazılıdır.</li>
-</ul>
+<p>Ali Emre CİNEMRE, Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye · <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></p>
 
 </body>
 </html>
