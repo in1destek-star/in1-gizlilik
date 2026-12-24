@@ -40,10 +40,16 @@
   p, li { font-size: 1rem; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
   .meta { color: #57606a; font-size: 0.95rem; margin-bottom: 16px; }
   .kutu { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; border-radius: 0 6px 6px 0; }
-  .en { color: #57606a; font-size: 0.9rem; font-style: italic; }
+  .en { color: #57606a; font-size: 0.95rem; font-style: italic; }
+  .scroll { overflow-x: auto; }
+  tr > :first-child:nth-last-child(n+4), tr > :first-child:nth-last-child(n+4) ~ * { min-width: 8.5rem; }
   a { color: #0969da; }
+  code { background: #f6f8fa; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
   nav ul { columns: 2; column-gap: 24px; font-size: 0.95rem; }
   @media (max-width: 520px) { nav ul { columns: 1; } h1 { font-size: 1.45rem; } }
   .diller { font-size: 0.85rem; color: #57606a; line-height: 1.9; margin: 0 0 18px; }
@@ -51,140 +57,156 @@
 </head>
 <body>
 
-<!-- Kullanım Koşulları'nın İngilizcesi (28 Ekim 2026). Türkçe asıl ../kosullar.html; ikisi
-     birlikte değişir, madde numaraları aynı kalır. 14 December 2026 (Version 10), same day (before publishing): sections 12.1-12.7 and 12.9 (Apple's minimum terms) corrected after the translation review. Same day (before publishing; Ali Emre: "let's add my postal address too"): 4.3 aligned with the device rule in the code (one phone plus one large-screen device, CihazSinifi.kt), 6.7 moved to the past tense like privacy 3.7, and a postal address added to section 15 (the sentence in section 15 now says "these addresses"; the 24-hour review promise in 7.3 stays tied to the e-mail address only, as before). -->
 <h1>In1 - Termos de Uso</h1>
-<p class="meta">Última atualização: 14 de dezembro de 2026 · Versão 10 · <a href="../kosullar.html">Türkçe</a></p>
-<p class="en">Esta é uma tradução do original em turco, oferecida por conveniência. Se os dois textos divergirem, prevalece o <a href="../kosullar.html">texto em turco</a>.</p>
+<p class="meta">Em vigor desde 24 de dezembro de 2026 · Versão 11</p>
 <p class="diller"><a href="../kosullar.html" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/terms.html" lang="en" hreflang="en">English</a> · <a href="../de/terms.html" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/terms.html" lang="fr" hreflang="fr">Français</a> · <a href="../es/terms.html" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/terms.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <strong lang="pt-BR">Português (Brasil)</strong> · <a href="../it/terms.html" lang="it" hreflang="it">Italiano</a> · <a href="../ar/terms.html" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/terms.html" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/terms.html" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/terms.html" lang="ro" hreflang="ro">Română</a> · <a href="../pl/terms.html" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/terms.html" lang="bg" hreflang="bg">Български</a> · <a href="../cs/terms.html" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/terms.html" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/terms.html" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/terms.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/terms.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/terms.html" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/terms.html" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/terms.html" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/terms.html" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/terms.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/terms.html" lang="id" hreflang="id">Bahasa Indonesia</a></p>
+<p class="en">Esta página foi escrita para quem mora no Brasil. Se você mora em outro país, pode escolher outra página acima; os compromissos principais deste texto valem para todos.</p>
 
 <nav>
 <strong>Sumário</strong>
 <ul>
-  <li><a href="#summary">Resumo</a></li>
-  <li><a href="#parties">1. Partes e aceitação</a></li>
-  <li><a href="#nature">2. O que o Aplicativo é e o que não é</a></li>
-  <li><a href="#licence">3. Direito de uso</a></li>
-  <li><a href="#account">4. Conta e idade</a></li>
-  <li><a href="#free">5. O que é gratuito e o Premium</a></li>
-  <li><a href="#subscriptions">6. Assinaturas e compras</a></li>
-  <li><a href="#content">7. Conteúdo do usuário e conduta</a></li>
-  <li><a href="#ip">8. Propriedade intelectual</a></li>
-  <li><a href="#availability">9. Continuidade do serviço</a></li>
-  <li><a href="#liability">10. Limitação de responsabilidade</a></li>
-  <li><a href="#termination">11. Encerramento</a></li>
-  <li><a href="#apple">12. Disposições da Apple para usuários de iPhone</a></li>
-  <li><a href="#changes">13. Alterações</a></li>
-  <li><a href="#law">14. Lei aplicável</a></li>
-  <li><a href="#contact">15. Contato</a></li>
+  <li><a href="#ozet">Resumo do contrato</a></li>
+  <li><a href="#taraflar">1. Quem somos e quando estes termos valem</a></li>
+  <li><a href="#saglik">2. O In1 não é um dispositivo médico</a></li>
+  <li><a href="#kullanim">3. Uso do aplicativo</a></li>
+  <li><a href="#hesap">4. Sua conta</a></li>
+  <li><a href="#premium">5. O que é gratuito e o que o Premium acrescenta</a></li>
+  <li><a href="#abonelik">6. Compra, renovação e cancelamento do Premium</a></li>
+  <li><a href="#cayma">7. Direito de arrependimento e reembolso</a></li>
+  <li><a href="#fiyat">8. Mudança de preço</a></li>
+  <li><a href="#icerik">9. Seu conteúdo e uso correto</a></li>
+  <li><a href="#fikri">10. Nossos direitos e fontes dos dados</a></li>
+  <li><a href="#hizmet">11. Disponibilidade, suporte e mudanças no aplicativo</a></li>
+  <li><a href="#sorumluluk">12. Se algo der errado: seus direitos e nossa responsabilidade</a></li>
+  <li><a href="#sona-erme">13. Fim do contrato</a></li>
+  <li><a href="#apple">14. Condições adicionais para usuários de iPhone</a></li>
+  <li><a href="#degisiklik">15. Alterações destes termos</a></li>
+  <li><a href="#hukuk">16. Lei aplicável, foro e reclamações</a></li>
+  <li><a href="#iletisim">17. Fornecedor e contato</a></li>
 </ul>
 </nav>
 
-<h2 id="summary">Resumo</h2>
+<h2 id="ozet">Resumo do contrato</h2>
 <ul>
-  <li><strong>Tudo o que funciona no seu celular é gratuito e ilimitado.</strong> Só são pagos os recursos que usam o nosso servidor: o backup na nuvem e a mudança para outro celular.</li>
-  <li><strong>O In1 não é um dispositivo médico</strong> e não dá orientação médica.</li>
-  <li><strong>As assinaturas são compradas pelo Google Play ou pela App Store</strong>, são renovadas automaticamente e são canceladas nessa mesma loja. Excluir sua conta não cancela sua assinatura.</li>
-  <li>Para os seus dados pessoais, vale a <a href="./">Política de Privacidade</a>.</li>
+  <li>Tudo o que funciona no seu celular é gratuito. Só o backup na nuvem, que usa o nosso servidor, é pago (Premium).</li>
+  <li>O In1 não é um dispositivo médico e não oferece orientação médica.</li>
+  <li>Você compra e cancela o Premium no Google Play ou na App Store. A assinatura é renovada até você cancelar. Apagar o aplicativo ou excluir sua conta não cancela a assinatura.</li>
+  <li>Você pode desistir da compra em até 7 dias (seção <a href="#cayma">7</a>).</li>
+  <li>A <a href="./">Política de Privacidade</a> explica como tratamos seus dados.</li>
 </ul>
 
-<h2 id="parties">1. Partes e aceitação</h2>
-<p>1.1. Estes termos regulam a relação entre você (o “Usuário”), que usa o aplicativo In1 (o “Aplicativo”), e Ali Emre CİNEMRE (a “Plataforma”, “nós”), que desenvolve e opera o Aplicativo. Os dados de contato da Plataforma estão na <a href="#contact">seção 15</a>.</p>
-<p>1.2. Ao baixar ou usar o Aplicativo, você aceita estes termos. Se não os aceitar, não use o Aplicativo.</p>
-<p>1.3. A forma como seus dados pessoais são tratados é descrita em um documento separado, a <a href="./">Política de Privacidade e Aviso de Privacidade</a>.</p>
+<h2 id="taraflar">1. Quem somos e quando estes termos valem</h2>
+<p>O In1 (o “aplicativo”) é desenvolvido e operado por Ali Emre CİNEMRE, pessoa física na Turquia (“nós”). O endereço e o e-mail estão na seção <a href="#iletisim">17</a>.</p>
+<p>Estes termos valem entre você e nós a partir do momento em que você cria uma conta ou compra o Premium. Há links para eles na tela de login, na tela do Premium e em Menu › Privacidade e informações legais. Assim, você pode ler o texto antes e também salvá-lo ou imprimi-lo. Se você usa o aplicativo sem conta, valem apenas as orientações de saúde (seção <a href="#saglik">2</a>), o direito de uso (seção <a href="#kullanim">3</a>), as regras de uso correto (seção <a href="#icerik">9</a>) e, se você baixou o aplicativo na App Store, as condições adicionais para usuários de iPhone (seção <a href="#apple">14</a>).</p>
+<p>O idioma do contrato é o português.</p>
 
-<h2 id="nature">2. O que o Aplicativo é e o que não é</h2>
-<p>2.1. O In1 é uma ferramenta para você planejar e acompanhar seus treinos, suas refeições e suas medidas corporais. Você pode montar seus próprios programas, receitas e planos ou, se quiser, usar os programas que o Aplicativo prepara.</p>
-<p>2.2. <strong>O Aplicativo não é um dispositivo médico; não faz diagnóstico, não oferece tratamento nem dá orientação médica.</strong> As metas de calorias e de macros que o Aplicativo calcula se baseiam em fórmulas gerais e não substituem uma avaliação de saúde individual.</p>
-<p>2.3. Em caso de gravidez ou amamentação, doença crônica, histórico de transtorno alimentar ou uso regular de medicamentos, ou se você tiver menos de 18 anos, consulte seu médico ou um nutricionista antes de começar um plano de treino ou um plano alimentar. Se sentir dor, tontura ou falta de ar durante o exercício, pare e, se necessário, procure um médico.</p>
-<p>2.4. É de sua responsabilidade executar os exercícios com a técnica correta e com pesos adequados à sua própria capacidade.</p>
-<p>2.5. Se você conectar à sua conta seu próprio assistente de IA (por exemplo, Claude ou ChatGPT), esse assistente é um serviço de terceiros escolhido por você; não somos nós que o operamos. O que ele diz a você e as sugestões que ele deixa no Aplicativo não são revisados por nós e não são orientação médica; uma sugestão só entra nos seus registros se você a aceitar, e a responsabilidade pelas sugestões que você aceitar é sua. O seu uso do assistente está sujeito aos termos próprios da empresa que o oferece. O que o assistente pode ler é explicado na Política de Privacidade (seção 3.8).</p>
+<h2 id="saglik">2. O In1 não é um dispositivo médico</h2>
+<p>O In1 é um aplicativo de bem-estar: ajuda você a planejar e registrar treinos, refeições e medidas. Ele não é um dispositivo médico e não diagnostica, trata, cura nem previne nenhuma condição médica. As metas de calorias e de macros vêm de fórmulas gerais e não substituem a orientação individual de um profissional de saúde.</p>
+<div class="kutu"><strong>Cuide da sua saúde.</strong> Antes de começar um plano de treino ou um plano alimentar, consulte um médico ou nutricionista se você estiver grávida ou amamentando, tiver uma doença crônica, já tiver tido um transtorno alimentar, tomar remédios regularmente ou tiver menos de 18 anos. Pare o exercício e procure atendimento médico se sentir dor, tontura ou falta de ar. Escolha pesos e exercícios adequados para você e aprenda a técnica correta, se possível com um profissional de Educação Física.</div>
+<p>Não prometemos um determinado peso, condicionamento físico ou resultado de saúde.</p>
 
-<h2 id="licence">3. Direito de uso</h2>
-<p>3.1. Concedemos a você um direito intransferível, não exclusivo e revogável de usar o Aplicativo nos dispositivos Android e iPhone que você possui ou usa, para fins pessoais e não comerciais. As regras de uso da loja de onde você baixou o Aplicativo (Google Play ou App Store) também se aplicam.</p>
-<p>3.2. Você não pode:</p>
+<h2 id="kullanim">3. Uso do aplicativo</h2>
+<p>Você pode usar o aplicativo de graça nos aparelhos Android e iPhone que são seus ou que você usa, para fins pessoais e não comerciais. Esse direito é pessoal, não pode ser transferido e dura enquanto você usar o aplicativo de acordo com estes termos. As regras da loja em que você obteve o aplicativo também se aplicam.</p>
+<p>Pedimos que você não:</p>
 <ul>
-  <li>copiar ou modificar o Aplicativo, tentar acessar o código-fonte dele (engenharia reversa), alugá-lo, vendê-lo ou distribuí-lo a terceiros (salvo nos casos em que uma norma legal imperativa o permita);</li>
-  <li>tentar acessar o nosso servidor por fora do Aplicativo, com ferramentas automatizadas ou com o objetivo de chegar a dados que não foram disponibilizados a você, nem tentar contornar as medidas de segurança;</li>
-  <li>sobrecarregar o servidor ou prejudicar o funcionamento do Aplicativo;</li>
-  <li>usar a conta de outra pessoa ou abrir uma conta em nome de outra pessoa;</li>
-  <li>usar o Aplicativo para uma finalidade contrária à lei.</li>
+  <li>copie, modifique, alugue ou venda o aplicativo nem tente obter o código-fonte dele, salvo quando a lei permitir;</li>
+  <li>acesse nosso servidor por outro meio que não o aplicativo, tente obter dados de outras pessoas, contorne medidas de segurança ou sobrecarregue o servidor;</li>
+  <li>use a conta de outra pessoa nem use o aplicativo para algo ilegal.</li>
 </ul>
 
-<h2 id="account">4. Conta e idade</h2>
-<p>4.1. Você pode usar o Aplicativo sem criar uma conta. A conta é necessária para o backup na nuvem e para a mudança para outro celular, e só pode ser criada com sua Conta do Google ou (no iPhone) com sua Conta Apple. Criar uma conta é gratuito.</p>
-<p>4.2. A segurança da sua conta depende da segurança da Conta do Google ou da Conta Apple com que você entra. O Aplicativo não tem uma senha separada.</p>
-<p>4.3. Uma conta fica aberta ao mesmo tempo em no máximo um celular e um dispositivo de tela grande (tablet ou computador): quando você entra com a mesma conta em outro dispositivo do mesmo tipo, a sessão no dispositivo anterior desse tipo é encerrada. Os registros do seu celular não são afetados por isso.</p>
-<p>4.4. O Aplicativo não se destina a menores de 13 anos.</p>
+<h2 id="hesap">4. Sua conta</h2>
+<p>Você não precisa de conta para usar o aplicativo. Precisa dela para comprar o Premium e para o backup na nuvem. A conta é criada com sua Conta do Google ou, no iPhone, com sua Conta Apple, e é gratuita. Não existe senha do In1; por isso, cuide bem da conta do Google ou da Apple com que você entra.</p>
+<p>Uma conta pode ficar aberta em um celular e em um aparelho de tela grande (por exemplo, um tablet Android) ao mesmo tempo. O iPad usa a versão para iPhone e conta como celular. Se você entrar em outro aparelho do mesmo tipo, o anterior sai da conta na próxima vez que o aplicativo for aberto nele; os registros continuam lá, mas o backup automático fica interrompido nesse aparelho até você entrar de novo.</p>
+<p>Se você tem menos de 18 anos, compre o Premium só com a autorização do seu pai, da sua mãe ou do seu responsável legal. Pelo Código Civil, eles fazem o contrato em nome de quem tem menos de 16 anos (representação) e junto com quem tem 16 ou 17 (assistência). A <a href="./#cocuklar">Política de Privacidade</a> trata da conta e do backup de menores de idade.</p>
 
-<h2 id="free">5. O que é gratuito e o Premium</h2>
-<p>5.1. Todos os recursos que funcionam no seu celular (registros de treino e de nutrição, modelos, receitas, planos, ciclos, medidas, histórico e os programas que o Aplicativo prepara) são gratuitos e não têm limite de quantidade.</p>
-<p>5.2. Os recursos pagos do Aplicativo (“Premium”) são os que usam o nosso servidor: o backup na nuvem, a restauração a partir da nuvem e a mudança para outro celular.</p>
+<h2 id="premium">5. O que é gratuito e o que o Premium acrescenta</h2>
+<p><strong>Gratuito:</strong> tudo o que funciona no seu celular, inclusive registros de treino e de alimentação, modelos, receitas, planos, ciclos, medidas, histórico e os programas que o aplicativo prepara. Não limitamos a quantidade que você guarda; há só alguns limites técnicos (por exemplo, um ciclo pode ter no máximo 52 semanas).</p>
+<p><strong>Premium:</strong> backup na nuvem, restauração a partir da nuvem, passagem dos seus registros para outro celular e sincronização de dois aparelhos na mesma conta. O backup comporta até 15.000 registros ou 20 MB por conta, muito mais do que o uso normal exige; o aplicativo avisa se você chegar a esse limite.</p>
+<p>Há dois planos, mensal e anual. Os dois liberam os mesmos recursos. O Premium fica vinculado à conta do In1 que você estava usando ao comprar: funciona no Android e no iPhone com essa conta, seja qual for a loja usada, e não funciona com outra conta do In1.</p>
+<p><strong>O que o backup não contém:</strong> as fotos de progresso e os exercícios que você cria, com as fotos e os vídeos deles. Se você perder o celular ou apagar o aplicativo, só poderá restaurar seus outros registros se já tiver feito um backup, entrar na mesma conta e tiver Premium nesse momento. Guarde suas próprias cópias das fotos importantes para você.</p>
 
-<h2 id="subscriptions">6. Assinaturas e compras</h2>
-<p>6.1. <strong>Compra.</strong> A assinatura Premium é comprada pelo Google Play no Android e pela App Store no iPhone. O preço, a duração e as condições de renovação são mostrados na tela de pagamento da loja antes da compra. Quem recebe o pagamento é a loja; os dados do seu cartão e de pagamento não chegam até nós.</p>
-<p>6.2. <strong>Renovação automática.</strong> A menos que você cancele, as assinaturas são renovadas automaticamente ao fim de cada período, por igual período, e o valor é cobrado na sua conta da loja. Na App Store, para interromper a renovação, você precisa cancelar pelo menos 24 horas antes do fim do período.</p>
-<p>6.3. <strong>Cancelamento.</strong> Você cancela sua assinatura na loja em que a comprou: no Android, em Google Play › Pagamentos e assinaturas › Assinaturas; no iPhone, em Ajustes › seu nome › Assinaturas. Depois de cancelar, você continua usando o Premium até o fim do período que pagou. <strong>Desinstalar o Aplicativo ou excluir sua conta não cancela a assinatura.</strong></p>
-<p>6.4. <strong>Quando o Premium termina.</strong> Seus registros no celular continuam onde estão e os recursos gratuitos continuam funcionando; apenas os recursos que dependem do servidor ficam indisponíveis.</p>
-<p>6.5. <strong>Reembolso.</strong> Como quem recebe o pagamento é a loja, os pedidos de reembolso também são feitos pela loja em que você comprou, de acordo com a política de reembolso dessa loja: o Google Play no Android e a Apple no iPhone. Ficam ressalvados os seus direitos do consumidor previstos em lei (incluindo o direito legal de arrependimento dos usuários na União Europeia).</p>
-<p>6.6. <strong>Alteração de preço.</strong> Podemos alterar os preços das assinaturas. O novo preço é informado a você com antecedência, de acordo com as regras da loja, e passa a valer a partir da renovação seguinte; se a loja pedir sua aprovação e você não aprovar, a assinatura não é renovada.</p>
-<p>6.7. <strong>Período de teste fechado.</strong> Durante o teste fechado anterior ao lançamento público do Aplicativo, o Premium foi oferecido gratuitamente. O período de teste terminou com o lançamento público do Aplicativo, e esse uso gratuito terminou automaticamente junto com ele; nenhum pagamento começou sem o seu conhecimento.</p>
-
-<h2 id="content">7. Conteúdo do usuário e conduta</h2>
-<p>7.1. O conteúdo que você insere no Aplicativo (seus registros, suas receitas, suas fotos de progresso, seus próprios exercícios e as fotos e os vídeos deles) pertence a você. Você nos dá permissão apenas para guardar, tratar e exibir esse conteúdo dentro do Aplicativo, na medida necessária para o funcionamento do Aplicativo.</p>
-<p>7.2. Você é responsável pelo conteúdo que escreve. Não toleramos conteúdo impróprio nem uso abusivo. Você não pode escrever nem compartilhar conteúdo que contenha:</p>
+<h2 id="abonelik">6. Compra, renovação e cancelamento do Premium</h2>
+<p><strong>Vendedor e pagamento.</strong> No Brasil, você compra o Premium de nós, tanto no Google Play quanto na App Store. A loja atua como nossa agente e recebe o pagamento: no Google Play, a Google LLC; na App Store, a Apple Services LATAM LLC. Antes de você confirmar, a loja mostra o preço, o período e a renovação; em seguida, faz a cobrança e envia a confirmação. Os dados do seu cartão nunca chegam até nós.</p>
+<div class="kutu"><strong>Renovação automática.</strong> Conforme o plano, o Premium é renovado por mais um mês ou mais um ano, e a loja cobra cada renovação até você cancelar. <strong>Apagar o aplicativo ou excluir sua conta do In1 não cancela a assinatura.</strong></div>
+<p><strong>Cancelamento.</strong> Você pode cancelar quando quiser, na loja em que comprou o Premium:</p>
 <ul>
-  <li>insultos, assédio, ameaças, discurso de ódio ou discriminação;</li>
-  <li>conteúdo obsceno ou violento;</li>
-  <li>alegações enganosas sobre saúde, promessas de tratamento de doenças, recomendações de medicamentos ou de produtos médicos;</li>
-  <li>dados pessoais de outras pessoas ou propriedade intelectual pertencente a terceiros;</li>
-  <li>publicidade, mensagens não solicitadas ou qualquer conteúdo ilícito.</li>
+  <li>Android: Google Play › Pagamentos e assinaturas › Assinaturas (<a href="https://support.google.com/googleplay/answer/7018481">ajuda</a>)</li>
+  <li>iPhone: Ajustes › seu nome › Assinaturas (<a href="https://support.apple.com/118428">ajuda</a>)</li>
 </ul>
-<p>7.3. Podemos remover sem aviso prévio o conteúdo que violar estas regras e restringir ou encerrar a conta responsável pela violação. Você pode enviar suas reclamações para o endereço de e-mail da <a href="#contact">seção 15</a>; nós as analisamos em no máximo 24 horas.</p>
+<p>Para evitar a próxima cobrança, cancele pelo menos dois dias antes da data de renovação: segundo os termos das lojas para o Brasil, a cobrança pode ser feita até 48 horas antes do novo período no Google Play e até 24 horas antes na App Store. Depois de cancelar, você mantém o Premium até o fim do período já pago.</p>
+<p><strong>Troca de plano.</strong> Você pode trocar entre o plano mensal e o anual no aplicativo, em um celular que use a loja em que você comprou. A loja define quando a troca passa a valer.</p>
+<p><strong>Quando o Premium termina,</strong> ou quando o pagamento da renovação falha e acaba o prazo extra dado pela loja, os registros do seu celular permanecem e tudo o que é gratuito continua funcionando. O backup automático é interrompido, e o que já foi copiado não pode mais ser baixado no aplicativo. O backup não é excluído: você pode excluí-lo quando quiser, assinar de novo ou nos pedir uma cópia gratuita.</p>
 
-<h2 id="ip">8. Propriedade intelectual</h2>
-<p>8.1. O Aplicativo, incluindo o software, o design, o nome e o logotipo In1, as imagens e os vídeos dos exercícios, os textos e a compilação da biblioteca de alimentos, pertence à Plataforma ou aos seus licenciantes. Estes termos não concedem a você nenhum direito além do direito de uso previsto em 3.1.</p>
-<p>8.2. Os valores nutricionais foram compilados a partir de fontes oficiais de dados abertas ao público; as fontes e as licenças delas estão listadas na página “Fontes dos dados” do Aplicativo.</p>
+<h2 id="cayma">7. Direito de arrependimento e reembolso</h2>
+<p><strong>7 dias para desistir.</strong> Você pode desistir da assinatura em até 7 dias a partir da contratação, sem dar motivo. O Código de Defesa do Consumidor (CDC, art. 49) garante a devolução imediata de tudo o que você pagou, com atualização monetária. Você pode desistir de duas formas:</p>
+<ul>
+  <li><strong>Na loja em que comprou,</strong> porque é ela que recebe o pagamento: <a href="https://support.google.com/googleplay/answer/15574897">pedir reembolso no Google Play</a> ou <a href="https://reportaproblem.apple.com">pedir reembolso na App Store</a>.</li>
+  <li><strong>Conosco,</strong> pelo e-mail <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>. Basta dizer que desiste da assinatura, em que loja comprou e quando. Confirmamos o recebimento por e-mail. Escreva também se a loja recusar o pedido ou não responder: cuidamos do seu caso.</li>
+</ul>
+<p>Se você desistir por e-mail, cancele também a assinatura na loja, para que ela não faça outra cobrança.</p>
+<p><strong>Outros reembolsos.</strong> Depois dos 7 dias, e para qualquer outra devolução prevista nestes termos, peça o reembolso à loja pelos mesmos links ou escreva para nós. A política de reembolso da loja não reduz os direitos que o CDC dá a você nem a nossa responsabilidade. A seção <a href="#sorumluluk">12</a> explica o que você pode exigir se o Premium não funcionar como deveria.</p>
+<p>Se a loja reembolsar um pagamento e encerrar a assinatura, o Premium termina na hora; os registros do seu celular e o seu backup não são excluídos.</p>
 
-<h2 id="availability">9. Continuidade do serviço</h2>
-<p>9.1. Continuamos desenvolvendo o Aplicativo; podemos adicionar, alterar ou remover recursos. Se removermos um recurso pago, avisaremos com antecedência dentro do Aplicativo.</p>
-<p>9.2. Os recursos que dependem do servidor podem ficar temporariamente indisponíveis por causa de manutenção, falhas ou interrupções nos nossos provedores de infraestrutura. Os recursos que funcionam no seu celular funcionam também sem internet.</p>
-<p>9.3. Os registros do seu celular ficam guardados somente nesse celular. Se o seu celular for perdido ou danificado, ou se o Aplicativo for desinstalado, você só poderá restaurar esses registros se tiver feito um backup na nuvem. As fotos de progresso não entram no backup na nuvem; elas se perdem junto com o celular.</p>
+<h2 id="fiyat">8. Mudança de preço</h2>
+<p>Só podemos mudar o preço por estes motivos: aumento ou redução dos custos de servidor e hospedagem, das taxas das lojas ou dos impostos, variação do câmbio, novas obrigações legais ou ampliação dos recursos do Premium. Um período que você já pagou nunca fica mais caro.</p>
+<p>O novo preço só vale a partir de uma renovação futura. A loja avisa antes: o Google Play, pelo menos 30 dias antes da primeira cobrança com o novo preço; a App Store, pelo menos 27 dias antes no plano mensal e 30 dias antes no plano anual. Você pode cancelar sem custo antes da renovação, com a antecedência indicada na seção <a href="#abonelik">6</a>. Quando a lei ou as regras da loja exigirem sua concordância, o novo preço só vale se você concordar; se não concordar, a assinatura termina no fim do período já pago.</p>
 
-<h2 id="liability">10. Limitação de responsabilidade</h2>
-<p>10.1. O Aplicativo é oferecido “no estado em que se encontra”. Não garantimos que ele funcionará sem interrupções ou sem erros, nem que você alcançará um determinado resultado (peso, desempenho, saúde).</p>
-<p>10.2. Não somos responsáveis por danos decorrentes de você seguir os programas e os planos do Aplicativo, nem por danos decorrentes de comunicações e pagamentos feitos fora do Aplicativo.</p>
-<p>10.3. Se causarmos um dano decorrente destes termos, o valor máximo que pagaremos é o valor das assinaturas que você nos pagou nos doze meses anteriores à data em que o dano ocorreu; se você não fez nenhum pagamento, esse valor é zero. Danos indiretos, como lucros cessantes e perda de dados, não estão cobertos.</p>
-<p>10.4. Os limites acima não se aplicam quando tivermos causado o dano com dolo ou culpa grave, aos danos à vida e à saúde e aos demais casos em que a lei não permite limitação. Ficam ressalvados os seus direitos do consumidor previstos em lei.</p>
+<h2 id="icerik">9. Seu conteúdo e uso correto</h2>
+<p>O que você registra no aplicativo é seu. Só guardamos e tratamos esse conteúdo para que o aplicativo possa funcionar para você. Hoje, os usuários não veem o conteúdo uns dos outros.</p>
+<p>Pedimos que você não guarde nem envie conteúdo ilegal, ofensivo, ameaçador ou de ódio, afirmações enganosas sobre saúde, dados pessoais de outras pessoas ou obras que pertençam a terceiros. Se você acha que algo ligado ao In1 é ilegal, escreva para <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> e diga o que é, onde está e por quê. Uma pessoa analisa cada denúncia e responde por e-mail.</p>
 
-<h2 id="termination">11. Encerramento</h2>
-<p>11.1. Você pode deixar de usar o Aplicativo quando quiser. Você pode excluir sua conta pelo próprio Aplicativo (Menu › Perfil › Excluir minha conta) ou pedir a exclusão por e-mail; o que é excluído está detalhado na seção 11 da Política de Privacidade. Não se esqueça de cancelar também sua assinatura, separadamente, na loja (6.3).</p>
-<p>11.2. Se você violar estes termos, podemos restringir ou encerrar sua conta. Em violações que não sejam graves, avisaremos você primeiro.</p>
+<h2 id="fikri">10. Nossos direitos e fontes dos dados</h2>
+<p>O aplicativo, seu software, design, nome, logotipo, imagens e vídeos dos exercícios, textos e biblioteca de alimentos pertencem a nós ou a quem nos deu licença para usá-los. Você recebe apenas o direito de uso descrito na seção <a href="#kullanim">3</a>.</p>
+<p>Os valores nutricionais vêm de tabelas públicas e oficiais de composição de alimentos; alguns são convertidos ou recalculados para que todos os alimentos sigam a mesma regra. As fontes e, quando indicadas por elas, as licenças estão em Menu › Privacidade e informações legais › Fontes dos dados.</p>
 
-<h2 id="apple">12. Disposições da Apple para usuários de iPhone</h2>
-<p>Se você baixou o Aplicativo da App Store, também se aplica o seguinte:</p>
-<p>12.1. Estes termos são celebrados entre você e a Plataforma, e não com a Apple Inc. (“Apple”). A única responsável pelo Aplicativo e pelo conteúdo dele é a Plataforma, e não a Apple.</p>
-<p>12.2. Seu direito de uso se limita ao uso em produtos da marca Apple que você possui ou controla, de acordo com as Regras de Uso dos Termos e Condições dos Serviços de Mídia da Apple; no entanto, o Aplicativo também pode ser acessado e usado por outras contas associadas ao comprador por meio do Compartilhamento Familiar ou de compras por volume (essa exceção vale para o próprio Aplicativo; as compras dentro do Aplicativo não são compartilhadas pelo Compartilhamento Familiar).</p>
-<p>12.3. A manutenção e o suporte do Aplicativo são de responsabilidade exclusiva da Plataforma; a Apple não tem nenhuma obrigação, de forma alguma, de prestar serviços de manutenção e suporte para o Aplicativo.</p>
-<p>12.4. Se o Aplicativo não estiver em conformidade com qualquer garantia aplicável, você pode notificar a Apple, e a Apple reembolsará a você o preço de compra que você pagou pelo Aplicativo, se houver. Na máxima medida permitida por lei, a Apple não tem nenhuma outra obrigação de garantia, de qualquer natureza, em relação ao Aplicativo; quaisquer outras reclamações, perdas, responsabilidades, danos, custos ou despesas decorrentes de qualquer descumprimento de garantia são de responsabilidade exclusiva da Plataforma.</p>
-<p>12.5. A responsável por tratar quaisquer reclamações suas ou de terceiros relacionadas ao Aplicativo ou à posse e ao uso que você faz dele é a Plataforma, e não a Apple; essas reclamações incluem, entre outras: (i) reclamações de responsabilidade pelo produto; (ii) qualquer alegação de que o Aplicativo não atende a algum requisito legal ou regulatório aplicável; e (iii) reclamações decorrentes da legislação de proteção ao consumidor, de privacidade ou similar.</p>
-<p>12.6. Se um terceiro alegar que o Aplicativo, ou a posse e o uso que você faz dele, viola os direitos de propriedade intelectual desse terceiro, a investigação, a defesa, o acordo e a quitação dessa alegação são de responsabilidade exclusiva da Plataforma, e não da Apple.</p>
-<p>12.7. Você declara e garante que não se encontra em um país sujeito a embargo do governo dos EUA ou considerado pelo governo dos EUA um país que “apoia o terrorismo”, e que não consta de nenhuma lista do governo dos EUA de pessoas proibidas ou restritas.</p>
-<p>12.8. Ao usar o Aplicativo, você deve cumprir os termos da sua Conta Apple e dos demais serviços de terceiros que você usa.</p>
-<p>12.9. A Apple e as subsidiárias da Apple são terceiras beneficiárias destes termos; quando você aceita estes termos, a Apple adquire o direito (e será considerada como tendo aceitado o direito) de fazê-los valer contra você como terceira beneficiária.</p>
+<h2 id="hizmet">11. Disponibilidade, suporte e mudanças no aplicativo</h2>
+<p>O que funciona no seu celular não precisa de internet. Os recursos que usam o nosso servidor podem ficar indisponíveis por algum tempo por causa de manutenção, falhas ou interrupções nos nossos provedores. Continuamos desenvolvendo o aplicativo e podemos acrescentar ou mudar recursos.</p>
+<p><strong>Validade técnica e suporte.</strong> Cada versão do aplicativo tem validade técnica até a publicação da versão seguinte. Se você tem Premium, haverá uma versão com suporte pelo menos até o fim do período já pago, a não ser que deixemos de oferecer o Premium ou o aplicativo por completo (seção <a href="#sona-erme">13</a>). Damos suporte técnico gratuito à versão mais recente pelo e-mail <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>.</p>
+<p><strong>Mudanças em um recurso pago.</strong> Só mudamos ou retiramos um recurso pago por um bom motivo (segurança, uma obrigação legal, uma mudança na Apple, no Google ou no nosso provedor de hospedagem, ou abuso) e avisamos antes. Se a mudança piorar o Premium para você, ela só vale a partir da próxima renovação. Se o motivo não permitir esperar até lá, você pode encerrar a assinatura sem custo e receber de volta o valor do tempo não usado; peça à loja ou escreva para nós.</p>
 
-<h2 id="changes">13. Alterações</h2>
-<p>13.1. Podemos alterar estes termos. A cada alteração, a data e o número da versão no topo mudam. Uma alteração importante que afete seus direitos ou seus pagamentos será anunciada dentro do Aplicativo antes de entrar em vigor.</p>
-<p>13.2. Se você continuar usando o Aplicativo depois de uma alteração, isso significa que você aceita a nova versão. Se não a aceitar, você pode deixar de usar o Aplicativo e pedir a exclusão da sua conta.</p>
+<h2 id="sorumluluk">12. Se algo der errado: seus direitos e nossa responsabilidade</h2>
+<p><strong>Garantia legal.</strong> O Premium deve funcionar como estes termos descrevem. A garantia do CDC vale mesmo sem termo escrito, e nenhum contrato pode afastá-la (art. 24). Se o serviço tiver um problema de qualidade ou não corresponder ao que foi oferecido, você pode escolher entre (art. 20):</p>
+<ul>
+  <li>a nova prestação do serviço, sem custo adicional e quando cabível;</li>
+  <li>a devolução imediata do valor pago, com atualização monetária, sem prejuízo de eventuais perdas e danos;</li>
+  <li>o abatimento proporcional do preço.</li>
+</ul>
+<p>Escreva para nós assim que notar o problema. Os prazos para reclamar são os do art. 26 do CDC: 30 ou 90 dias, conforme o tipo de serviço. Se o defeito não for aparente, o prazo só começa quando ele fica evidente.</p>
+<p><strong>Nossa responsabilidade.</strong> Respondemos pelos danos que um defeito do serviço causar a você, como determina o art. 14 do CDC. A lei só afasta essa responsabilidade quando fica provado que o defeito não existe ou que a culpa é exclusivamente do consumidor ou de um terceiro (art. 14, § 3º).</p>
+<p>O que estes termos dizem sobre os limites do aplicativo, por exemplo nas seções <a href="#saglik">2</a>, <a href="#premium">5</a> e <a href="#hizmet">11</a>, serve para informar você e não reduz a garantia legal nem os demais direitos do CDC.</p>
 
-<h2 id="law">14. Lei aplicável</h2>
-<p>14.1. Estes termos são regidos pela lei turca.</p>
-<p>14.2. Para as controvérsias, são competentes os tribunais e os órgãos de execução do domicílio da Plataforma. Fica ressalvado o seu direito, previsto na legislação do consumidor, de recorrer às comissões de arbitragem de consumo e aos tribunais do consumidor. Se você mora fora da Turquia, também se aplicam a você as normas de proteção ao consumidor do seu país de residência que não podem ser afastadas por contrato.</p>
-<p>14.3. A invalidade de uma disposição não afeta as demais disposições.</p>
+<h2 id="sona-erme">13. Fim do contrato</h2>
+<p>Você pode parar de usar o aplicativo quando quiser e excluir sua conta em Menu › Perfil › Excluir minha conta ou por e-mail (<a href="./#hesap-silme">Política de Privacidade</a>). Se tiver uma assinatura ativa, cancele-a também na loja.</p>
+<div class="kutu"><strong>Quando podemos restringir ou encerrar uma conta.</strong> Só fazemos isso em caso de violação grave ou repetida destes termos. Avisamos antes, a menos que não seja razoável esperar, e explicamos os motivos por e-mail; você pode contestar respondendo a esse e-mail. Você pode pedir uma cópia do seu backup. Se encerrarmos o Premium antes do fim do período pago, você recebe de volta o valor do tempo não usado.</div>
+<div class="kutu"><strong>Fim do Premium ou do aplicativo.</strong> Também podemos deixar de oferecer o Premium ou o aplicativo por completo, por exemplo, se não pudermos mais manter o serviço. Nesse caso, avisamos você com pelo menos dois meses de antecedência, você recebe de volta o valor do tempo não usado e, até o último dia, pode nos pedir uma cópia do seu backup.</div>
 
-<h2 id="contact">15. Contato</h2>
-<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (pessoa física)<br>E-mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a><br>Endereço postal: Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye</div>
-<p>Você pode escrever para estes endereços com qualquer pergunta, pedido de suporte ou reclamação sobre o Aplicativo.</p>
+<h2 id="apple">14. Condições adicionais para usuários de iPhone</h2>
+<p>Se você baixou o aplicativo da App Store:</p>
+<ol>
+  <li>Estes termos são entre você e nós, e não com a Apple Inc. (“Apple”). Nós, e não a Apple, somos os únicos responsáveis pelo aplicativo e pelo conteúdo dele.</li>
+  <li>Sua licença se limita ao uso do aplicativo em produtos da marca Apple que você possui ou controla, conforme permitido pelas Regras de Uso dos Termos e Condições dos Serviços de Mídia da Apple. Outras contas associadas ao comprador também podem usar o aplicativo por meio do Compartilhamento Familiar, de compras por volume ou de Contatos de Legado. As compras dentro do aplicativo não são compartilhadas pelo Compartilhamento Familiar.</li>
+  <li>Somente nós somos responsáveis pela manutenção e pelo suporte do aplicativo. A Apple não tem nenhuma obrigação de prestar esses serviços.</li>
+  <li>Se o aplicativo não estiver em conformidade com uma garantia aplicável, você pode notificar a Apple, e a Apple reembolsará o preço de compra do aplicativo, se houver. Na máxima medida permitida pela lei aplicável, a Apple não tem nenhuma outra obrigação de garantia em relação ao aplicativo. Quaisquer outras reclamações, perdas, responsabilidades, danos, custos ou despesas decorrentes do descumprimento de uma garantia são de nossa responsabilidade.</li>
+  <li>Nós, e não a Apple, somos responsáveis por tratar as reclamações suas ou de terceiros relacionadas ao aplicativo ou à posse e ao uso que você faz dele, inclusive reclamações de responsabilidade pelo produto, alegações de que o aplicativo não atende a um requisito legal ou regulatório e reclamações com base na legislação de defesa do consumidor, de privacidade ou semelhante.</li>
+  <li>Se um terceiro alegar que o aplicativo, ou a posse e o uso que você faz dele, viola direitos de propriedade intelectual desse terceiro, nós, e não a Apple, somos os únicos responsáveis pela investigação, defesa, acordo e quitação dessa alegação.</li>
+  <li>Você declara e garante que não está em um país sujeito a embargo do governo dos Estados Unidos ou classificado por ele como país que “apoia o terrorismo”, e que não consta de nenhuma lista do governo dos Estados Unidos de pessoas proibidas ou restritas.</li>
+  <li>Ao usar o aplicativo, você deve cumprir os termos de terceiros que se aplicam a você, por exemplo, os da sua operadora de celular.</li>
+  <li>A Apple e suas subsidiárias são terceiras beneficiárias destes termos. Quando você os aceita, a Apple passa a ter o direito (e considera-se que ela aceitou esse direito) de exigir de você o cumprimento deles, como terceira beneficiária.</li>
+</ol>
+<p>Nada nesta seção reduz a garantia legal e os demais direitos que o CDC dá a você.</p>
+
+<h2 id="degisiklik">15. Alterações destes termos</h2>
+<p>Só podemos alterar estes termos por um motivo justificado: uma nova lei, uma questão de segurança, uma mudança técnica na Apple, no Google ou no nosso provedor de hospedagem, ou recursos novos ou alterados. Avisamos com antecedência razoável, com um resumo do que muda, em uma atualização do aplicativo que mostra a alteração ou por e-mail para o endereço da sua conta. A data e a versão no topo desta página também mudam.</p>
+<p>Uma alteração que reduza seus direitos ou aumente suas obrigações só vale para você se você concordar expressamente. Continuar usando o aplicativo não significa concordar. Se você não concordar, a versão anterior continua valendo para você, e você também pode encerrar o contrato sem custo. Se não pudermos continuar oferecendo o Premium na versão anterior, também podemos encerrar o contrato, com aviso prévio razoável. Nos dois casos, você recebe de volta o valor do tempo não usado.</p>
+
+<h2 id="hukuk">16. Lei aplicável, foro e reclamações</h2>
+<p>Se você mora no Brasil, estes termos seguem a lei brasileira, em especial o Código de Defesa do Consumidor (Lei nº 8.078/1990), o Marco Civil da Internet (Lei nº 12.965/2014) e a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018). Você pode entrar com uma ação na Justiça do lugar onde mora (art. 101, I, do CDC), inclusive no Juizado Especial Cível, nos casos que ele pode julgar.</p>
+<p>Sugerimos que você nos escreva primeiro, mas isso não é obrigatório. Você também pode procurar o Procon do seu estado ou município. A <a href="https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor">Secretaria Nacional do Consumidor (Senacon)</a> publica informações sobre os seus direitos.</p>
+<p>Se uma cláusula for inválida, as demais continuam valendo.</p>
+
+<h2 id="iletisim">17. Fornecedor e contato</h2>
+<div class="kutu"><strong>Ali Emre CİNEMRE</strong> (pessoa física, não é uma empresa)<br>Çiftlik Mah. 4275. Sokak No: 1-A Daire: 13, 41650 Gölcük/Kocaeli, Türkiye<br>E-mail: <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a></div>
+<p>Se você tiver uma dúvida, uma reclamação ou um pedido de cancelamento, escreva para esse e-mail; pode ser em português. Confirmamos o recebimento e respondemos no prazo do Decreto nº 7.962/2013, que regula o comércio eletrônico. Para que a loja não faça uma nova cobrança, cancele a assinatura também nela (seção <a href="#abonelik">6</a>).</p>
 
 </body>
 </html>
