@@ -58,7 +58,7 @@
 <body>
 
 <h1>In1 - Privacy Policy</h1>
-<p class="meta">Effective date: 27 December 2026 · Version 19</p>
+<p class="meta">Effective date: 28 December 2026 · Version 20</p>
 <p class="diller"><a href="../" lang="tr" hreflang="tr">Türkçe</a> · <strong lang="en">English</strong> · <a href="../de/" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/" lang="fr" hreflang="fr">Français</a> · <a href="../es/" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/" lang="it" hreflang="it">Italiano</a> · <a href="../ar/" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/" lang="ro" hreflang="ro">Română</a> · <a href="../pl/" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/" lang="bg" hreflang="bg">Български</a> · <a href="../cs/" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></p>
 <p class="en">This page is written for readers in the United Kingdom, Ireland, the United States, Canada, Australia, New Zealand and every other country whose language has no page of its own here; if your language has one, you can choose it above, and the core promises on this page apply to everyone.</p>
 
@@ -110,14 +110,14 @@
   <li><strong>Other choices:</strong> for example your shopping list, the cuisines you choose, your macro calculator answers and your reminder times.</li>
 </ul>
 <p>We cannot see any of this unless you turn on cloud backup (section <a href="#yedek">3.3</a>). The app's data is not included in Android's automatic backup or in an iPhone's iCloud and computer backups, so the app's own cloud backup is the only way to move your records to another phone.</p>
-<p>A record you delete disappears from the app at once and is erased from the phone's storage about 7 days later; if you have a cloud backup and your Premium has ended, this hidden copy can stay longer (section <a href="#yedek">3.3</a>). Uninstalling deletes everything the app kept in its own storage. On iPhone some technical data then stays in the phone's keychain: your sign-in if you did not sign out (cleared at the first start after you install the app again), Google's own sign-in record if you signed in with Google, and the random ID used for notifications. It contains none of your records.</p>
+<p>A record you delete disappears from the app at once and is erased from the phone's storage about 7 days later; if you have a cloud backup and your Premium has ended, this hidden copy can stay longer (section <a href="#yedek">3.3</a>). Uninstalling deletes everything the app kept in its own storage. On iPhone, if you uninstall without signing out, your sign-in and the random ID used for notifications stay in the phone's keychain; they are cleared at the first start after you install the app again. They contain none of your records.</p>
 
 <h2 id="veriler">3. What leaves your phone, and why</h2>
 
 <h3 id="acilis">3.1 When the app opens (with or without an account)</h3>
 <ul>
   <li>The app asks our server whether there is a newer version or a maintenance notice. The request contains the platform (Android or iOS), the operating system version and the version of our connection software; on iPhone also the phone's language preference. As with any internet request, our hosting provider sees your IP address. None of your records are sent.</li>
-  <li>So that notifications can work, the app registers with Google's Firebase service and, on iPhone, also with Apple's notification service. Google receives a random installation ID, a notification token, your IP address, the app and operating system versions and the phone model; on Android also the brand and the store the app was installed from, on iPhone also the language and time zone. If you have no account, we do not receive this ID or token.</li>
+  <li>If you are not signed in, the app does not register with any notification service. Version 1.2 and earlier did so at the first start and, on iPhone, left Google's own sign-in record in the keychain even after you signed out; once you update and open the app, both are removed.</li>
 </ul>
 
 <h3 id="hesap">3.2 Your account (optional)</h3>
@@ -140,6 +140,7 @@
 </ul>
 
 <h3 id="bildirimler">3.4 Notifications</h3>
+<p>When you sign in, the app registers with Google's Firebase service and, on iPhone, also with Apple's notification service, so that notifications can work. Google receives a random installation ID, a notification token, your IP address, the app and operating system versions and the phone model; on Android also the brand and the store the app was installed from, on iPhone also the language and time zone. When you sign out or delete your account in the app, it also deletes this ID and token at Google; if you are offline at that moment, it does so the next time you open it.</p>
 <p>Workout reminders and notices about the end of a program or nutrition plan, the monthly progress photo and the rest timer are created on your phone, not on a server. If you are signed in, our server keeps your notification token, your app language, the type of device and the time the token was last registered. At present the only message our server sends is a silent signal without text: when you sign in on another device, it goes to the devices signed in to your account and tells them to check whether their sign-in is still valid. The signal travels through Google's Firebase service and, on iPhone, through Apple's. You can turn off reminders in the app and all notifications in your phone's settings.</p>
 
 <h3 id="odeme">3.5 Buying Premium</h3>
@@ -158,7 +159,7 @@
   <li>We do not ask for your phone's location (section <a href="#saklama">8</a> explains the approximate place derived from an IP address). We do not collect your contacts or advertising ID, and the app does not use your microphone or camera. The app reads only the photos and videos you pick yourself.</li>
   <li>The app contains no analytics, crash-reporting or advertising library, and we do not measure from inside the app how you use it. The Google libraries we need for notifications, sign-in and payment may send Google technical information about their own operation.</li>
   <li>We do not sell your data, do not use it for advertising and do not send advertising messages.</li>
-  <li>We make no automated decisions about you, apart from a simple check of the store's purchase record that turns Premium on or off. Training programs and nutrition targets are worked out on your phone from your own choices.</li>
+  <li>We make no automated decisions about you, apart from two simple checks. One looks at the store's purchase record and turns Premium on or off. The other runs on your phone: if the date of birth in your profile shows that you are under 16, the app does not make new cloud backups and does not show the Premium plans. Training programs and nutrition targets are worked out on your phone from your own choices.</li>
 </ul>
 
 <h3 id="yz">3.9 Connecting your own AI assistant (not available yet)</h3>
@@ -176,7 +177,7 @@
 <div class="scroll"><table>
 <tr><th>Purpose</th><th>Which data</th><th>Legal ground</th></tr>
 <tr><td>Opening and running your account, keeping you signed in</td><td>Email address, user ID, sign-in records</td><td>Our agreement with you: without this data there is no account (Art. 6(1)(b))</td></tr>
-<tr><td>Checking for a new version or maintenance; making notifications work</td><td>Technical data from sections 3.1 and 3.4</td><td>Our agreement with you (Art. 6(1)(b)); if you have no account, our legitimate interest in keeping the app up to date and able to deliver notifications (Art. 6(1)(f))</td></tr>
+<tr><td>Checking for a new version or maintenance; making notifications work</td><td>Technical data from sections 3.1 and 3.4</td><td>Our agreement with you (Art. 6(1)(b)); if you have no account, our legitimate interest in keeping the app up to date (Art. 6(1)(f))</td></tr>
 <tr><td>Checking your purchase and giving you Premium</td><td>Purchase record</td><td>Our agreement with you (Art. 6(1)(b))</td></tr>
 <tr><td>Cloud backup, restoring and keeping your devices in sync</td><td>The records in section 3.3</td><td>Your explicit consent (Art. 6(1)(a) and 9(2)(a))</td></tr>
 <tr><td>Monthly encrypted copy, so that data can be brought back if the server is lost</td><td>The whole database: accounts, purchase records, backups, consent records, notification tokens and the other records in section 8</td><td>For the records in your backup: the same explicit consent (Art. 6(1)(a) and 9(2)(a)). For everything else: our legitimate interest in being able to recover from a loss (Art. 6(1)(f))</td></tr>
@@ -217,20 +218,20 @@
 <tr><th>Data</th><th>How long</th></tr>
 <tr><td>Records, photos and videos on your phone</td><td>Until you delete them or uninstall the app</td></tr>
 <tr><td>Account (email address, user ID; with Google also name and picture link)</td><td>Until you delete your account</td></tr>
-<tr><td>Sign-in records (when opened and last used, last IP address, type of device)</td><td>Until you sign out or delete your account; if you remove the app without signing out, until you sign in again or delete your account. The date of your last sign-in stays with the account</td></tr>
+<tr><td>Sign-in records (when opened and last used, last IP address, type of device)</td><td>Until you sign out or delete your account; a sign-in that is no longer used is deleted automatically about 6 months after its last use. The date of your last sign-in stays with the account</td></tr>
 <tr><td>Cloud backup</td><td>Until you delete it or your account, even after Premium ends</td></tr>
 <tr><td>A record you deleted, in the backup</td><td>At most 7 days; if Premium has ended, until you delete the backup or subscribe again</td></tr>
 <tr><td>Record of consent and withdrawal</td><td>Until you delete your account</td></tr>
-<tr><td>Notification token</td><td>Until you sign out, the token becomes invalid or you delete your account; if you remove the app without signing out, until you sign in again or delete your account</td></tr>
+<tr><td>Notification token</td><td>Until you sign out, the token becomes invalid or you delete your account; if the sign-in is no longer used, until about 6 months after its last use</td></tr>
 <tr><td>Notification delivery records (they can contain the token)</td><td>At most 30 days</td></tr>
 <tr><td>Purchase record</td><td>Until you delete your account, even after the subscription ends</td></tr>
 <tr><td>Purchase checks (account ID, IP address; for Google Play also the digest)</td><td>At most 2 days</td></tr>
 <tr><td>Attempt to use a forged purchase (account ID, IP address)</td><td>About 90 days, even if the account is deleted</td></tr>
-<tr><td>Technical access logs at Supabase: IP address, the approximate place (city, country) our provider derives from it, account ID and, for sign-ins, email address and name</td><td>We can see them for 7 days; Supabase may keep its own system logs longer</td></tr>
+<tr><td>Technical access logs at Supabase: IP address; the approximate place (city, region, postal code, country), time zone and internet provider name our provider derives from it; account ID; and, for sign-ins, email address and name</td><td>We can see them for 7 days; Supabase may keep its own system logs longer</td></tr>
 <tr><td>Supabase's daily backups of the database</td><td>About 7 days</td></tr>
 <tr><td>Monthly encrypted copy</td><td>Each copy 90 days</td></tr>
 <tr><td>Emails you send us and our notes about them, and letters by post</td><td>As long as we need them for your request, but at most 3 years after the last message</td></tr>
-<tr><td>Installation ID at Google (Firebase)</td><td>Until it is deleted in Firebase, then up to 180 days at Google</td></tr>
+<tr><td>Installation ID at Google (Firebase)</td><td>Until you sign out or delete your account in the app (if you remove the app without signing out, until it is deleted in Firebase), then up to 180 days at Google</td></tr>
 </table></div>
 <p>These periods apply to our server. The monthly encrypted copy holds the whole database as it was on that day, so any of these records can stay in it for up to 90 days.</p>
 <p>When you delete your backup or your account in the app, the data is removed from our server at once. If you ask us by email, we do it within 30 days at the latest. The data then drops out of the daily backups after about 7 days and out of the monthly encrypted copies after 90 days at the latest. Until then we do not use it; we open these copies only to bring data back after a loss or to check that this works.</p>
@@ -261,8 +262,8 @@
   <li><strong>In the app:</strong> Menu › Profile › Delete my account.</li>
   <li><strong>Without the app:</strong> write “Delete my account” to <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> from the account's email address. If you hid it with Apple, write from any address and tell us the relay address shown for In1 in your Apple Account settings.</li>
 </ul>
-<p><strong>What is deleted:</strong> the account, the cloud backup, the consent record, the purchase record, notification tokens and records, sign-in and device records. In the app this happens at once; if you ask by email, within 30 days at the latest. The remaining copies expire as described in section <a href="#saklama">8</a>. That section also says what can remain for a while, such as emails you sent us or the record of an attempt to use a forged purchase. If you signed in with Apple, an Apple window opens once so that the app's link to your Apple Account can be removed too; if you close that window, the account is not deleted.</p>
-<p><strong>What is not deleted by this:</strong> the records on your phone, unless you also tick “Also delete the records on my phone”. Even then the cuisines you chose, your reminder times and the app language stay on the phone until you uninstall. Your subscription also continues until you cancel it in the store. The store keeps its own purchase record.</p>
+<p><strong>What is deleted:</strong> the account, the cloud backup, the consent record, the purchase record, notification tokens and records, sign-in and device records. In the app this happens at once; if you ask by email, within 30 days at the latest. The app itself deletes your notification registration at Google: at once if you delete the account in the app, or the next time you open the app if you ask by email. The remaining copies expire as described in section <a href="#saklama">8</a>. That section also says what can remain for a while, such as emails you sent us or the record of an attempt to use a forged purchase. If you signed in with Apple, an Apple window opens once so that the app's link to your Apple Account can be removed too; if you close that window, the account is not deleted.</p>
+<p><strong>What is not deleted by this:</strong> the records on your phone, unless you also tick “Also delete the records on my phone”. Even then your reminder times and the app language stay on the phone until you uninstall. Your subscription also continues until you cancel it in the store. The store keeps its own purchase record.</p>
 <p>To delete only the backup and keep the account, use Menu › Cloud backup › Delete cloud backup or write to us.</p>
 <h3 id="erisim-kaybi">11.1 If you can no longer open your Google or Apple account</h3>
 <ul>
@@ -282,6 +283,7 @@
   <li><strong>18</strong> in all other countries, or the age of majority there if it is higher. If you live in one of these countries and are younger, please open an account or turn on cloud backup only if your parent or guardian has agreed.</li>
 </ul>
 <p>A parent or guardian can write to us, ask what we hold about their child and have it deleted. If we learn that we hold data about a child who is too young under these rules, we delete it.</p>
+<p>The app also has a limit of its own: if the date of birth in your profile shows that you are under 16, it does not make new cloud backups, even if a parent or guardian has agreed. A backup made earlier stays until you delete it; you can delete it or ask us for a copy. If your phone's region or time zone is set to Indonesia, accounts, cloud backup and Premium are for people aged 18 or over, and the app asks for your date of birth before an account is created.</p>
 
 <h2 id="ulkeler">13. What is different in your country</h2>
 <p>The parts below add to the main text. Where they differ from it, the part for your country applies.</p>
@@ -323,7 +325,7 @@
   <li><strong>Answers.</strong> We answer in writing within 30 days. If we refuse, we give the reasons, the legal provision, and how and by when you can complain.</li>
   <li><strong>Complaints.</strong> Please write to us first. You can then turn to the <a href="https://www.priv.gc.ca/en/report-a-concern/">Office of the Privacy Commissioner of Canada</a>, 30 Victoria Street, Gatineau, Quebec K1A 1H3 (within 6 months if we refused access). In Québec you can turn to the <a href="https://www.cai.gouv.qc.ca/">Commission d'accès à l'information</a>, telephone 1 888 528-7741 (within 30 days if we refused access or correction).</li>
   <li><strong>Breach.</strong> If a breach creates a real risk of significant harm to you, we notify you and the Privacy Commissioner of Canada as soon as feasible and, for people in Québec, promptly also the Commission d'accès à l'information.</li>
-  <li><strong>Québec.</strong> The app has no function that locates you or builds a profile of you on our server, and cloud backup is off until you turn it on. If you are under 14, please use the app without an account and leave cloud backup off, unless a person with parental authority over you, or your tutor (legal guardian), has agreed. If you think the automatic check that turns Premium on or off got it wrong, write to us: we tell you which data we used and why, and a person reviews the decision. This policy is also available <a href="https://legal.in1app.net/fr/">in French</a>.</li>
+  <li><strong>Québec.</strong> The app has no function that locates you or builds a profile of you on our server, and cloud backup is off until you turn it on. If you are under 14, please use the app without an account and leave cloud backup off, unless a person with parental authority over you, or your tutor (legal guardian), has agreed. If you think the automatic check of your purchase or of your age got it wrong, write to us: we tell you which data was used and why, and a person reviews the decision. This policy is also available <a href="https://legal.in1app.net/fr/">in French</a>.</li>
 </ul>
 
 <h3 id="ulke-au">Australia</h3>
@@ -331,7 +333,7 @@
 <ul>
   <li><strong>Health information.</strong> The records in a cloud backup are sensitive information. We collect them only with your consent. You can use the app without an account, and so without telling us who you are.</li>
   <li><strong>Overseas recipients</strong> are in Germany, the United States and Singapore, and we administer the server from Türkiye. We remain responsible for how our providers handle your information.</li>
-  <li><strong>Automatic check.</strong> Our server checks the store's purchase record and switches Premium on or off accordingly. If you think it got this wrong, write to us and we will look into it.</li>
+  <li><strong>Automatic checks.</strong> Our server checks the store's purchase record and switches Premium on or off accordingly. On your phone, the app checks the date of birth in your profile: if it shows that you are under 16, the app does not make new cloud backups and does not show the Premium plans. If you think either check got it wrong, write to us and we will look into it.</li>
   <li><strong>Access and correction.</strong> If we do not correct something you dispute, you can have a statement attached to it. A refusal always comes with written reasons.</li>
   <li><strong>Complaints.</strong> Please write to us first. We look into it and answer in writing within one month. If you are not satisfied, you can complain to the <a href="https://www.oaic.gov.au">Office of the Australian Information Commissioner</a> (OAIC).</li>
   <li><strong>Breach.</strong> If a breach is likely to cause you serious harm, we tell you and the OAIC, as soon as practicable, what happened, which information is involved and what you should do.</li>
