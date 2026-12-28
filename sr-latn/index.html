@@ -58,7 +58,7 @@
 <body>
 
 <h1>In1 – Politika privatnosti</h1>
-<p class="meta">Važi od 27. decembra 2026. · Verzija 19</p>
+<p class="meta">Važi od 28. decembra 2026. · Verzija 20</p>
 <p class="diller"><a href="../" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/" lang="en" hreflang="en">English</a> · <a href="../de/" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/" lang="fr" hreflang="fr">Français</a> · <a href="../es/" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/" lang="it" hreflang="it">Italiano</a> · <a href="../ar/" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/" lang="ro" hreflang="ro">Română</a> · <a href="../pl/" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/" lang="bg" hreflang="bg">Български</a> · <a href="../cs/" lang="cs" hreflang="cs">Čeština</a> · <a href="../hr/" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/" lang="sr" hreflang="sr">Српски</a> · <strong lang="sr-Latn">Srpski</strong> · <a href="../el/" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></p>
 <p class="en">Ova stranica je napisana za čitaoce u Srbiji, Crnoj Gori i Severnoj Makedoniji. Ako živite u drugoj zemlji, iznad možete da izaberete neku drugu stranicu; osnovna obećanja sa ove stranice važe za sve.</p>
 
@@ -115,14 +115,14 @@
   <li><strong>Podešavanja i pomoćne podatke</strong> kao što su spisak za kupovinu, izabrane nacionalne kuhinje, odgovori u Makro kalkulatoru i vreme podsetnika.</li>
 </ul>
 <p>Ništa od toga ne možemo da vidimo dok ne uključite kopiju u oblaku (odeljak <a href="#yedek">3.3</a>). Podaci aplikacije ne ulaze u automatsku rezervnu kopiju Android-a, ni u iCloud kopiju, ni u kopiju iPhone-a na računaru. Zato je kopija u oblaku u samoj aplikaciji jedini način da zapise prenesete na drugi telefon.</p>
-<p>Zapis koji izbrišete odmah nestaje iz aplikacije, a iz memorije telefona se briše otprilike 7 dana kasnije. Ako imate kopiju u oblaku, a Premijum je istekao, skriveni primerak može da ostane i duže (odeljak <a href="#yedek">3.3</a>). Kada deinstalirate aplikaciju, briše se sve što je čuvala u svom prostoru za skladištenje. Na iPhone-u neki tehnički podaci i posle toga ostaju u zaštićenom skladištu telefona (Keychain): podaci o prijavi ako se pre toga ne odjavite (brišu se pri prvom pokretanju kada aplikaciju ponovo instalirate), Google-ov zapis o prijavi ako se prijavljujete preko Google-a i nasumični identifikator za obaveštenja. Među njima nema nijednog vašeg zapisa.</p>
+<p>Zapis koji izbrišete odmah nestaje iz aplikacije, a iz memorije telefona se briše otprilike 7 dana kasnije. Ako imate kopiju u oblaku, a Premijum je istekao, skriveni primerak može da ostane i duže (odeljak <a href="#yedek">3.3</a>). Kada deinstalirate aplikaciju, briše se sve što je čuvala u svom prostoru za skladištenje. Ako na iPhone-u deinstalirate aplikaciju bez odjavljivanja, podaci o prijavi i nasumični identifikator za obaveštenja ostaju u zaštićenom skladištu telefona (Keychain); brišu se pri prvom pokretanju kada aplikaciju ponovo instalirate. Među njima nema nijednog vašeg zapisa.</p>
 
 <h2 id="veriler">3. Šta odlazi sa vašeg telefona i zašto</h2>
 
 <h3 id="acilis">3.1 Kada se aplikacija otvori (sa nalogom ili bez njega)</h3>
 <ul>
   <li>Aplikacija pita naš server da li postoji novija verzija ili obaveštenje o održavanju. Zahtev sadrži platformu (Android ili iOS), verziju operativnog sistema i verziju softvera koji aplikacija koristi za vezu sa serverom, a na iPhone-u i jezik izabran na telefonu. Kao i kod svakog zahteva preko interneta, naš pružalac hostinga vidi vašu IP adresu. Vaši zapisi se ne šalju.</li>
-  <li>Da bi obaveštenja radila, aplikacija se registruje kod usluge Firebase kompanije Google, a na iPhone-u i kod usluge za obaveštenja kompanije Apple. Google dobija nasumični identifikator instalacije, token za obaveštenja, vašu IP adresu, verzije aplikacije i operativnog sistema i model telefona; na Android-u dobija i marku telefona i naziv prodavnice iz koje je aplikacija instalirana, a na iPhone-u jezik i vremensku zonu. Ako nemate nalog, do nas ne stižu ni taj identifikator ni token.</li>
+  <li>Ako niste prijavljeni, aplikacija se ne registruje ni kod jedne usluge za obaveštenja. Verzija 1.2 i ranije verzije radile su to pri prvom pokretanju, a na iPhone-u su i posle vaše odjave ostavljale Google-ov zapis o prijavi u zaštićenom skladištu telefona (Keychain); kada ažurirate aplikaciju i otvorite je, briše se i jedno i drugo.</li>
 </ul>
 
 <h3 id="hesap">3.2 Vaš nalog (nije obavezan)</h3>
@@ -145,6 +145,7 @@
 </ul>
 
 <h3 id="bildirimler">3.4 Obaveštenja</h3>
+<p>Kada se prijavite, aplikacija se, da bi obaveštenja radila, registruje kod usluge Firebase kompanije Google, a na iPhone-u i kod usluge za obaveštenja kompanije Apple. Google dobija nasumični identifikator instalacije, token za obaveštenja, vašu IP adresu, verzije aplikacije i operativnog sistema i model telefona; na Android-u dobija i marku telefona i naziv prodavnice iz koje je aplikacija instalirana, a na iPhone-u jezik i vremensku zonu. Kada se odjavite ili izbrišete nalog u aplikaciji, ona taj identifikator i token briše i kod kompanije Google; ako u tom trenutku nema veze sa internetom, to čini kada je sledeći put otvorite.</p>
 <p>Podsetnici za treninge i obaveštenja o kraju programa ili jelovnika, o mesečnoj fotografiji napretka i o isteku odmora nastaju na vašem telefonu; ne dolaze sa servera. Dok je vaš nalog prijavljen na uređaju, naš server čuva token za obaveštenja, jezik aplikacije, vrstu uređaja i vreme kada je token poslednji put registrovan. Jedina poruka koju naš server trenutno šalje je tihi signal bez teksta: kada se prijavite na drugom uređaju, taj signal stiže na uređaje prijavljene na vaš nalog i javlja im da provere da li njihova prijava još važi. Signal ide preko usluge Firebase kompanije Google, a na iPhone-u i preko usluge kompanije Apple. Podsetnike možete da isključite u aplikaciji, a sva obaveštenja u podešavanjima telefona.</p>
 
 <h3 id="odeme">3.5 Kupovina Premijuma</h3>
@@ -163,7 +164,7 @@
   <li>Ne tražimo lokaciju vašeg telefona (o približnom mestu izvedenom iz IP adrese piše u odeljku <a href="#saklama">8</a>). Ne prikupljamo vaše kontakte ni reklamni identifikator i ne koristimo mikrofon ni kameru. Aplikacija čita samo fotografije i video-snimke koje vi izaberete.</li>
   <li>U aplikaciji nema biblioteka za analitiku, izveštaje o rušenju aplikacije ni oglašavanje, i iz same aplikacije ne merimo kako je koristite. Biblioteke kompanije Google koje su nam potrebne za obaveštenja, prijavu i plaćanje mogu da joj šalju tehničke podatke o sopstvenom radu.</li>
   <li>Vaše podatke ne prodajemo, ne koristimo ih za oglašavanje i ne šaljemo reklamne poruke.</li>
-  <li>O vama ne donosimo automatizovane odluke, osim jednostavne provere zapisa o kupovini iz prodavnice, koja uključuje ili isključuje Premijum. Programe treninga i ciljeve ishrane izračunava vaš telefon, na osnovu vaših izbora.</li>
+  <li>O vama ne donosimo automatizovane odluke. Izuzetak su dve jednostavne provere. Prva na osnovu zapisa o kupovini iz prodavnice uključuje ili isključuje Premijum. Druga se obavlja na vašem telefonu: ako datum rođenja u vašem profilu pokazuje da imate manje od 16 godina, aplikacija ne pravi nove kopije u oblaku i ne prikazuje planove za Premijum. Programe treninga i ciljeve ishrane izračunava vaš telefon, na osnovu vaših izbora.</li>
 </ul>
 
 <h3 id="yz">3.9 Povezivanje sopstvenog asistenta veštačke inteligencije (još nije dostupno)</h3>
@@ -181,7 +182,7 @@
 <div class="scroll"><table>
 <tr><th>Svrha</th><th>Podaci</th><th>Pravni osnov</th></tr>
 <tr><td>Otvaranje i vođenje naloga, održavanje prijave</td><td>Adresa e-pošte, korisnički identifikator, zapisi o prijavi</td><td>Izvršenje ugovora sa vama (član 12. stav 1. tačka 2)</td></tr>
-<tr><td>Provera da li postoji nova verzija ili najava održavanja; rad obaveštenja</td><td>Tehnički podaci iz odeljaka 3.1 i 3.4</td><td>Izvršenje ugovora sa vama (član 12. stav 1. tačka 2); ako nemate nalog, naš legitimni interes da aplikacija bude ažurna i da obaveštenja mogu da rade (tačka 6)</td></tr>
+<tr><td>Provera da li postoji nova verzija ili najava održavanja; rad obaveštenja</td><td>Tehnički podaci iz odeljaka 3.1 i 3.4</td><td>Izvršenje ugovora sa vama (član 12. stav 1. tačka 2); ako nemate nalog, naš legitimni interes da aplikacija bude ažurna (tačka 6)</td></tr>
 <tr><td>Provera kupovine i uključivanje Premijuma</td><td>Zapis o kupovini</td><td>Izvršenje ugovora sa vama (član 12. stav 1. tačka 2)</td></tr>
 <tr><td>Kopija u oblaku, vraćanje zapisa i usklađivanje vaših uređaja</td><td>Zapisi iz odeljka 3.3</td><td>Vaš izričit pristanak (član 12. stav 1. tačka 1. i član 17. stav 2. tačka 1)</td></tr>
 <tr><td>Mesečna šifrovana kopija, da bi podaci mogli da se vrate u slučaju gubitka servera</td><td>Cela baza: nalozi, zapisi o kupovini, kopije u oblaku, zapisi o pristanku, tokeni za obaveštenja i ostali zapisi iz odeljka 8</td><td>Za zapise u vašoj kopiji: isti izričit pristanak. Za sve ostalo: naš legitimni interes da podatke vratimo posle gubitka (član 12. stav 1. tačka 6)</td></tr>
@@ -222,20 +223,20 @@
 <tr><th>Podaci</th><th>Rok</th></tr>
 <tr><td>Zapisi, fotografije i video-snimci na vašem telefonu</td><td>Dok ih ne izbrišete ili ne deinstalirate aplikaciju</td></tr>
 <tr><td>Nalog (adresa e-pošte, korisnički identifikator; pri prijavi preko Google-a i ime i link do fotografije)</td><td>Dok ne izbrišete nalog</td></tr>
-<tr><td>Zapisi o prijavi (početak i poslednje korišćenje, poslednja IP adresa, vrsta uređaja)</td><td>Dok se ne odjavite ili ne izbrišete nalog; ako aplikaciju uklonite bez odjavljivanja, do sledeće prijave ili brisanja naloga. Datum poslednje prijave ostaje uz nalog</td></tr>
+<tr><td>Zapisi o prijavi (početak i poslednje korišćenje, poslednja IP adresa, vrsta uređaja)</td><td>Dok se ne odjavite ili ne izbrišete nalog; prijava koja se više ne koristi automatski se briše otprilike 6 meseci posle poslednjeg korišćenja. Datum poslednje prijave ostaje uz nalog</td></tr>
 <tr><td>Kopija u oblaku</td><td>Dok ne izbrišete kopiju ili nalog, čak i posle isteka Premijuma</td></tr>
 <tr><td>Zapis koji izbrišete, dok je još u kopiji u oblaku</td><td>Najduže 7 dana; ako je Premijum istekao, duže (odeljak 3.3)</td></tr>
 <tr><td>Zapis o pristanku i opozivu</td><td>Dok ne izbrišete nalog</td></tr>
-<tr><td>Token za obaveštenja</td><td>Dok se ne odjavite, dok token ne prestane da važi ili dok ne izbrišete nalog; ako aplikaciju uklonite bez odjavljivanja, do sledeće prijave ili brisanja naloga</td></tr>
+<tr><td>Token za obaveštenja</td><td>Dok se ne odjavite, dok token ne prestane da važi ili dok ne izbrišete nalog; ako se prijava više ne koristi, do otprilike 6 meseci posle poslednjeg korišćenja</td></tr>
 <tr><td>Zapisi o dostavljanju obaveštenja (mogu da sadrže token)</td><td>Najduže 30 dana</td></tr>
 <tr><td>Zapis o kupovini</td><td>Dok ne izbrišete nalog, čak i posle isteka pretplate</td></tr>
 <tr><td>Provere kupovine (identifikator naloga, IP adresa, za Google Play i sažetak)</td><td>Najduže 2 dana</td></tr>
 <tr><td>Pokušaj upotrebe lažne kupovine (identifikator naloga, IP adresa)</td><td>Oko 90 dana, čak i ako je nalog izbrisan</td></tr>
-<tr><td>Tehnički zapisi o pristupu kod kompanije Supabase: IP adresa, približno mesto (grad, država) koje naš pružalac usluga izvodi iz nje, identifikator naloga, a kod prijava i adresa e-pošte i ime</td><td>Mi ih vidimo 7 dana; Supabase svoje sistemske zapise može da čuva duže</td></tr>
+<tr><td>Tehnički zapisi o pristupu kod kompanije Supabase: IP adresa; približno mesto (grad, region, poštanski broj, država), vremenska zona i naziv internet provajdera, koje naš pružalac usluga izvodi iz nje; identifikator naloga, a kod prijava i adresa e-pošte i ime</td><td>Mi ih vidimo 7 dana; Supabase svoje sistemske zapise može da čuva duže</td></tr>
 <tr><td>Dnevne rezervne kopije baze kod kompanije Supabase</td><td>Oko 7 dana</td></tr>
 <tr><td>Mesečna šifrovana kopija</td><td>Svaka kopija 90 dana</td></tr>
 <tr><td>E-pošta koju nam šaljete, naše beleške o njoj i pisma poslata poštom</td><td>Dok su nam potrebni za vaš zahtev, najduže 3 godine od poslednje poruke</td></tr>
-<tr><td>Identifikator instalacije kod kompanije Google (Firebase)</td><td>Dok se ne izbriše u usluzi Firebase, a zatim još do 180 dana kod kompanije Google</td></tr>
+<tr><td>Identifikator instalacije kod kompanije Google (Firebase)</td><td>Dok se ne odjavite ili ne izbrišete nalog u aplikaciji (ako aplikaciju uklonite bez odjavljivanja, dok se ne izbriše u usluzi Firebase), a zatim još do 180 dana kod kompanije Google</td></tr>
 </table></div>
 <p>Kada u aplikaciji izbrišete kopiju ili nalog, podaci se odmah uklanjaju sa našeg servera (na zahtev poslat e-poštom najkasnije za 30 dana), a iz dnevnih rezervnih kopija nestaju posle otprilike 7 dana.</p>
 <p>Navedeni rokovi važe za naš server. Mesečna šifrovana kopija sadrži celu bazu onakvu kakva je bila na dan kada je napravljena, pa svaki od ovih zapisa u njoj može da ostane do 90 dana. Do tada ih ne koristimo; dnevne i mesečne kopije otvaramo samo da bismo vratili podatke posle gubitka ili proverili da li vraćanje radi.</p>
@@ -266,8 +267,8 @@
   <li><strong>U aplikaciji:</strong> Meni › Profil › Izbriši moj nalog.</li>
   <li><strong>Bez aplikacije:</strong> sa adrese e-pošte svog naloga pošaljite poruku „Izbriši moj nalog“ na <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>. Ako kod Apple-a krijete svoju adresu, pišite sa bilo koje adrese i navedite adresu za prosleđivanje koja je u podešavanjima vašeg Apple naloga prikazana za In1.</li>
 </ul>
-<p><strong>Šta se briše:</strong> nalog, kopija u oblaku, zapis o pristanku, zapis o kupovini, tokeni i zapisi o obaveštenjima, zapisi o prijavama i uređajima. U aplikaciji se to dešava odmah, a na zahtev poslat e-poštom najkasnije za 30 dana. Šta posle toga ostaje još neko vreme (rezervne kopije, e-pošta koju nam šaljete, zapis o pokušaju upotrebe lažne kupovine), piše u odeljku <a href="#saklama">8</a>. Ako se prijavljujete preko Apple-a, pri brisanju se jednom otvara prozor kompanije Apple, da bi se uklonila i veza aplikacije sa vašim Apple nalogom; ako ga zatvorite, nalog se ne briše.</p>
-<p><strong>Šta se time ne briše:</strong> zapisi na vašem telefonu, osim ako označite i „Obriši i zapise na mom telefonu“. Čak i ako to označite, na telefonu do deinstaliranja ostaju izabrane nacionalne kuhinje, vreme podsetnika i jezik aplikacije. Ne prekida se ni pretplata: ona se nastavlja dok je ne otkažete u prodavnici. Prodavnica čuva sopstveni zapis o kupovini.</p>
+<p><strong>Šta se briše:</strong> nalog, kopija u oblaku, zapis o pristanku, zapis o kupovini, tokeni i zapisi o obaveštenjima, zapisi o prijavama i uređajima. U aplikaciji se to dešava odmah, a na zahtev poslat e-poštom najkasnije za 30 dana. Vašu registraciju za obaveštenja kod kompanije Google briše sama aplikacija: odmah ako nalog izbrišete u njoj, a ako brisanje zatražite e-poštom, kada je sledeći put otvorite. Šta posle brisanja ostaje još neko vreme (rezervne kopije, e-pošta koju nam šaljete, zapis o pokušaju upotrebe lažne kupovine), piše u odeljku <a href="#saklama">8</a>. Ako se prijavljujete preko Apple-a, pri brisanju se jednom otvara prozor kompanije Apple, da bi se uklonila i veza aplikacije sa vašim Apple nalogom; ako ga zatvorite, nalog se ne briše.</p>
+<p><strong>Šta se time ne briše:</strong> zapisi na vašem telefonu, osim ako označite i „Obriši i zapise na mom telefonu“. Čak i ako to označite, na telefonu do deinstaliranja ostaju vreme podsetnika i jezik aplikacije. Ne prekida se ni pretplata: ona se nastavlja dok je ne otkažete u prodavnici. Prodavnica čuva sopstveni zapis o kupovini.</p>
 <p>Ako želite da izbrišete samo kopiju, a da nalog ostane, izaberite Meni › Kopija u oblaku › Izbriši kopiju u oblaku ili nam pišite.</p>
 <h3 id="erisim-kaybi">11.1 Ako više ne možete da otvorite svoj Google ili Apple nalog</h3>
 <ul>
@@ -286,6 +287,7 @@
 </ul>
 <p>Ako imate manje godina, molimo vas da ne uključujete kopiju u oblaku. Sve ostalo na telefonu radi i bez nje.</p>
 <p>Roditelj ili drugi zakonski zastupnik može da nam piše, da pita šta čuvamo o detetu i da zatraži brisanje. Kada u razumnoj meri utvrdimo da nalog pripada detetu, podatke brišemo.</p>
+<p>Aplikacija ima i sopstvenu granicu: ako datum rođenja u vašem profilu pokazuje da imate manje od 16 godina, ona ne pravi nove kopije u oblaku, čak ni uz pristanak roditelja ili drugog zakonskog zastupnika. Ranije napravljena kopija ostaje dok je ne izbrišete; možete da je izbrišete ili da od nas zatražite njen primerak.</p>
 
 <h2 id="ulkeler">13. Šta posebno važi u vašoj zemlji</h2>
 
