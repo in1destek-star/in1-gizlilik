@@ -58,7 +58,7 @@
 <body>
 
 <h1>In1 – Zásady ochrany soukromí</h1>
-<p class="meta">Účinné od: 27. prosince 2026 · Verze 19</p>
+<p class="meta">Účinné od: 28. prosince 2026 · Verze 20</p>
 <p class="diller"><a href="../" lang="tr" hreflang="tr">Türkçe</a> · <a href="../en/" lang="en" hreflang="en">English</a> · <a href="../de/" lang="de" hreflang="de">Deutsch</a> · <a href="../fr/" lang="fr" hreflang="fr">Français</a> · <a href="../es/" lang="es" hreflang="es">Español</a> · <a href="../pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a> · <a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="../it/" lang="it" hreflang="it">Italiano</a> · <a href="../ar/" lang="ar" hreflang="ar">العربية</a> · <a href="../ru/" lang="ru" hreflang="ru">Русский</a> · <a href="../uk/" lang="uk" hreflang="uk">Українська</a> · <a href="../ro/" lang="ro" hreflang="ro">Română</a> · <a href="../pl/" lang="pl" hreflang="pl">Polski</a> · <a href="../bg/" lang="bg" hreflang="bg">Български</a> · <strong lang="cs">Čeština</strong> · <a href="../hr/" lang="hr" hreflang="hr">Hrvatski</a> · <a href="../sr/" lang="sr" hreflang="sr">Српски</a> · <a href="../sr-latn/" lang="sr-Latn" hreflang="sr-Latn">Srpski</a> · <a href="../el/" lang="el" hreflang="el">Ελληνικά</a> · <a href="../sq/" lang="sq" hreflang="sq">Shqip</a> · <a href="../hu/" lang="hu" hreflang="hu">Magyar</a> · <a href="../ja/" lang="ja" hreflang="ja">日本語</a> · <a href="../ko/" lang="ko" hreflang="ko">한국어</a> · <a href="../zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></p>
 <p class="en">Tato stránka je napsaná pro čtenáře v Česku a na Slovensku. Pokud žijete jinde, můžete si nahoře vybrat jinou stránku; základní závazky na této stránce platí pro všechny. Stránka je v češtine; najdôležitejšie informácie pre Slovensko nájdete po slovensky v časti „Slovensko“.</p>
 
@@ -110,14 +110,14 @@
   <li><strong>Další údaje a nastavení</strong>, například nákupní seznam, vybrané národní kuchyně, odpovědi v kalkulačce maker a časy připomenutí.</li>
 </ul>
 <p>Nic z toho nevidíme, dokud nezapnete zálohu v cloudu (<a href="#yedek">oddíl 3.3</a>). Data aplikace nejsou součástí automatické zálohy Androidu ani záloh iPhonu na iCloudu nebo v počítači. Do jiného telefonu proto své záznamy přenesete jen pomocí zálohy v cloudu přímo v aplikaci.</p>
-<p>Záznam, který smažete, zmizí z aplikace hned a z úložiště telefonu se vymaže asi po 7 dnech. Pokud máte zálohu v cloudu a Premium vám skončilo, může skrytá kopie záznamu zůstat v telefonu déle (<a href="#yedek">oddíl 3.3</a>). Odinstalováním aplikace se smaže všechno, co si uložila do vlastního úložiště. Na iPhonu po odinstalování zůstanou v Klíčence telefonu některé technické údaje: vaše přihlášení, pokud se předtím neodhlásíte (vymaže se při prvním spuštění po nové instalaci), náhodný identifikátor používaný pro oznámení a při přihlášení přes Google také vlastní záznam společnosti Google o přihlášení. Žádné vaše záznamy mezi nimi nejsou.</p>
+<p>Záznam, který smažete, zmizí z aplikace hned a z úložiště telefonu se vymaže asi po 7 dnech. Pokud máte zálohu v cloudu a Premium vám skončilo, může skrytá kopie záznamu zůstat v telefonu déle (<a href="#yedek">oddíl 3.3</a>). Odinstalováním aplikace se smaže všechno, co si uložila do vlastního úložiště. Pokud na iPhonu aplikaci odinstalujete bez odhlášení, zůstanou v Klíčence telefonu vaše přihlášení a náhodný identifikátor používaný pro oznámení; vymažou se při prvním spuštění po nové instalaci. Žádné vaše záznamy v nich nejsou.</p>
 
 <h2 id="veriler">3. Které údaje opouštějí váš telefon a proč</h2>
 
 <h3 id="acilis">3.1 Při otevření aplikace (s účtem i bez něj)</h3>
 <ul>
   <li>Aplikace se našeho serveru zeptá, jestli existuje novější verze nebo upozornění na údržbu. Požadavek obsahuje platformu (Android nebo iOS), verzi operačního systému a verzi softwaru, kterým se aplikace k serveru připojuje, na iPhonu také upřednostňovaný jazyk telefonu. Jako u každého požadavku na internetu vidí poskytovatel našeho hostingu vaši IP adresu. Žádné vaše záznamy se neposílají.</li>
-  <li>Aby mohla fungovat oznámení, zaregistruje se aplikace u služby Firebase společnosti Google a na iPhonu také u služby oznámení společnosti Apple. Google dostane náhodný identifikátor instalace, token pro oznámení, vaši IP adresu, verze aplikace a operačního systému a model telefonu, na Androidu navíc značku telefonu a obchod, ze kterého byla aplikace nainstalována, na iPhonu jazyk a časové pásmo. Pokud nemáte účet, my tento identifikátor ani token nedostaneme.</li>
+  <li>Bez přihlášení se aplikace neregistruje u žádné služby oznámení. Verze 1.2 a starší se registrovaly už při prvním spuštění a na iPhonu i po odhlášení nechávaly v Klíčence vlastní záznam společnosti Google o přihlášení; jakmile aplikaci aktualizujete a otevřete, obojí se smaže.</li>
 </ul>
 
 <h3 id="hesap">3.2 Váš účet (nepovinný)</h3>
@@ -140,6 +140,7 @@
 </ul>
 
 <h3 id="bildirimler">3.4 Oznámení</h3>
+<p>Když se přihlásíte, zaregistruje se aplikace u služby Firebase společnosti Google a na iPhonu také u služby oznámení společnosti Apple, aby mohla fungovat oznámení. Google dostane náhodný identifikátor instalace, token pro oznámení, vaši IP adresu, verze aplikace a operačního systému a model telefonu, na Androidu navíc značku telefonu a obchod, ze kterého byla aplikace nainstalována, na iPhonu jazyk a časové pásmo. Když se odhlásíte nebo smažete účet v aplikaci, smaže aplikace tento identifikátor a token i u Googlu; pokud v tu chvíli nemáte připojení k internetu, udělá to při příštím otevření.</p>
 <p>Připomenutí tréninků a upozornění na konec programu nebo jídelníčku, na měsíční fotku pokroku a na konec odpočinku mezi sériemi vznikají ve vašem telefonu, nepřicházejí ze serveru. Po přihlášení k účtu uchovává náš server váš token pro oznámení, jazyk aplikace, druh zařízení a čas, kdy byl token naposledy zaregistrován. V současné době posílá náš server jediný druh zprávy, tichý signál bez textu: když se přihlásíte na dalším zařízení, vyzve zařízení přihlášená k vašemu účtu, aby ověřila, zda jejich přihlášení stále platí. Signál prochází službou Firebase společnosti Google a na iPhonu také službou společnosti Apple. Připomenutí můžete vypnout v aplikaci, všechna oznámení v nastavení telefonu.</p>
 
 <h3 id="odeme">3.5 Nákup Premium</h3>
@@ -158,7 +159,7 @@
   <li>Nežádáme o polohu vašeho telefonu, neshromažďujeme kontakty ani reklamní ID a nepoužíváme mikrofon ani fotoaparát. Aplikace čte jen fotky a videa, které vyberete. O přibližném místě odvozeném z IP adresy se dočtete v <a href="#saklama">oddílu 8</a>.</li>
   <li>Aplikace neobsahuje žádnou softwarovou součást pro analytiku, hlášení pádů ani reklamu a sama neměří, jak ji používáte. Součásti od společnosti Google, které potřebujeme pro oznámení, přihlášení a platby, mohou Googlu posílat technické informace o svém vlastním fungování.</li>
   <li>Vaše údaje neprodáváme, nepoužíváme je k reklamě a neposíláme vám reklamní sdělení.</li>
-  <li>Nerozhodujeme o vás automatizovaně, ani na základě profilování (čl. 22 GDPR). Automaticky probíhá jen jednoduchá kontrola záznamu o nákupu z obchodu, která zapíná nebo vypíná Premium. Tréninkové programy a výživové cíle počítá váš telefon z toho, co si zvolíte.</li>
+  <li>Nerozhodujeme o vás automatizovaně, ani na základě profilování (čl. 22 GDPR). Automaticky probíhají jen dvě jednoduché kontroly. První podle záznamu o nákupu z obchodu zapíná nebo vypíná Premium. Druhá se dělá přímo ve vašem telefonu: pokud z data narození ve vašem profilu vyplývá, že je vám méně než 16 let, aplikace nevytváří nové zálohy v cloudu a nezobrazuje tarify Premium. Tréninkové programy a výživové cíle počítá váš telefon z toho, co si zvolíte.</li>
 </ul>
 
 <h3 id="yz">3.9 Propojení s vlastním asistentem umělé inteligence (zatím není k dispozici)</h3>
@@ -218,20 +219,20 @@
 <tr><th>Údaje</th><th>Jak dlouho</th></tr>
 <tr><td>Záznamy, fotky a videa ve vašem telefonu</td><td>Dokud je nesmažete nebo aplikaci neodinstalujete</td></tr>
 <tr><td>Účet (e-mailová adresa, uživatelské ID; u Googlu i jméno a odkaz na fotku)</td><td>Dokud účet nesmažete</td></tr>
-<tr><td>Záznamy o přihlášení (čas, IP adresa, druh zařízení)</td><td>Dokud se neodhlásíte nebo nesmažete účet; po odinstalování bez odhlášení, dokud se znovu nepřihlásíte nebo nesmažete účet. Datum posledního přihlášení zůstává u účtu</td></tr>
+<tr><td>Záznamy o přihlášení (čas, IP adresa, druh zařízení)</td><td>Dokud se neodhlásíte nebo nesmažete účet; nepoužívané přihlášení se automaticky smaže asi 6 měsíců po posledním použití. Datum posledního přihlášení zůstává u účtu</td></tr>
 <tr><td>Záloha v cloudu</td><td>Dokud nesmažete zálohu nebo účet, i po skončení Premium</td></tr>
 <tr><td>Smazaný záznam v záloze</td><td>Nejvýše 7 dní; záznam smazaný po skončení Premium déle (<a href="#yedek">oddíl 3.3</a>)</td></tr>
 <tr><td>Záznam o souhlasu a jeho odvolání</td><td>Dokud účet nesmažete</td></tr>
-<tr><td>Token pro oznámení</td><td>Dokud se neodhlásíte, nesmažete účet nebo dokud token nepřestane platit; po odinstalování bez odhlášení, dokud se znovu nepřihlásíte nebo nesmažete účet</td></tr>
+<tr><td>Token pro oznámení</td><td>Dokud se neodhlásíte, nesmažete účet nebo dokud token nepřestane platit; u nepoužívaného přihlášení asi 6 měsíců po posledním použití</td></tr>
 <tr><td>Záznamy o doručení oznámení (mohou obsahovat token)</td><td>Nejvýše 30 dní</td></tr>
 <tr><td>Záznam o nákupu</td><td>Dokud účet nesmažete, i po skončení předplatného</td></tr>
 <tr><td>Ověření nákupu (ID účtu, IP adresa, u Google Play i otisk)</td><td>Nejvýše 2 dny</td></tr>
 <tr><td>Pokus o použití padělaného nákupu (ID účtu, IP adresa)</td><td>Asi 90 dní, i když účet smažete</td></tr>
-<tr><td>Technické protokoly o přístupu u společnosti Supabase: IP adresa, přibližné místo (město, země), které z ní náš poskytovatel odvodí, ID účtu a u přihlášení e-mailová adresa a jméno</td><td>Vidíme je 7 dní; své vlastní systémové protokoly může Supabase uchovávat déle</td></tr>
+<tr><td>Technické protokoly o přístupu u společnosti Supabase: IP adresa; přibližné místo (město, region, PSČ, země), časové pásmo a název poskytovatele internetu, které z ní náš poskytovatel odvodí; ID účtu a u přihlášení e-mailová adresa a jméno</td><td>Vidíme je 7 dní; své vlastní systémové protokoly může Supabase uchovávat déle</td></tr>
 <tr><td>Denní zálohy databáze u společnosti Supabase</td><td>Asi 7 dní</td></tr>
 <tr><td>Měsíční šifrovaná kopie</td><td>Každá kopie 90 dní</td></tr>
 <tr><td>E-maily, které nám pošlete, naše poznámky k nim a dopisy zaslané poštou</td><td>Dokud je potřebujeme k vyřízení vaší věci, nejvýše 3 roky od poslední zprávy</td></tr>
-<tr><td>Identifikátor instalace u Googlu (Firebase)</td><td>Dokud se ve Firebase nesmaže, potom u Googlu ještě až 180 dní</td></tr>
+<tr><td>Identifikátor instalace u Googlu (Firebase)</td><td>Dokud se neodhlásíte nebo nesmažete účet v aplikaci (po odinstalování bez odhlášení, dokud se nesmaže ve Firebase), potom u Googlu ještě až 180 dní</td></tr>
 </table></div>
 <p>Tyto doby platí pro náš server. Měsíční šifrovaná kopie obsahuje celou databázi v podobě z daného dne, takže v ní kterýkoli z těchto záznamů může zůstat až 90 dní.</p>
 <p>Když zálohu nebo účet smažete v aplikaci, odstraní se údaje z našeho serveru okamžitě; na žádost e-mailem nejpozději do 30 dnů. Z denních záloh potom zmizí asi po 7 dnech, z měsíčních kopií nejpozději po 90 dnech. Do té doby je nepoužíváme, ledaže po ztrátě obnovujeme údaje nebo ověřujeme, že obnovení funguje.</p>
@@ -262,8 +263,8 @@
   <li><strong>V aplikaci:</strong> Nabídka › Profil › Smazat můj účet.</li>
   <li><strong>Bez aplikace:</strong> napište „Smazat můj účet“ na <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a>, a to z e-mailové adresy účtu. Pokud svou adresu u Applu skrýváte, napište z jakékoli adresy a uveďte přeposílací adresu, kterou pro In1 najdete v nastavení svého účtu Apple.</li>
 </ul>
-<p><strong>Co se smaže:</strong> účet, záloha v cloudu, záznam o souhlasu, záznam o nákupu, tokeny pro oznámení, záznamy o doručení oznámení a záznamy o přihlášení a zařízeních. V aplikaci se to stane okamžitě, na žádost e-mailem nejpozději do 30 dnů. Kdy zmizí zbývající kopie a co může po smazání účtu ještě nějakou dobu zůstat, například vaše e-maily nebo záznam o pokusu použít padělaný nákup (asi 90 dní), uvádí <a href="#saklama">oddíl 8</a>. Pokud používáte přihlášení přes Apple, otevře se ještě okno společnosti Apple, aby se zrušilo i propojení aplikace s vaším účtem Apple; když okno zavřete, účet se nesmaže.</p>
-<p><strong>Co se tím nesmaže:</strong> záznamy ve vašem telefonu, ledaže zároveň zaškrtnete „Smazat i záznamy v mém telefonu“. I potom v telefonu zůstanou vybrané národní kuchyně, časy připomenutí a jazyk aplikace, dokud aplikaci neodinstalujete. Předplatné také poběží dál, dokud ho nezrušíte v obchodě. Obchod si uchovává vlastní záznam o nákupu.</p>
+<p><strong>Co se smaže:</strong> účet, záloha v cloudu, záznam o souhlasu, záznam o nákupu, tokeny pro oznámení, záznamy o doručení oznámení a záznamy o přihlášení a zařízeních. V aplikaci se to stane okamžitě, na žádost e-mailem nejpozději do 30 dnů. Vaši registraci k oznámením u Googlu smaže sama aplikace: pokud účet smažete v aplikaci, okamžitě, a pokud o smazání požádáte e-mailem, při příštím otevření aplikace. Kdy zmizí zbývající kopie a co může po smazání účtu ještě nějakou dobu zůstat, například vaše e-maily nebo záznam o pokusu použít padělaný nákup (asi 90 dní), uvádí <a href="#saklama">oddíl 8</a>. Pokud používáte přihlášení přes Apple, otevře se ještě okno společnosti Apple, aby se zrušilo i propojení aplikace s vaším účtem Apple; když okno zavřete, účet se nesmaže.</p>
+<p><strong>Co se tím nesmaže:</strong> záznamy ve vašem telefonu, ledaže zároveň zaškrtnete „Smazat i záznamy v mém telefonu“. I potom v telefonu zůstanou časy připomenutí a jazyk aplikace, dokud aplikaci neodinstalujete. Předplatné také poběží dál, dokud ho nezrušíte v obchodě. Obchod si uchovává vlastní záznam o nákupu.</p>
 <p>Když chcete smazat jen zálohu a účet si nechat, použijte Nabídka › Záloha v cloudu › Smazat zálohu v cloudu, nebo nám napište.</p>
 <h3 id="erisim-kaybi">11.1 Když se už nedostanete ke svému účtu Google nebo Apple</h3>
 <ul>
@@ -276,6 +277,7 @@
 <h2 id="cocuklar">12. Děti a dospívající</h2>
 <p>Pokud je vám méně než 15 let (na Slovensku méně než 16), zálohu v cloudu prosím nezapínejte. Teprve od tohoto věku můžete u online služby dát souhlas se zpracováním svých údajů bez rodičů (čl. 8 GDPR; v Česku § 7 zákona č. 110/2019 Sb.). Všechno ostatní v aplikaci funguje i bez zálohy.</p>
 <p>Pokud si zálohu přesto zapne mladší dítě, může nám rodič nebo jiný zákonný zástupce napsat na <a href="mailto:in1destek@gmail.com">in1destek@gmail.com</a> a my údaje smažeme.</p>
+<p>Aplikace má i vlastní omezení: pokud z data narození ve vašem profilu vyplývá, že je vám méně než 16 let, nové zálohy v cloudu nevytváří, ani když s tím rodič nebo jiný zákonný zástupce souhlasí. Dříve vytvořená záloha zůstane, dokud ji nesmažete; můžete ji smazat nebo nás požádat o její kopii.</p>
 
 <h2 id="ulkeler">13. Co platí v Česku a na Slovensku</h2>
 <h3 id="ulke-cz">Česko</h3>
